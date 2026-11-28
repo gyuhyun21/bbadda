@@ -1,0 +1,24 @@
+{
+  "id": "community-cc2a39cd",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 누워서보는 연예뉴스",
+  "url": "https://blog.naver.com/hide/224496233885",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/BMef2nBL4Uo",
+  "title": "\"돈을 번다고 해서 마냥 행복하지만은 않더라...\" 강민호, 구자욱·원태인 FA에 건넨 잔류 조언",
+  "published_at": "2026-11-29T02:50:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

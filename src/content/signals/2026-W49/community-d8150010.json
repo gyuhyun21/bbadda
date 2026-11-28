@@ -1,0 +1,23 @@
+{
+  "id": "community-d8150010",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 궁금한 정보, 좋은 정보 , 알고싶은 정보,최고의 정보",
+  "url": "https://blog.naver.com/ryuhongreoul/224496072828",
+  "title": "'MVP' 김도영도 바라는 김호령·김태군 잔류…\"꼭 필요한 존재\"",
+  "published_at": "2026-11-28T18:10:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "youtube-ac20672e",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "함바로그",
+  "url": "https://www.youtube.com/watch?v=2l6X8G7Wfpo",
+  "title": "I호성 기빨리는중 #이호성 #강식당 #삼성라이온즈",
+  "published_at": "2026-11-28T14:15:24Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 4121,
+    "likes": 32,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 53,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

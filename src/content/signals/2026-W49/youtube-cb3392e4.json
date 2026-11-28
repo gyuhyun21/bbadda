@@ -1,0 +1,26 @@
+{
+  "id": "youtube-cb3392e4",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "자이언츠백서",
+  "url": "https://www.youtube.com/watch?v=WLayOpDdURc",
+  "title": "정문혁, 무안타인데 1득점? #롯데자이언츠",
+  "published_at": "2026-11-28T16:15:32Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1159,
+    "likes": 6,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 44,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

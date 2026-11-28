@@ -1,0 +1,22 @@
+{
+  "id": "news-e2a38e70",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "뉴스1",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QNWh2MF8tc0UyRGJDVENKbVczTGZKMVk0N1FMWHZOZkZvS3FVZW1tNG1uSFQ3b2xnN0gzT0NXQnNJOTdlWE1ORnlZZzBIdzczQi11WUdXWQ?oc=5",
+  "title": "프로야구 LG, 2026시즌 포스트시즌 다큐멘터리 시사회 성료",
+  "published_at": "2026-11-28T02:07:39.000Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 61,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "community-e568a3a0",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 스포츠 헌터의 핫이슈 브리핑",
+  "url": "https://blog.naver.com/tongtii/224496520634",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/8XHXSqAJOkK",
+  "title": "🏆 삼성 라이온즈 라팍 블루웨이브 개최, V9 우승 감격의 순간",
+  "published_at": "2026-11-29T04:48:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

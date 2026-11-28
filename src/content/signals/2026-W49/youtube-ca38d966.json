@@ -1,0 +1,26 @@
+{
+  "id": "youtube-ca38d966",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "youtube",
+  "source_name": "썬더",
+  "url": "https://www.youtube.com/watch?v=t9Wq5JkEvVk",
+  "title": "키움 히어로즈는 현대 유니콘스가 아니다?",
+  "published_at": "2026-11-28T15:42:43Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 521,
+    "likes": 2,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 38,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

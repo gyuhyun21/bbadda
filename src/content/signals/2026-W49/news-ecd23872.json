@@ -1,0 +1,23 @@
+{
+  "id": "news-ecd23872",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44d1FnTHJuRFdDVi1UdU8zbTRYYXFTR2FLZ0FMUjRnSnVGbHZpTnA5N2Rvemx3eUpudjBMVWVNMy1zTDkzLXc3TVVVaXNIR0xMLWVLOGxrcDRKTU1xY3YzUQ?oc=5",
+  "title": "“대표팀 성적 압박감? 안 느낀다” 김도영 당당한 킹의 마인드…AVG 0.261 5홈런·21타점인데 불만족[MD광주]",
+  "published_at": "2026-11-28T19:00:00.000Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

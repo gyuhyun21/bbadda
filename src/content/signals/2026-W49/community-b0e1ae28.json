@@ -1,0 +1,24 @@
+{
+  "id": "community-b0e1ae28",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 젠지한 스포츠",
+  "url": "https://blog.naver.com/rlarudah117/224496408061",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/E3wAV3XBE26",
+  "title": "\"25억 우승 포수 붙잡아 주세요\" 한준수가 꺼낸 김태군 이야기.. 129만 관중 챔필은 잔디부터 싹 바꾼다",
+  "published_at": "2026-11-29T03:34:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

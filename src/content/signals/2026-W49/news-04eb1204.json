@@ -1,0 +1,24 @@
+{
+  "id": "news-04eb1204",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://www.sportschosun.com/baseball/2026-11-28/202611280100176190016330",
+  "title": "포스팅 日 3인방은 시원하게 계약했는데...'307억' 포기한 노시환, 양키스도 아니었나? 이제 3일 남았다",
+  "published_at": "2026-11-28T10:10:57.000Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "일본 포스팅 3명은 계약을 마쳤지만 노시환은 아직 소식이 없다. 스포츠조선은 포스팅 마감이 3일 남았다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 72,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "노시환 포스팅 마감 3일 앞"
+}

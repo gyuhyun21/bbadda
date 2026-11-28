@@ -1,0 +1,24 @@
+{
+  "id": "community-96df8cff",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 마데베이스볼",
+  "url": "https://blog.naver.com/madebaseball/224495209119",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/Czo7AgOQOEY",
+  "title": "[MLB] 일본은 빅리그 계약 두 건, 한국은 0건… 12월 2일 앞 두 나라",
+  "published_at": "2026-11-28T22:00:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

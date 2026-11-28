@@ -1,0 +1,23 @@
+{
+  "id": "community-187ee97f",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 필드노트",
+  "url": "https://blog.naver.com/fieldnotee/224496277037",
+  "title": "\"상대가 먼저 움직이길 기다린다\" 열흘째 외부 계약 0건, 구자욱·원태인 몸값 눈치게임의 속사정",
+  "published_at": "2026-11-29T00:00:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

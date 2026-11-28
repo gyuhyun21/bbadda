@@ -1,0 +1,23 @@
+{
+  "id": "community-2c2e14cc",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 지구에살어리랏다",
+  "url": "https://blog.naver.com/bae5271/224486316147",
+  "title": "2026 KBO 타점 순위, 힐리어드·디아즈·오스틴 중 누구 사이가 가장 가까웠을까요?",
+  "published_at": "2026-11-28T19:10:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

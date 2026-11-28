@@ -1,0 +1,23 @@
+{
+  "id": "community-f120966e",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 인물, 시사 뉴스",
+  "url": "https://2blogin.tistory.com/305",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/A5DPEXO12eU",
+  "title": "김도영 프로필 총정리 성장 과정부터 KIA 타이거즈 기록과 MVP까지",
+  "published_at": "2026-11-29T05:13:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

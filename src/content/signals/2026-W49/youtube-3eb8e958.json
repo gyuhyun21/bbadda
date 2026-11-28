@@ -1,0 +1,26 @@
+{
+  "id": "youtube-3eb8e958",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "youtube",
+  "source_name": "쌍둥이 리포트",
+  "url": "https://www.youtube.com/watch?v=sOxXwIAFUf0",
+  "title": "홍창기 FA, 어디로 갈까? 뉴스에 나온 팀들 정리 #LG트윈스 #홍창기 #크보쌍둥이",
+  "published_at": "2026-11-28T15:24:38Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 939,
+    "likes": 6,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 44,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

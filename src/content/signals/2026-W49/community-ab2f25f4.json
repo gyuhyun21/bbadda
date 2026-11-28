@@ -1,0 +1,24 @@
+{
+  "id": "community-ab2f25f4",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 류주; 희로애락",
+  "url": "https://blog.naver.com/w00ah/224496279741",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/1lm3iles25X",
+  "title": "왜요? 제가 2026 KBO 우승팀 팬처럼 보이세요?: 2026 직관 결산 (2)",
+  "published_at": "2026-11-28T22:18:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

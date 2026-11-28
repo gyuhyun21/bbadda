@@ -1,0 +1,24 @@
+{
+  "id": "community-060d75c5",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 스포츠에 빠지다",
+  "url": "https://blog.naver.com/kida02_/224496355011",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/CKtWDuLiGQe",
+  "title": "[재평가] \"후라도면 충분할까?\" 원태인 FA 160억에 고개 저은 日 분석, 페덱까지 기록 비교해보니",
+  "published_at": "2026-11-28T23:25:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

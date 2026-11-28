@@ -1,0 +1,26 @@
+{
+  "id": "youtube-869f5807",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "youtube",
+  "source_name": "혜림tv",
+  "url": "https://www.youtube.com/watch?v=ku06oIgh1ww",
+  "title": "NC다이노스 15주년 ROY 대전 27시즌 우주로~",
+  "published_at": "2026-11-28T17:17:22Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1264,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 41,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}
