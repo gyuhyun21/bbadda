@@ -1,0 +1,27 @@
+{
+  "id": "youtube-38b7db86",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "크보쌍둥이",
+  "url": "https://www.youtube.com/watch?v=Wo8lIKkUrYc",
+  "title": "[11.28 내년이 기대되는 유망주 분석! FA 소식들 까지!]   #엘지트윈스 #삼성라이온즈 #롯데자이언츠  #두산베어스 #기아타이거즈 #한화이글스 #kt위즈 #ssg랜더스",
+  "published_at": "2026-11-28T14:06:18Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 29880,
+    "likes": 110,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 61,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

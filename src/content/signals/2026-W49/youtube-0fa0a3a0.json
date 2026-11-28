@@ -1,0 +1,29 @@
+{
+  "id": "youtube-0fa0a3a0",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "ssg",
+    "nc",
+    "doosan"
+  ],
+  "source_type": "youtube",
+  "source_name": "DKTV Daniel",
+  "url": "https://www.youtube.com/watch?v=MhcQQ-vT1s0",
+  "title": "곧 결판난다? FA 구자욱·원태인 두고 벌어지는 삼성·SSG·NC-두산-미스테리구단 눈치싸움 | 오늘의 스토브리그 | 야구상담소",
+  "published_at": "2026-11-28T20:41:03Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 44333,
+    "likes": 293,
+    "comments": 2
+  },
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

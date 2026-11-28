@@ -1,0 +1,26 @@
+{
+  "id": "youtube-d876f775",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "youtube",
+  "source_name": "캐릭터스위치",
+  "url": "https://www.youtube.com/watch?v=xQ2q0AtdePI",
+  "title": "두산 투수 이영하, 자기가 타자면 몇 할? #캐릭터스위치 #반전매력 #삼성라이온즈",
+  "published_at": "2026-11-28T15:00:16Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1031,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 40,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

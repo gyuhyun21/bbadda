@@ -1,0 +1,26 @@
+{
+  "id": "youtube-ef4c58c9",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "youtube",
+  "source_name": "이글스라인업",
+  "url": "https://www.youtube.com/watch?v=PmFK6BfGT9I",
+  "title": "첫 홀드까지 잡았던 김도빈, 잠시 마운드를 떠난 이유 #한화이글스",
+  "published_at": "2026-11-28T16:15:34Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1718,
+    "likes": 9,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 46,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

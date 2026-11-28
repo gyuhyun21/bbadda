@@ -1,0 +1,23 @@
+{
+  "id": "community-84ed0e8c",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 [고미나라왕국]",
+  "url": "https://blog.naver.com/biggominara/224490950204",
+  "title": "2026 골든글러브 외야수 황금장갑의 주인공은?",
+  "published_at": "2026-11-29T00:20:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

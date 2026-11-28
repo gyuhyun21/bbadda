@@ -1,0 +1,28 @@
+{
+  "id": "news-9c5e8d95",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "칠성고라이프",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aajNhdlN1cFFGTDhnWngxMzR0c0ZBanltR0NsNXJQZTBMNDQzTTBpTGxCVGZuX2luWXFoWnpkYnU4SXN5SXpCMEJwVDVYRWJsc1NuUy03LVZlOV9nVW0xRmJmVUExVl9QOWl4bUlB?oc=5",
+  "title": "삼성라이온즈 선수단, 자선행사 ‘강식당4’ 개최…수익금 4천만 원 기부",
+  "published_at": "2026-11-28T09:35:11.000Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 80,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "한국사회복지저널",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ybE1WQ05JSVZ2eUI0RlM1aWtkdUJ1bERPU2l6S0dzNHJ4MVA0R0VZZFlEempwREVzdUZBQ21vV21ra1FjMy1adUdVRWlqekpMUHRPQjR2MEtFWlZBUFBnQkFkbm9ab2Ztb3BfXw?oc=5"
+    }
+  ]
+}

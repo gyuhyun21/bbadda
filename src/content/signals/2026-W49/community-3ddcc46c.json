@@ -1,0 +1,23 @@
+{
+  "id": "community-3ddcc46c",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 나그네",
+  "url": "https://blog.naver.com/y1s2b34/224496223289",
+  "title": "2026 KBO Academy (유소년 지도자 역량강화 세미나) 개최",
+  "published_at": "2026-11-28T21:32:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

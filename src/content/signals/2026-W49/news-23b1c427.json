@@ -1,0 +1,23 @@
+{
+  "id": "news-23b1c427",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBON2RDaWdzM3Y1NF82UTVmNG9rYWxqTjFacU1EYm0tQVFIdEp2dDJIY0o0OEk3bzlSb0VQd0MzMVJhX0xiRnJEUDdkMm5oUW5WQXFZQVFOWUFVNE5Ja3hvS082RENnZUExa2c0LWllNDk?oc=5",
+  "title": "양의지 부모님 대체 무슨 이야기 들었길래…\"FA인데 가만히 있으라고 하시더라\"",
+  "published_at": "2026-11-28T11:23:00.000Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 72,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

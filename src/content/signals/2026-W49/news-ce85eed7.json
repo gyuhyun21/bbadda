@@ -1,0 +1,23 @@
+{
+  "id": "news-ce85eed7",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "www.xportsnews.com",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yRVhaamw5eXFFTW1DbFd0bG5ORGQ2MjFnLTlRc3RDS2JsSkRqQmlJYnlzcGtjVWVEZXFCVnQ5ZktPY3A4N3dVM2piSUtSbC1JLUhKVw?oc=5",
+  "title": "\"부모님이 '욕먹지 말고 가만히 있으라'고…\" 포수 FA 최대어 '2년 55억' 잔류 왜?→\"은퇴 전 유종의 미 우승 원해\" [잠실 인터뷰]",
+  "published_at": "2026-11-28T10:31:00.000Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

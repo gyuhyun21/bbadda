@@ -1,0 +1,24 @@
+{
+  "id": "community-e66d7a76",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 어학 교육 리뷰어 레미",
+  "url": "https://blog.naver.com/jelpy2029/224496377155",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/HJtmbipeAnU",
+  "title": "MLB 빅마켓 스몰마켓 생존 전략으로 본 노시환 MLB 4개구단 행선지설 완벽 분석",
+  "published_at": "2026-11-29T00:04:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

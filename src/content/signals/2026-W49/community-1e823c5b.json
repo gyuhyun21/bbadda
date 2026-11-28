@@ -1,0 +1,24 @@
+{
+  "id": "community-1e823c5b",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 IMAGE040 x 모던 프레임 저널",
+  "url": "https://blog.naver.com/image040/224496522516",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/HpmIGfeFuAd",
+  "title": "“12년 만의 우승 맞아?”… 유퀴즈온더블럭 최형우 강민호 반전 서사",
+  "published_at": "2026-11-29T04:56:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

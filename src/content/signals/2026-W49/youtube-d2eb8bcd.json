@@ -1,0 +1,26 @@
+{
+  "id": "youtube-d2eb8bcd",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "youtube",
+  "source_name": "리오맘",
+  "url": "https://www.youtube.com/watch?v=a9p6hOlMyCE",
+  "title": "엘지트윈스 vs 키움히어로즈  리오 아파트노래 ",
+  "published_at": "2026-11-28T15:41:05Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 0,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

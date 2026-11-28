@@ -1,0 +1,24 @@
+{
+  "id": "community-f69885b8",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 소식포켓",
+  "url": "https://blog.naver.com/dstudio_/224496070393",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/10K4mO2317p",
+  "title": "\"강백호도 포기한 투타\" 하현승 KBO '이도류' 신인에 건 위험한 도박일까?",
+  "published_at": "2026-11-28T18:19:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

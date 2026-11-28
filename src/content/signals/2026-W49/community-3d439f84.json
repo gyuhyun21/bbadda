@@ -1,0 +1,24 @@
+{
+  "id": "community-3d439f84",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 광이의 크로스핏, 운동은 장비빨!",
+  "url": "https://blog.naver.com/writedo/224496375572",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/JyyvjkEOlPD",
+  "title": "보상선수도 없는데, 왜 계약 늦어질까? 김호령 FA 통해 본 C등급 현실",
+  "published_at": "2026-11-29T00:10:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

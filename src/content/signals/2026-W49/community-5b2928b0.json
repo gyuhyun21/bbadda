@@ -1,0 +1,24 @@
+{
+  "id": "community-5b2928b0",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 오늘도 운동합니다 ‘또운’",
+  "url": "https://blog.naver.com/lifebystride/224494547484",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/3OlLrWsd7X5",
+  "title": "잠실야구장 마지막 아웃카운트 공이 350만원? 도대체 누가 왜 샀을까",
+  "published_at": "2026-11-29T03:19:00.000+09:00",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

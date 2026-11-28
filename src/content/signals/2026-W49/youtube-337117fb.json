@@ -1,0 +1,26 @@
+{
+  "id": "youtube-337117fb",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "youtube",
+  "source_name": "꿀반장TV",
+  "url": "https://www.youtube.com/watch?v=sUYP_w2AB4M",
+  "title": "기아 최초 4년 외인 앞둔 네일 #제임스네일 #기아타이거즈",
+  "published_at": "2026-11-28T13:30:08Z",
+  "collected_at": "2026-11-28T21:37:41.303Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 8365,
+    "likes": 136,
+    "comments": 6
+  },
+  "scores": {
+    "hot": 64,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}
