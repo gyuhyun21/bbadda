@@ -1,0 +1,36 @@
+{
+  "id": "youtube-764ca173",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "source_name": "레우스 스포츠",
+  "url": "https://www.youtube.com/watch?v=qRdKIpt9peE",
+  "title": "NPB 25승 투수가 15만 달러에 SSG로, 이와시타 다이키",
+  "published_at": "2026-11-29T02:23:27Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 484,
+    "likes": 2,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 42,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zMU5nUDNZX3ljOVhpal9neGdVX1ZzSV82eHNNOE5XN0xPYTVBdzdja2NISFVSQ3lQMThFWFZDLUhVblpLbktldm16TlN5Q05RUDhqSHJiUnNpcVc2SVFNb1hTclV3eWc5eXFSUTIzeGNMeEpUR3c?oc=5"
+    },
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWSEg5b0I4UGdaTF9oWW01X0JNejltOUY1anR4c1R3NnFSa1BxaDU5bXd2YjRPemxVMHBmNHBFSmZvWHM3ZkFiY2JXOTdyTWVqRVZNNjJPTUpDUklhZGpBdEw0cERaRm1wTkHSAW9BVV95cUxQb19HYnRsRUhoQ2R5M3lXMUQyMWJKY1FMYmhNUHV5aUxaQl96QjE4UThocnAzOHE4b2d4WGhOYVdQYXh5QnV4UVRnYk5wMEQzNElkcDB6R2Vld1I0akxCaV9OOUhpb1EwSXA0dTZ1TFk?oc=5"
+    }
+  ]
+}

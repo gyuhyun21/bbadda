@@ -1,0 +1,23 @@
+{
+  "id": "news-8e698792",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "재경일보",
+  "url": "https://news.jkn.co.kr/post/1130424",
+  "title": "12년 만에 정상 오른 삼성, 대구 도심서 우승 퍼레이드 : 스포츠",
+  "published_at": "2026-11-28T20:51:00.000Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "12년 만에 우승한 삼성이 대구 도심에서 우승 퍼레이드를 연다고 재경일보가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "대구 도심 우승 퍼레이드"
+}

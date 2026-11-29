@@ -1,0 +1,54 @@
+{
+  "id": "youtube-440f9532",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "announcement": true,
+  "source_name": "사이드라인매거진",
+  "url": "https://www.youtube.com/watch?v=UNEGH6GFutc",
+  "title": "[오피셜]랜더스 이와시타 다이키 영입",
+  "published_at": "2026-11-29T01:40:54Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 475,
+    "likes": 8,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 52,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "키즈맘",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4VzZhMUlVRVdoZExNYnVGWFh5YmMyV1JmN0puN280MmJCVjFSVFN4UV8wTGw1Q1VHakRhSF81ZUlqSTh4ZFU3QmFuaUVGaWpZOUV3LVFqYndzWURtYlRxXzVUeERiMmI0?oc=5"
+    },
+    {
+      "source_name": "톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xZnlKbS15ZXFPajlOQ1ZfanhTeWI4dEtwb0VUaTk5Tkg5d2F1ZVB0S2c4NkJ6MGg4MWNCZ2N3ZGhRbmdGMWZWa2NSLXZwWmNmS08xX0dsQzdRZWlNU0FENlNxYXpVN2tVaDRJRjlMUU5lQQ?oc=5"
+    },
+    {
+      "source_name": "스포츠한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzNkJod1oyU2lMbkttR3hMZnhvUTl3M1RBR21SYmxGUG9wejVkVjRQdnpUdmM2dUFKVGpnOHREa0F6LTk3a19MV01xV1dBQVh2b01FZW53UVZhOWpOMW5WNmxIVFljUFFINDBxYldmQVLSAXRBVV95cUxPVDJyN0xRMzl3TFp1Mmh3S3ZGNkdGOVJwc3M1R09PeUFIZUJQWEMyODJFZ01kTUZrY0VUdXJjWXozMHY1czFId3dfV0h3R0dDdHFmNEtDNTZhSUNnVkpNTXBZQ1AybUc1bW13ZUhIYnRXQ0YtWQ?oc=5"
+    },
+    {
+      "source_name": "데일리안",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbklycndYRUUxM0ZqZmprc0VnSzZOcnJXekU3b2lYbG9XR0M3QUJhaUx5enVYQkJrY3NwRVI1N2tITWg4YVFoYVFyUWE1ejRrNXhUcW9rVVpvdW9zcEZDem5zeG16WGlDLWhjSEdfVXVhSjRWT25jM2RKeUtub2RseFpzQUZMYkNKeXNfbVJNbmhIWWs5Y1VBZDM2ckhSOEt4ODJyUVBxYVkwN29SWV9kWlZJWXhjOUxIM015anJNaWNIem5xXzZPOENSWWFhTENnWWhveU9OOEpSNll0TEpZdGZYTGVMbUJoenZsc1NiVndXUFVpOXB2Rk40N19qRzVkMkE?oc=5"
+    },
+    {
+      "source_name": "MHN스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fV1AtOWwxUVA3QWgxZkQtc1RtV0tzWmx1enY4OGRQWWM0SFUtQVZndmIzY0JZc25XRDVyWnRJMFRrQzZPbXNJQVd3c2xNTWtNY28yN1Q3NFZiQnVSNUZnTG5mdw?oc=5"
+    },
+    {
+      "source_name": "일간스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YU0VvcGhaeFo2TUlScmlTSExuUC0xbVZQSTdoRnJQYVp1NXgtMkpVejFCeG4xZktXTXdyRWZ2UVBDZTVEWFE5SlRDcHBKaGV0Y1Vsd3E3VDNyLTQ?oc=5"
+    }
+  ]
+}

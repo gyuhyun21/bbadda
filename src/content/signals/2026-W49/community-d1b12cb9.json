@@ -1,0 +1,23 @@
+{
+  "id": "community-d1b12cb9",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 그레이스 트렌드 - 연예 스포츠 이슈 정보",
+  "url": "https://blog.naver.com/gracetrend/224496530728",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/7kSnVpfAFW7",
+  "title": "“외부 영입 없다” KT 집토끼 6명 가운데 오윤석, 첫 시장 도전이 뜨거워진 진짜 이유",
+  "published_at": "2026-11-29T10:19:00.000+09:00",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

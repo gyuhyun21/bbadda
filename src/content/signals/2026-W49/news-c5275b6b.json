@@ -1,0 +1,23 @@
+{
+  "id": "news-c5275b6b",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "블로그차트",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUgzaWdid3JFZXlNZjYyeGZqWktTQXYyQkM5QlJzLUdkUGZKUG14YmRFX0lPVTFISzQyZEdtV2lXRGVnTUZGZlE3LVdUdy1zWFo5TkJvbGluNkVjbHQwYmp2XzNNT00wUGluWV91NmZsQmFkVm9hMVktb3h6Ym5NNUlleEtlY3M?oc=5",
+  "title": "노시환 계약 11년 307억 가치와 MLB 진출을 둘러싼 시장의 시선",
+  "published_at": "2026-11-28T23:19:08.000Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

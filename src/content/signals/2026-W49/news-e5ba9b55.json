@@ -1,0 +1,28 @@
+{
+  "id": "news-e5ba9b55",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "마니아타임즈",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vVEVGQjJKX2oxT0NLcjkwMmZoemoweXFKdHFkRTJiY1FLdG1hVHA0YlRxU1M1Wm5memZYYTRnc3M1TUowcGxCUkZ0bW9tcVlqVFA2NUFyOXJuRnRta1l1N3ByNlNtOHlYSDV5YXFTRk5VV1pyUXFnU3VkZw?oc=5",
+  "title": "'우승 리드오프' 삼성 김지찬, 이번 겨울 몸값 반등 예고",
+  "published_at": "2026-11-28T12:19:15.000Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "www.maniareport.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vVEVGQjJKX2oxT0NLcjkwMmZoemoweXFKdHFkRTJiY1FLdG1hVHA0YlRxU1M1Wm5memZYYTRnc3M1TUowcGxCUkZ0bW9tcVlqVFA2NUFyOXJuRnRta1l1N3ByNlNtOHlYSDV5YXFTRk5VV1pyUXFnU3VkZw?oc=5"
+    }
+  ]
+}

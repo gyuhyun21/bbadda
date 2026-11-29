@@ -1,0 +1,23 @@
+{
+  "id": "community-bdb1de70",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 마데베이스볼",
+  "url": "https://blog.naver.com/madebaseball/224496415601",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/7xngquCV11v",
+  "title": "‘오타니와 사이가 좋았던’ 빅리그 23승 왼손 투수, 두산 수아레즈(KBO)",
+  "published_at": "2026-11-29T10:00:00.000+09:00",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

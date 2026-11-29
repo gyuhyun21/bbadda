@@ -1,0 +1,23 @@
+{
+  "id": "news-9fadd2cc",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "OSEN",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rM2xCUWNtT2d5cmZELUlBRXNhT2xXSjZUUGdVVVpycFdja3VsRk1DR2NIQjdTNFdhQ2JBX2NyM1l6NVp3MmJjcTAzcVlrQXd0WGR6Sw?oc=5",
+  "title": "[사진] 루친스키, ‘TEAM 민우’로 트레이드 됐어요",
+  "published_at": "2026-11-28T06:08:00.000Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 60,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

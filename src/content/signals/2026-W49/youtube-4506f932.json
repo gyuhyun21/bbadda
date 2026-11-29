@@ -1,0 +1,27 @@
+{
+  "id": "youtube-4506f932",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg",
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "엠엘비 센터 【MLB CENTER】",
+  "url": "https://www.youtube.com/watch?v=U2KXjjzfecQ",
+  "title": "SSG, 지바 롯데 25승 투수 이와시타 영입",
+  "published_at": "2026-11-29T03:05:14Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 2428,
+    "likes": 36,
+    "comments": 5
+  },
+  "scores": {
+    "hot": 62,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "youtube-1c620ad3",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "럭키7 역전야구",
+  "url": "https://www.youtube.com/watch?v=Rc9lq5IMkvU",
+  "title": "'원중하다'가 잘생겼다는 뜻이 된 투수 | 롯데 김원중 #shorts",
+  "published_at": "2026-11-28T22:00:28Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 359,
+    "likes": 2,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 41,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

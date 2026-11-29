@@ -1,0 +1,29 @@
+{
+  "id": "news-78fbbe3c",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "조선일보",
+  "url": "https://www.chosun.com/sports/baseball/2026/11/29/MI4GIMTBGFQTMZJSGBRDEZRTHE/",
+  "title": "\"갈 거면 돈은 꼭 많이 받아\" FA 필승조 진짜 두산 떠나나…투수조장→80억 유격수마저 작별 대비, 무슨 의미일까",
+  "published_at": "2026-11-28T22:42:00.000Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "조선일보는 두산 FA 필승조가 팀을 떠날 수 있다며, 동료들이 \"갈 거면 돈은 꼭 많이 받아\"라고 작별에 대비한다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBveGMxejE0QTVIZWFZZ0Q1Z09kZktyWUxHMS1xNno0RE4xYlJfdE9KT1VxM195bzNsUnFtLXdGWUxudXZGaTVXSkVSS2tQSUgtdTlsanNPR2MtSUNRNXVfZTR3?oc=5"
+    }
+  ],
+  "brief_ko": "\"갈 거면 돈은 꼭 많이 받아\""
+}

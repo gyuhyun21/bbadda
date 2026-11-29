@@ -1,0 +1,24 @@
+{
+  "id": "community-a35ffaea",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "에펨코리아",
+  "url": "https://www.fmkorea.com/index.php?mid=baseball&page=6&document_srl=10606279632",
+  "title": "난 원구 모두 남을거 같은데 - 야구",
+  "published_at": "2026-11-29T00:37:43.963Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "excerpt": "... SSG랜더스 29일(일) 2027시즌 아시아쿼터 선수로 일본 프로야구(NPB) 출신 우완 투수 이와시타 다이키(30)를 총액 15만…",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

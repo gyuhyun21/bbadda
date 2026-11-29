@@ -1,0 +1,23 @@
+{
+  "id": "news-c119ec77",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95NExJLTdQMF8tVWRMMjJ0dnNRTU8wMjV5VE5qSkxNSEpIMWhJRWpuLXpJdnd4ZzJoQVEtNW9Jd0VNOTZDQjB5dkZsQnZtd0l3NER4NGxnX2JXeUU?oc=5",
+  "title": "\"자욱이도 태인이도 많이 힘들 거예요\" FA 선배 강민호의 따뜻한 한마디, \"좋은 계약으로, 함께 하고 싶어요\" [IS 인터뷰]",
+  "published_at": "2026-11-28T22:01:00.000Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}
