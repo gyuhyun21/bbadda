@@ -1,0 +1,27 @@
+{
+  "id": "youtube-dafd7ceb",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "벼락치기뷰",
+  "url": "https://www.youtube.com/watch?v=sskOu8LhBRU",
+  "title": "롯데는 키움에 14승 2패…2026년 유독 한쪽으로 기운 맞대결은? #롯데자이언츠 #키움히어로즈 #상대전적 #KBO",
+  "published_at": "2026-11-29T04:00:29Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1347,
+    "likes": 0,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 43,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

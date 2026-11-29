@@ -1,0 +1,26 @@
+{
+  "id": "youtube-afaca301",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "youtube",
+  "source_name": "전구장 야구노트",
+  "url": "https://www.youtube.com/watch?v=9SrxZqm71jI",
+  "title": "김도영 4관왕, 김민재 퓨처스 승리상… KIA의 시상식 하루",
+  "published_at": "2026-11-29T07:38:06Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 246,
+    "likes": 4,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 46,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

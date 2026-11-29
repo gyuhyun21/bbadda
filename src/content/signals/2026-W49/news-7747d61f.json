@@ -1,0 +1,30 @@
+{
+  "id": "news-7747d61f",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/amp/sports/2026/11/29/2026112912594324825",
+  "title": "'FA' 구자욱-원태인에 박진만의 믿음 \"도장찍는 날까지... 우리와 계약할 것이라 생각하겠다\" [대구 현장]",
+  "published_at": "2026-11-29T07:04:03.000Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "박진만 감독이 FA 구자욱·원태인을 두고 \"도장 찍는 날까지 우리와 계약할 것이라 생각하겠다\"고 말했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ldXdnSkpwSG14Z04tOEtTV01LUXF0LXVhRjVLZXFSWXhCdVNCNE81dENxdUhORXhYSjBURWNFN2c1azhQem45VEpEdVh1MFdYNGFMd3pqSVJGQ2V1eXRnY2FwU1BJcFJWeTQtXy1RMUJMeUZVMUE?oc=5"
+    }
+  ],
+  "brief_ko": "박진만 \"도장 찍는 날까지 믿는다\""
+}

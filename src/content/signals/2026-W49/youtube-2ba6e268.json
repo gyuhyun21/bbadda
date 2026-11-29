@@ -1,0 +1,26 @@
+{
+  "id": "youtube-2ba6e268",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "외야석야구",
+  "url": "https://www.youtube.com/watch?v=BEEdFXsErvM",
+  "title": "KBO 역사상 가장 주장다운 끝내기 #전준우 #롯데자이언츠 #KBO",
+  "published_at": "2026-11-29T08:30:13Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1081,
+    "likes": 7,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 46,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "youtube-79d86768",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "SSG랜더스",
+  "url": "https://www.youtube.com/watch?v=lk1dIsDOwVA",
+  "title": "더 높은 곳으로 비상할 랜더스의 새로운 아시아 쿼터! 이와시타 다이키",
+  "published_at": "2026-11-29T04:00:04Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 25996,
+    "likes": 538,
+    "comments": 150
+  },
+  "scores": {
+    "hot": 81,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

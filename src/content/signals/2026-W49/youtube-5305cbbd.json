@@ -1,0 +1,26 @@
+{
+  "id": "youtube-5305cbbd",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "잠실오씨",
+  "url": "https://www.youtube.com/watch?v=Wan66OH2Z1E",
+  "title": "강민호 앞에서 유관 기운 자랑한 장찬희 #삼성라이온즈 #장찬희 #kbo",
+  "published_at": "2026-11-29T09:07:27Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 311,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 36,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "news-6042684f",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261129024600003",
+  "title": "9번째 우승에 9배 나눔…삼성라이온즈, 20억원 기부",
+  "published_at": "2026-11-29T04:00:00.000Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "삼성이 9번째 우승을 기념해 20억 원을 기부한다. 선수단이 모은 돈에 구단이 9배를 보탰다고 연합뉴스가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 98,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "www.dt.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vWFpNdEtQbzZ2akVRbTU3Q0x6OWwyVjlvcU0zcm54blhtOXJtR1hmQmVxdjlfUXRSalRRMVhId20yeXdpMXFGd2ZhUTF2UQ?oc=5"
+    },
+    {
+      "source_name": "연합뉴스 한민족센터",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44RVVsQm81R3ItUFJQVXRIWTFsd0wtQ194aGtadG1yX0J3bGhyQzR0SjA0SS0xQ3U2U2ZZTE5Ya3JoR1NiYkRMMUUzR0RmQnZVLVdMOXBfdmp6WU5KMlR4ajdNOUlJdkpPLUcyd2JNMXlSYkxh?oc=5"
+    },
+    {
+      "source_name": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1U0FyWFhSNFhWQllYLWw4TjlrXy04RUZ3d0dqT3JKd0xHYUo0VVBDNkdYNFhQeHFLYlV4aHFLT1g2S3REYTZ0TEdUS2h4c1RXbmc1ZldrTV9kQQ?oc=5"
+    }
+  ],
+  "brief_ko": "9번째 우승에 9배 나눔, 20억",
+  "hook_ko": "9번째 우승에\n9배 나눔, 20억"
+}

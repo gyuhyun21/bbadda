@@ -1,0 +1,23 @@
+{
+  "id": "news-234d67b9",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "블로그차트",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYTVQSDc1UnZPVEdsX1VMR3IydXcxYi1MSFNrWnhRLXJUOHFmaE9UNVdlREZzNG5NR3BDdFhCN3VoMkk0WTFfb3ZPbHpZUTJpbnB2S2J0Wnd2V2xQa2hTblVaS1hEbWo4cFluLW9QR3J3WXlncmNERGRpdlZhWmpTdWQ0MGtVVDA?oc=5",
+  "title": "FA 시장 나온 홍창기 선수 성적과 계약 규모를 둘러싼 쟁점 분석",
+  "published_at": "2026-11-29T06:10:12.000Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

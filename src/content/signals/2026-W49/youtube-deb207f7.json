@@ -1,0 +1,26 @@
+{
+  "id": "youtube-deb207f7",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "소파호떡",
+  "url": "https://www.youtube.com/watch?v=2NI1Ce1xkRc",
+  "title": "삼성 라이온즈 카페레이드 직관 #삼성야구 #삼튜브 #야구 #동성로 #블루웨이브 #삼성우승 #김지찬 #최형우 #강민호 #류지혁 #김헌곤",
+  "published_at": "2026-11-29T08:19:56Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 211,
+    "likes": 5,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 51,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

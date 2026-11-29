@@ -1,0 +1,29 @@
+{
+  "id": "news-f871e071",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxZVBQa0FrelRyVWd6cmlmT2FKU3ZOVVlkTm45NnlSRHpTa0ZsbWJyaTBKTHFCSWRWblRHUnEtLWs0dXFkTjhLU2JZd2RDWmxRcHVRZlVYYk5uOE9iWEFUNHZsZmJPbGZfbmxxWURFa9IBb0FVX3lxTFBxZVBQa0FrelRyVWd6cmlmT2FKU3ZOVVlkTm45NnlSRHpTa0ZsbWJyaTBKTHFCSWRWblRHUnEtLWs0dXFkTjhLU2JZd2RDWmxRcHVRZlVYYk5uOE9iWEFUNHZsZmJPbGZfbmxxWURFaw?oc=5",
+  "title": "\"좋은 추억 많이 만들었다\" FA 박동원-홍창기, 잠실구장 깜짝 인사...\"꼭 인사 드리고 싶었다\" [오!쎈 잠실]",
+  "published_at": "2026-11-29T06:10:00.000Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80aWVEc0Nqd3B2RkhRMGd5SkFVVWlVbDh5TURwN3cxSkZXRnd3S3paNklENFZvWFlTYkdJX3JzTzZKT2stcnVmVjl5djN6a2I5OERDZA?oc=5"
+    }
+  ]
+}

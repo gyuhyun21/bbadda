@@ -1,0 +1,26 @@
+{
+  "id": "youtube-9f991ac3",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "source_name": "시사식탁",
+  "url": "https://www.youtube.com/watch?v=yEeUNhIxj74",
+  "title": "11년 뛴 팀이 방출한 투수 #이와시타 #SSG랜더스",
+  "published_at": "2026-11-29T09:30:24Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 68,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 37,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

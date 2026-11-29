@@ -1,0 +1,37 @@
+{
+  "id": "community-c1136c7c",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 웹플러스뉴스앵커On",
+  "url": "https://blog.naver.com/kbcd2008/224497127809",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/2etJvvURWwy",
+  "title": "대구 도심 가득 메운 푸른 물결…삼성라이온즈 통산 9번째 우승 카퍼레이드",
+  "published_at": "2026-11-29T18:04:00.000+09:00",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 100,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "한국일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zckhIMmlScW1hM3hSTjhDQ1BOeFB3X2pDZU5oeFNDX2RmdXpaU1JkSkg0dDVIQXFKQmN6Q0w3c3ZuM2RMZGlqRTNubEl5VUFOeXlUZUFVUEEwdkJza290M180MnpCcWE0bWN0djI0ME52TU3SAXNBVV95cUxOM3JISDJpUnFtYTN4Uk44Q0NQTnhQd19qQ2VOaHhTQ19kZnV6WlNSZEpINHQ1SEFxSkJjekNMN3N2bjNkTGRpakUzbmxJeVVBTnl5VGVBVVBBMHZCc2tvdDNfNDJ6QnFhNG1jdHYyNDBOdk1N?oc=5"
+    },
+    {
+      "source_name": "대구MBC",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96TkxHdnhwdHlVNUdjWk40cmZCRzZUMnREcG1zVXJvT3RfNVZJM1RabG5IWGtQNDhvU196OG1yR2RYZEtTaHdSUUVQWGk?oc=5"
+    },
+    {
+      "source_name": "웹플러스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UekVFZ0J0dlF5X3JQQVZFUHVLT05VU2hUYXVlRFR5VXRGdV85NklDNkUySUVRVW5sRUlHSmNnWWFseWpwaXFVZjdXMUlDeEhGLVJ0b2dGVnZuck9SaUMtc1VxUjN3YndkQjd3?oc=5"
+    }
+  ]
+}

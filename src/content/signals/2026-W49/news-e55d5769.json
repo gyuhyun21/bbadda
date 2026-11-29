@@ -1,0 +1,28 @@
+{
+  "id": "news-e55d5769",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "source_name": "연합뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95bEJlUlFuVE54bTVNU25weDN4SlAydW9YMEpSNXktYTVicnRVZ3ZZbFVoRnZpWGVJTlpHU0ZUVWs4LTlRTmtNVmtPSEk0dTRkbjdSOEJuWUE1NS1VVkE3MtIBYEFVX3lxTE95bEJlUlFuVE54bTVNU25weDN4SlAydW9YMEpSNXktYTVicnRVZ3ZZbFVoRnZpWGVJTlpHU0ZUVWs4LTlRTmtNVmtPSEk0dTRkbjdSOEJuWUE1NS1VVkE3Mg?oc=5",
+  "title": "프로야구 키움, 겨울 리그 14경기 치른 대만 마무리 캠프 종료",
+  "published_at": "2026-11-29T08:04:47.000Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5WjkzTXBKN1JMNF9XZGRjZUlXdU1GOXZsQTFRaUtheWRmTU9qS2xSamsxSlllSUVQbzEwb1BLaTBUM05BRDYtOVRJYXp3OUpEUG5ERWE2bUk1RnNNMmRaWlQtVFRRSmlWRTJHZVNMNkVEQQ?oc=5"
+    }
+  ]
+}

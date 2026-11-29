@@ -1,0 +1,26 @@
+{
+  "id": "youtube-5dee17f4",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "youtube",
+  "source_name": "야구이슈",
+  "url": "https://www.youtube.com/watch?v=1cciuk-BzzA",
+  "title": "한화 이슈 #3 | 양키스는 3루수 찾는데 노시환은 아직…MLB 협상 마감 12월 2일 오전 7시, 불발이면 한화 11년 307억 #11월29일 #한화이글스 #노시환",
+  "published_at": "2026-11-29T08:17:10Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 336,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 37,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

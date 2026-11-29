@@ -1,0 +1,24 @@
+{
+  "id": "news-2a8f9907",
+  "issue": "2026-W49",
+  "module": "rivalry",
+  "team": "lg",
+  "teams": [
+    "lg",
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠동아",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81emVfWnhFZU5pQ1NtZmxxN3BlNHBacXZ3TmlTbGhrN002eXQzdXF3Z0QwdlY4UWwyamhicFhQRDdsVDN4c0ljMUhXUXZWbXZfMFBoNUlWNmFZazAxcFNVQkp1YVR1aGR5OTE2VUl5YVRWdw?oc=5",
+  "title": "나란히 재계약한 리그 최정상급 외인…오스틴-레이예스, 수비상-안타상 이어 황금장갑 정조준",
+  "published_at": "2026-11-29T07:14:10.000Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 83,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "youtube-31e8dc54",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia",
+    "ssg",
+    "samsung",
+    "lg"
+  ],
+  "source_type": "youtube",
+  "source_name": "지식자판",
+  "url": "https://www.youtube.com/watch?v=3Nu6qzvqKaY",
+  "title": "[KBO 잊을 수 없는 그날] 우승 확정 순간 TOP4 🏆 KIA·SSG·삼성·LG #shorts",
+  "published_at": "2026-11-29T09:30:28Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 116,
+    "likes": 2,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 42,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

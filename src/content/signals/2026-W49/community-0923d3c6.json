@@ -1,0 +1,23 @@
+{
+  "id": "community-0923d3c6",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 좋은날의 일상.이슈.스포츠 야구 일기~",
+  "url": "https://blog.naver.com/parksunwoo1/224496564613",
+  "title": "2027 프로야구 예상순위! 10구단 비교분석",
+  "published_at": "2026-11-29T07:15:00.000+09:00",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

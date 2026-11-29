@@ -1,0 +1,23 @@
+{
+  "id": "news-2f177f90",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ySGRhYVMxSDJkbVJTclE5NzI3ZnVSUmlqTzJjQ0hqVXg4VU9hdWhtRU93bDBYSWNnZUJzcEVNR29qajZ6d3VSQmc1MVhPYm9XZk1iSFFLaWg3MjBFbzZvbDQweGlJWG1jdHFiU2VEQW0?oc=5",
+  "title": "'영구결번' 노송이 '병규팀' 선발투수로 돌아왔다…용택팀 '테일링 직구' 구본혁과 선발 맞대결",
+  "published_at": "2026-11-29T05:19:09.000Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

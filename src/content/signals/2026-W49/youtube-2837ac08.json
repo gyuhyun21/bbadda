@@ -1,0 +1,26 @@
+{
+  "id": "youtube-2837ac08",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "youtube",
+  "source_name": "레알이글스",
+  "url": "https://www.youtube.com/watch?v=9adX6tmG8wM",
+  "title": "[레알이글스 분석] 2027 한화 가을야구 운명 쥔 '핵심 변수 4인방'! 김서현 마무리·정우주 제2구종·정은원 0.280·오재원 15도루 절대 조건",
+  "published_at": "2026-11-29T07:15:29Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 888,
+    "likes": 48,
+    "comments": 4
+  },
+  "scores": {
+    "hot": 80,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

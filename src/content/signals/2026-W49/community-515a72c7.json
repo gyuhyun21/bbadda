@@ -1,0 +1,22 @@
+{
+  "id": "community-515a72c7",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 야구를 알려주는 남자",
+  "url": "https://yaalnam.tistory.com/124",
+  "title": "자기야, SSG가 일본 투수 데려왔대? 11월 29일 스토브리그 함께 보기",
+  "published_at": "2026-11-29T15:31:17.000+09:00",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

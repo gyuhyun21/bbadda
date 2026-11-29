@@ -1,0 +1,23 @@
+{
+  "id": "community-ee289b18",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "community",
+  "source_name": "에펨코리아",
+  "url": "https://www.fmkorea.com/index.php?mid=baseball&page=5&document_srl=10606864033",
+  "title": "삼성라이온즈 청백전 라인업 - 야구",
+  "published_at": "2026-11-29T05:37:45.759Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "excerpt": "... 팀 강민호1번 우승현(중견수)2번 김태훈(유격수)3번 최지광(지명타자)4번 임기영(2루수)5번 김상호(포수)6번 이재희(3루수)7번 김서준(1루수)8번 최예 ...",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

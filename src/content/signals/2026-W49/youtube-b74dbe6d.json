@@ -1,0 +1,26 @@
+{
+  "id": "youtube-b74dbe6d",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "youtube",
+  "source_name": "오늘의 트윈스",
+  "url": "https://www.youtube.com/watch?v=ww71fWNWbuE",
+  "title": "11세이브 후 시즌 아웃…유영찬이 밝힌 2027시즌 목표 #LG트윈스 #유영찬 #KBO",
+  "published_at": "2026-11-29T09:00:26Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 249,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 36,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-a5d1f906",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYOC16WHlnejNyMTZrcmNrT2VNVW1Hcm80NWhyNW04akZHeVdWUDdQcmxBeDREQ243Y1JicUhtNkVkdHZ0azFYV2ZHMmlUc2w3SzNXcVFTOXgxRl8xalVwWnFJWEJlXzhCVHfSAW9BVV95cUxPR25OM09SYkxXd0ZIcHZ1QzZyOWZJTmNUcGlKOVpqRENsRkpoS2xxZEU3Y3lLRTU5ZGdMMTVmNjE0U3RYMEM2RlN3a05EcWd3akNManFfbEFYczY2d1RMbzVNeUh2Tjlxelk5V3NQNEE?oc=5",
+  "title": "[사진] 송명기, 완벽한 안타",
+  "published_at": "2026-11-29T06:47:15.000Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}
