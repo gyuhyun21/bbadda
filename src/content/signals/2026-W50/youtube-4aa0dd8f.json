@@ -1,0 +1,26 @@
+{
+  "id": "youtube-4aa0dd8f",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "youtube",
+  "source_name": "네카",
+  "url": "https://www.youtube.com/watch?v=4jPJEDwgWx0",
+  "title": "잠실 원탑! 압도적 1위 조건희😆(LG트윈스 러브기빙데이 - 261129)",
+  "published_at": "2026-11-29T17:35:34Z",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 439,
+    "likes": 19,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 75,
+    "relevance": 50
+  },
+  "sentiment": "positive"
+}

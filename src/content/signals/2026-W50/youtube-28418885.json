@@ -1,0 +1,26 @@
+{
+  "id": "youtube-28418885",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "youtube",
+  "source_name": "스포츠팩폭",
+  "url": "https://www.youtube.com/watch?v=hhCr7_vHyQM",
+  "title": "강정호처럼 터질까? 미국서 다시 주목한 노시환 #노시환 #한화이글스 #피츠버그 #메이저리그 #강정호",
+  "published_at": "2026-11-29T21:00:06Z",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 252,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 40,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

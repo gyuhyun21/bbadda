@@ -1,0 +1,23 @@
+{
+  "id": "community-2d09eb81",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 크보 브리핑",
+  "url": "https://blog.naver.com/yosting/224497534867",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/4yIZPneXudG",
+  "title": "SSG 이와시타 누구길래…일본 독립리그 MVP 이력 살펴보니",
+  "published_at": "2026-11-30T03:10:00.000+09:00",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

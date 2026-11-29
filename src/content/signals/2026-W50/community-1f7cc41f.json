@@ -1,0 +1,23 @@
+{
+  "id": "community-1f7cc41f",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "nc"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 스포츠에 빠지다",
+  "url": "https://blog.naver.com/kida02_/224497456129",
+  "title": "[비상] 삼성 원태인 FA, \"145이닝을 누가 던져요? \" NC에 뺏기면 선발진부터 흔들린다",
+  "published_at": "2026-11-30T00:10:00.000+09:00",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

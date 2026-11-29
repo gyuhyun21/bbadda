@@ -1,0 +1,26 @@
+{
+  "id": "youtube-1f5d1ec7",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "youtube",
+  "source_name": "夢桜 유매사쿠라",
+  "url": "https://www.youtube.com/watch?v=jo_qHY98SGI",
+  "title": "두산베어스 강승호 응원가②",
+  "published_at": "2026-11-29T16:35:37Z",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 246,
+    "likes": 0,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 37,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

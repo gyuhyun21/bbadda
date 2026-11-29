@@ -1,0 +1,23 @@
+{
+  "id": "news-555cd038",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzNldwa2c4c1h3ZzhPemZRenp6eW9rMk81RDg5TmN2UHc2ZjVJMXFQZ3M5VzdrTGh0d1dTc1pxUzlab3FLbjJQQmtkdzJYVW1VbmR5MmZkSGRLU0xHaXZNT19Cc2hxbTJHUkMtRndlSm1pSm4wdTBzVGZidUdOZw?oc=5",
+  "title": "'포스팅 마감 D-2 초대형 반전!' \"STL, 노시환 영입 유력\" 美매체 떴다…2200만, 예상금액까지→또 韓포스팅 '버저비터' 터지나",
+  "published_at": "2026-11-29T15:46:26.000Z",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

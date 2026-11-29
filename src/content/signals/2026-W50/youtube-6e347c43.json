@@ -1,0 +1,27 @@
+{
+  "id": "youtube-6e347c43",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan",
+    "nc"
+  ],
+  "source_type": "youtube",
+  "source_name": "라도라도쥬우",
+  "url": "https://www.youtube.com/watch?v=CZAoUnZyOGE",
+  "title": "두산 방출 후 은퇴 기로…손아섭, NC 복귀한 이유 (연봉 5,000만 원)",
+  "published_at": "2026-11-29T16:07:42Z",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1115,
+    "likes": 2,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 49,
+    "relevance": 70
+  },
+  "sentiment": "mixed"
+}

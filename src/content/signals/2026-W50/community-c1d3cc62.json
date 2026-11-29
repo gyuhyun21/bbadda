@@ -1,0 +1,24 @@
+{
+  "id": "community-c1d3cc62",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "에펨코리아",
+  "url": "https://www.fmkorea.com/index.php?mid=baseball&page=5&document_srl=10609430087",
+  "title": "이 인터뷰 자세히 읽어보셈 - 야구",
+  "published_at": "2026-11-29T17:37:47.571Z",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "excerpt": "... 삼성라이온즈 관계자에 따르면 전병우의 참석은 순전히 본인의 의지라고 했다. 원래 FA 신분이 되면 구단…",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

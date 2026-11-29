@@ -1,0 +1,24 @@
+{
+  "id": "community-05a1e759",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 스포츠 헌터의 핫이슈 브리핑",
+  "url": "https://blog.naver.com/tongtii/224497506287",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/FjBW3PlXjtb",
+  "title": "⚾ 노시환 피츠버그 파이리츠 영입 추천! 강정호 잇는 거포 탄생할까",
+  "published_at": "2026-11-30T00:22:00.000+09:00",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}
