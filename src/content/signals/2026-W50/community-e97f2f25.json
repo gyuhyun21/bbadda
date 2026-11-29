@@ -1,0 +1,24 @@
+{
+  "id": "community-e97f2f25",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 글사랑이 조동표",
+  "url": "https://brunch.co.kr/@chodp328/952",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/GfXSBFgLvQn",
+  "title": "야구의 시선 제85화",
+  "published_at": "2026-11-30T00:00:28.000+09:00",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

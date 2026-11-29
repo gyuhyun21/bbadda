@@ -1,0 +1,24 @@
+{
+  "id": "community-01f7dd93",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "에펨코리아",
+  "url": "https://www.fmkorea.com/index.php?mid=baseball&page=4&document_srl=10608514366",
+  "title": "불꼬추 정떨어진거 - 야구",
+  "published_at": "2026-11-29T13:37:47.571Z",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "excerpt": "... LANDERS 7 분 전. 이홍석 특히 이게 심했던 경기가 2023 시즌 2번째 경기인 SSG전이었다.…",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

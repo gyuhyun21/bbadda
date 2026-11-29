@@ -1,0 +1,23 @@
+{
+  "id": "community-27e87da2",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 오늘의 스포츠 노트",
+  "url": "https://blog.naver.com/bsnskang/224496285627",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/Eghg1rHNieA",
+  "title": "KIA 김도영 \"두 선배님 모두 계약\", 김태군·김호령은 남을까?",
+  "published_at": "2026-11-30T00:25:00.000+09:00",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

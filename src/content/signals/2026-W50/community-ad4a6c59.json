@@ -1,0 +1,24 @@
+{
+  "id": "community-ad4a6c59",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 오늘의 궁금증 한 장",
+  "url": "https://blog.naver.com/daily_issue1/224497641320",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/7MVgBk3ZahA",
+  "title": "홍창기 보상금 15.6억, 출루왕 FA 계약 왜 늦어질까? (A등급·ABS 변수 정리)",
+  "published_at": "2026-11-30T05:18:00.000+09:00",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

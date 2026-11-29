@@ -1,0 +1,24 @@
+{
+  "id": "community-feb14924",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 오늘의 스포츠 노트",
+  "url": "https://blog.naver.com/bsnskang/224497356046",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/IoV1YzkSonH",
+  "title": "허인서, 포수 황금장갑 양강 체제 깰까?",
+  "published_at": "2026-11-30T06:00:00.000+09:00",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

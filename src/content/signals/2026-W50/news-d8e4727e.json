@@ -1,0 +1,29 @@
+{
+  "id": "news-d8e4727e",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tR290T2xvS0NqZWR6WVJaaUFlcVF1czl0Wi1VTUJpWGZRY3RpdG5tWUJlVDAwRWgzTDJkbjBKQkdkQkFjRTBlQ2w2MXpiS1BFSDJra3NpMTR5UFZrWXBhVlM1RTlSdXd2SWNsWHhIONIBb0FVX3lxTE0tR290T2xvS0NqZWR6WVJaaUFlcVF1czl0Wi1VTUJpWGZRY3RpdG5tWUJlVDAwRWgzTDJkbjBKQkdkQkFjRTBlQ2w2MXpiS1BFSDJra3NpMTR5UFZrWXBhVlM1RTlSdXd2SWNsWHhIOA?oc=5",
+  "title": "'미쳤다' 야구 선수야, 예능인이야...'우산 아저씨' 조건희 퍼포먼스 MVP, 호빵맨 이재원 2등 \"너무 낭만 있었다\" [오!쎈 잠실]",
+  "published_at": "2026-11-29T16:10:00.000Z",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGpRckVxMmpteDh4cVl4Sk4zUm44anRkaDNfem1uTjdqOWI1TDJqSFhaWDN3UDNkaWZfODl1NEFTejUxbHdLcVhMUGg0Z3JkTnQyTm5rZWpJQ0hWUkI5Y0s0NG5DdzVPMTNTUjAyTHNhVzBCMS12ck43WUhfOTkxck9EV0czQlg1RkZhVElGem4zclBHMlJN0gGXAUFVX3lxTFBoalFyRXEyam14OHhxWXhKTjNSbjhqdGRoM196bW5ON2o5YjVMMmpIWFpYM3dQM2RpZl84OXU0QVN6NTFsd0txWExQaDRncmROdDJObmtlaklDSFZSQjljSzQ0bkN3NU8xM1NSMDJMc2FXMEIxLXZyTjdZSF85OTFyT0RXRzNCWDVGRmFUSUZ6bjNyUEcyUk0?oc=5"
+    }
+  ]
+}

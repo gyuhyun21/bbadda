@@ -1,0 +1,29 @@
+{
+  "id": "community-3b39afa6",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 SPOTLIGHT",
+  "url": "https://blog.naver.com/agentwannabe/224497472975",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/6qD3QR8gYek",
+  "title": "‘기아가 FA 시장에서 소극적인 이유?’ 2027년 시즌 후 안지만급 계약이 예상되고 있는, 기아 전상현(KBO)",
+  "published_at": "2026-11-30T05:40:00.000+09:00",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSnBvNFVKMnVtZlV3ZHRlV2loNW1McjlCOTJzekpCaDAzTktLaERYV25OR3J4Qjh3MmtUSHRPbEFUbk1GQjdWa0NWeXJUZ2hmOWlRdU01RmJCUUtoeXlYcllWVDdBQ1hEUmpWd2JOWFRGejZCR01HOEVvMXJ3bnktVmROWEVUZlo0SjN0b0xmRkM0Qi00?oc=5"
+    }
+  ]
+}

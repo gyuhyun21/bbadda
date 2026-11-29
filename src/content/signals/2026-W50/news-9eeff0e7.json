@@ -1,0 +1,30 @@
+{
+  "id": "news-9eeff0e7",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스타뉴스",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1VE9HQ0JsOUVkZTVKdkowRTZqSTI3bTlCYnV5Nmhoc0x0WmtKSGMxdXd4TEFmbi0zVHVnaW1lVlI1Tk42clhJcWJOQ0Y4RjBneUo3Rnh4VUVPaEF1SG9HUk1kNU5nb0FmdVZ6QTZWMm52VHBxdVE?oc=5",
+  "title": "미친 투혼! 김지찬, 알고 보니 무릎 부상에도 KS 끝까지 소화→국대까지 뛰었다 \"선수라면 그 정도 불편함은...\" [대구 현장]",
+  "published_at": "2026-11-29T20:05:00.000Z",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 91,
+    "relevance": 70
+  },
+  "sentiment": "negative",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NUy15MFNFM1FMQlNTLVFRaHRIaXF6MHZMb0VQR3NoMXdJYm1nZU4zTXNQdVNGX0dxd2VHREFxSEp2bGpKTkpuQVd3eXFSbVlMRDZwM0l5bnRtYURPMEJrdlZrNjhFRDZBZWfSAW9BVV95cUxQYTJpZy00UFRrN05TVFVVVWN2cE5NNXlPYWZ2MjZPMFRiWFNoOHZmbG9yU3BwRXlieEZvaVY4bUtQTFBacVFRbzBhZ2hMTGdhN0JyWDdYdE02TmxwQWU0V3ZHRDFWX1I1LWY0UGQ5Tkk?oc=5"
+    }
+  ]
+}

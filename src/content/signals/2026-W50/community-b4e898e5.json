@@ -1,0 +1,24 @@
+{
+  "id": "community-b4e898e5",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 레우스 스포츠",
+  "url": "https://blog.naver.com/borussenreus/224497495058",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/FzdRDyP0FJ1",
+  "title": "“친선 게임이 아니다” 불꽃야구 현역 12명 출전 왜 논란일까?",
+  "published_at": "2026-11-30T00:42:00.000+09:00",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

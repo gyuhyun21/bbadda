@@ -1,0 +1,23 @@
+{
+  "id": "news-5bb3d50c",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "조선일보",
+  "url": "https://www.chosun.com/sports/baseball/2026/11/30/MMYTOYZXMZRTCOJQMI4TAMBSHA/",
+  "title": "롯데 외야 FA, 안 지르나 못 지르나",
+  "published_at": "2026-11-29T16:56:00.000Z",
+  "collected_at": "2026-11-29T21:37:47.571Z",
+  "summary_ko": "조선일보는 롯데가 외야 FA를 영입하지 않는 건지, 못 하는 건지 짚었다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "외야 FA, 안 지르나 못 지르나"
+}
