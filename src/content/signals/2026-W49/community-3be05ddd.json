@@ -1,0 +1,23 @@
+{
+  "id": "community-3be05ddd",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 오늘의 스포츠 숫자",
+  "url": "https://blog.naver.com/sportsnumber/224496943513",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/JxCYo45GzwZ",
+  "title": "[KBO] SSG 아시아쿼터 이와시타 영입, \"독립리그 MVP\" 15만 달러",
+  "published_at": "2026-11-29T15:03:00.000+09:00",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

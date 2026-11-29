@@ -1,0 +1,36 @@
+{
+  "id": "news-e69f2e18",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1NTY4Z2h6TmJSWnB5OElWelVlUWt4SHIyOEswaHB5NzRieU9vYmZ5bGlRNWRlWGFFUjFDSGlSRWtUaXl0MURlLWdHQXhyZkxYUEhmNENOZHlTRXFycnZXMHVmUDNEZVNEVmtleFViUdIBb0FVX3lxTFB1NTY4Z2h6TmJSWnB5OElWelVlUWt4SHIyOEswaHB5NzRieU9vYmZ5bGlRNWRlWGFFUjFDSGlSRWtUaXl0MURlLWdHQXhyZkxYUEhmNENOZHlTRXFycnZXMHVmUDNEZVNEVmtleFViUQ?oc=5",
+  "title": "키움, 대만 마무리캠프 종료…4년 연속 최하위 불명예, 내년에는 털어낼까 “보완할 점 확인했다, 가장 큰 성과”",
+  "published_at": "2026-11-29T08:10:00.000Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 91,
+    "relevance": 70
+  },
+  "sentiment": "negative",
+  "also_in": [
+    {
+      "source_name": "OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wdVZhWXc3aXEtdGZNN0dJNENFbzZMUXhPbkVHSlZPY0RnbDh6c2lGUHo1YjQ1YXppQmQ1Q3dPWEpBSHc2YlFWMWlpUjQyZVJNQk96dg?oc=5"
+    },
+    {
+      "source_name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON0o5S29TYS1lZmRLYXdvZlRXbzhXem05WGpZVkpiU3YxN2NIcGxxT251TXVoNHllWDdIaFdweFphd3lLbHR3eXNQc2o1NmExWVcxRS0zSTY1RGtldkhsRkZYNHR3MDd0dEI3eW1sYTd2QVJraHIzc0Y0QXFvWV80MGVIRQ?oc=5"
+    },
+    {
+      "source_name": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLcUxnSzNHMG1hVUt2Q0ZVOGZyeUM0VEduclhreGphQ2RNQkQwUmVFY3FRS2dsTDhLV1hjQUUyZ1BwT0N1OUxhb1NBVHpUTEE4bjZYUEpqV2RTMG1hUnZJd9IBeEFVX3lxTE5QNWhsdUxDZTFCN3MyVk9ONkFfRVktbmlKMzAtSXdiY2ZtamU0aDIxbDlfSFV2SndwTGFoNi1TSm1nVjlaNmJhN3NBdjFvSFRsbTd5WDFFbmN4c1lneFlxRHFOS3hWak1ZTGJhT0N3NGZrUHdNOHJFcg?oc=5"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "community-9cf2166b",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha",
+    "lg",
+    "samsung",
+    "kt"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 오늘의 주식, 야구이야기",
+  "url": "https://blog.naver.com/hy440512/224484646273",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/LNpailqXIXC",
+  "title": "골든글러브 후보 79명, 10개 구단 경쟁 총정리｜한화 전 포지션 후보·LG 삼성 KT 각 10명, 수상자는...",
+  "published_at": "2026-11-29T13:00:00.000+09:00",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

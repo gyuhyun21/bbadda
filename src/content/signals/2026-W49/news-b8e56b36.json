@@ -1,0 +1,22 @@
+{
+  "id": "news-b8e56b36",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "경북매일",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5X1FuZUhqVVdIUGZCeUk0a3d0eXV0WnpXcDBRck9XWGtydlVYV3dCZ1k2b0RyaEN6R3JHUFluUFBqN0lUVjhuQ3ZWZWloN0tsaU80MnBLQ1I0QQ?oc=5",
+  "title": "삼성라이온즈, 우승 감동 이어 이웃사랑도 홈런",
+  "published_at": "2026-11-29T07:05:00.000Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "community-02f055d2",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 이과장의 스포츠",
+  "url": "https://blog.naver.com/caleb0901/224496926396",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/76RC1H3G1hP",
+  "title": "2026 KBO 프로야구 골든글러브 지명타자는 누구? 최형우와 강백호 경합",
+  "published_at": "2026-11-29T14:45:00.000+09:00",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-0edd3354",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5TTZzRmd1RVh6T0t1bEZ0aEJibklVQ0Rsd050empHRS1IdWgzTV9jdTNXSXNFR25Mb0FCWExGb2xJLUJZWHBRMlI4UlpLbF9CUGZSSHQtUHd6MFZiNUFDR0p4bC13NldVMmJmMnJsd3g?oc=5",
+  "title": "\"놀랍다, 힘내길 바란다\" 日 WBC 예비 멤버였던 153km 투수 한국행, 팬들도 뜨거운 응원 보냈다",
+  "published_at": "2026-11-29T07:38:10.000Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

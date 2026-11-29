@@ -1,0 +1,26 @@
+{
+  "id": "youtube-81f7b775",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "source_name": "브레이킹라인",
+  "url": "https://www.youtube.com/watch?v=NIXbOt5Q6uI",
+  "title": "난치병 딛고 MVP까지 SSG 새 투수 이와시타",
+  "published_at": "2026-11-29T06:40:37Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 772,
+    "likes": 3,
+    "comments": 2
+  },
+  "scores": {
+    "hot": 44,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

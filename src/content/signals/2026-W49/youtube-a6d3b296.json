@@ -1,0 +1,27 @@
+{
+  "id": "youtube-a6d3b296",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "고요한 식당",
+  "url": "https://www.youtube.com/watch?v=n7D3glnXJEo",
+  "title": "연패하면 생기는 일",
+  "published_at": "2026-11-29T07:55:07Z",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 820,
+    "likes": 6,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 46,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

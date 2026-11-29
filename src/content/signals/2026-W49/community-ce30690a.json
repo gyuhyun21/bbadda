@@ -1,0 +1,24 @@
+{
+  "id": "community-ce30690a",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 여행하는 프로그래머",
+  "url": "https://blog.naver.com/plog-tech/224492242505",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/IyUMBunrN7U",
+  "title": "김병현 프로필과 연도별 성적: 핵잠수함 MLB 86세이브, 한국인 첫 월드시리즈 우승",
+  "published_at": "2026-11-29T09:39:00.000+09:00",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

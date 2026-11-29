@@ -1,0 +1,23 @@
+{
+  "id": "community-740e5465",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 오래 기능하는 삶",
+  "url": "https://blog.naver.com/thename2008/224496995897",
+  "title": "다큐 3일 그 후, 2군 투수 임정우가 마무리투수가 되기까지",
+  "published_at": "2026-11-29T15:52:00.000+09:00",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "community-86d0ba79",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 경기보다 재밌는 스포츠 이야기",
+  "url": "https://blog.naver.com/reboot_kwak/224496405272",
+  "title": "\"연봉 42억 선수의 이번 시즌은 어떗을까?\" KBO 타자 연봉 1위 양의지, 올해 돈값 했을까?",
+  "published_at": "2026-11-29T12:00:00.000+09:00",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

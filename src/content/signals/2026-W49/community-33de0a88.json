@@ -1,0 +1,23 @@
+{
+  "id": "community-33de0a88",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 뉴스 한상",
+  "url": "https://blog.naver.com/koolap/224496923703",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/DbHC8bHbDPO",
+  "title": "일본 독립리그 MVP 이와시타...아시아쿼터로 SSG와 총액 15만 달러 계약",
+  "published_at": "2026-11-29T14:43:00.000+09:00",
+  "collected_at": "2026-11-29T09:37:45.759Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}
