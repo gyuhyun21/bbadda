@@ -1,0 +1,26 @@
+{
+  "id": "youtube-02bfbb62",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "youtube",
+  "source_name": "어제못본숏",
+  "url": "https://www.youtube.com/watch?v=22p7nkcP5HQ",
+  "title": "오스틴 근황 외국인 타자 최초 200만 달러 LG 재계약",
+  "published_at": "2026-11-28T20:56:27Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1255,
+    "likes": 4,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 47,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "news-7e4ac5c3",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlRG53TU5FZDdsUHE4cmdQRW0wdzlNX0Q3dHlEbG1wb0VWc2c0XzBKT1hpcVZ3MDBEazNKVDBBcWwzY0JiMm96emQtTXhwVTJWN2JrNFFmZjVOUkJkS3FvQlJfckVJckcxWFYtRzRtQdIBb0FVX3lxTFBlRG53TU5FZDdsUHE4cmdQRW0wdzlNX0Q3dHlEbG1wb0VWc2c0XzBKT1hpcVZ3MDBEazNKVDBBcWwzY0JiMm96emQtTXhwVTJWN2JrNFFmZjVOUkJkS3FvQlJfckVJckcxWFYtRzRtQQ?oc=5",
+  "title": "KS 선발 투수→우승→강식당 첫 참석까지! 삼성 초대형 신인 \"정신없지만 재밌어요\" [대구 현장]",
+  "published_at": "2026-11-28T22:07:00.000Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 90,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9udWhOTVk4U3JCXzgxMEh2LUNKLWFBU1YzSW9QUkR2aGtrU2ZrLURvR21JcjI1UzNmYlBVWEFnSDVuUDkyZFVoVXp6R081NUFldkoycnFONDFDRndhbHVUODNXN0VEOUhNQVlXdXdBamdFMEhSRGc?oc=5"
+    }
+  ]
+}

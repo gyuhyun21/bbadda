@@ -1,0 +1,26 @@
+{
+  "id": "youtube-fbdf5a77",
+  "issue": "2026-W49",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "youtube",
+  "source_name": "광주 아재 ",
+  "url": "https://www.youtube.com/watch?v=0zU9hEy4vaM",
+  "title": "김호령 계약 해요? 안해요? #기아타이거즈",
+  "published_at": "2026-11-29T02:29:39Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1909,
+    "likes": 74,
+    "comments": 7
+  },
+  "scores": {
+    "hot": 81,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

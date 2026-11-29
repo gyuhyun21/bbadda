@@ -1,0 +1,24 @@
+{
+  "id": "news-18edfac2",
+  "issue": "2026-W49",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "SPOTV NEWS",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WcXQ5UHRBS3lpbVJJSERKRV8wQkhMeWhSQVRaT1UzOFNKc0MxeE5NTThnWDRJLUZMSHdiY1FIVXd3ekJLQWt6X3p3S3pwbF9ldWoxX2p6ZGpCNndLX0liVGotZXYzNWIwQ3dJNDlhRmg?oc=5",
+  "title": "[오피셜] SSG 아시아쿼터 '153km 파이어볼러' 이와시타와 15만 달러 계약… 2027년 마운드 밑그림 모두 다 그렸다",
+  "published_at": "2026-11-29T00:57:22.000Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "SSG가 시속 153km를 던지는 아시아쿼터 투수 이와시타와 15만 달러에 계약했다고 SPOTV뉴스가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "아쿼 이와시타, 15만 달러 계약"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "news-fb31d5f9",
+  "issue": "2026-W49",
+  "module": "rivalry",
+  "team": "hanwha",
+  "teams": [
+    "hanwha",
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhY0Nna2RkM3NaUnNuRDYtX205VkpKMnJfQ3BWZy1CMk5wdmxrZ0tVMkFWQ0hJeWdmaVhJeEYtLTBVZEhpTzhrYUdxNDV6b0NPZEVKREg1dDZ1QTJDdGs5S3NTaFFlc2pDamNWOHJUNNIBb0FVX3lxTFBhY0Nna2RkM3NaUnNuRDYtX205VkpKMnJfQ3BWZy1CMk5wdmxrZ0tVMkFWQ0hJeWdmaVhJeEYtLTBVZEhpTzhrYUdxNDV6b0NPZEVKREg1dDZ1QTJDdGs5S3NTaFFlc2pDamNWOHJUNA?oc=5",
+  "title": "'와!' 더 잘생겨진 이호성 \"팀 우승 기뻤지만 함께하지 못해 아쉬워→운동 열심히 하고 있어요\" [대구 현장]",
+  "published_at": "2026-11-29T00:09:00.000Z",
+  "collected_at": "2026-11-29T03:37:43.963Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 91,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}
