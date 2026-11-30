@@ -1,0 +1,26 @@
+{
+  "id": "youtube-e93e5e52",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "youtube",
+  "source_name": "크보시리즈",
+  "url": "https://www.youtube.com/watch?v=KN5M-xjY07I",
+  "title": "1.60초 송구 해태 포수, 지금은 중식당 사장님 #KIA타이거즈 #최해식",
+  "published_at": "2026-11-30T07:19:16Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 168,
+    "likes": 0,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 33,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

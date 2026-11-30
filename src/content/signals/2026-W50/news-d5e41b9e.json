@@ -1,0 +1,22 @@
+{
+  "id": "news-d5e41b9e",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "경제타임스",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1INlZCR0ptcUNVeFJRc1NlbGtBYzRLeUtoUmlCWDB5eEdjZGpfZU1zYU9zdUU1MC1vMGFXWmd6bXJ5Umtad25rU0FDS1NiNGJKQ3pj?oc=5",
+  "title": "삼성라이온즈, 12년만의 V9 환희 지역사회에 푼다",
+  "published_at": "2026-11-30T02:22:43.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "youtube-ab326c48",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "데보야",
+  "url": "https://www.youtube.com/watch?v=SeykszYPPB0",
+  "title": "구자욱이 MLB 가면 예상 OPS는? #삼성라이온즈 #MLB #shorts",
+  "published_at": "2026-11-30T05:21:51Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 768,
+    "likes": 3,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 46,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

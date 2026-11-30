@@ -1,0 +1,24 @@
+{
+  "id": "community-6d5aedde",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "에펨코리아",
+  "url": "https://www.fmkorea.com/10610655787",
+  "title": "샌디 좀 흥했으면 조켔는데 - 야구",
+  "published_at": "2026-11-30T05:37:50.766Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "excerpt": "... 롯데; 3. 시환 +1; 4. 두산 -1; 5. 자욱; 6. 대호; 7. 노시환; 8.…",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

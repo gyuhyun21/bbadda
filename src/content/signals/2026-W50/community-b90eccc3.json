@@ -1,0 +1,24 @@
+{
+  "id": "community-b90eccc3",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 데이터 사이언스로 한걸음",
+  "url": "https://wewegh.tistory.com/170",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/5cI0oEUWjTd",
+  "title": "[데이터 분석] 삼성전자가 오르면 삼성 라이온즈도 성적이 좋을까 - 모기업 주가와 야구 성적 상관관계",
+  "published_at": "2026-11-30T14:44:18.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

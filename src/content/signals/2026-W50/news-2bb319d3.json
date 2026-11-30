@@ -1,0 +1,22 @@
+{
+  "id": "news-2bb319d3",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "뉴시스",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iT3huS2N4Y21LWlpxQUYxNVNCWHUyX3hUOFl4QnZpT3BUOEV3cmllU21HVkdrRzZ4cF90Q3lRMUt3enZRaVBKbnBKcVh6UnBVUzdIcl9OVDlQNUlZNEFqbQ?oc=5",
+  "title": "LG, KBO 구단 첫 해외 협업상품 팝업 전시 성료…日 세이부도 관심",
+  "published_at": "2026-11-30T07:07:22.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

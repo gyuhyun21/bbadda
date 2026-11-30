@@ -1,0 +1,23 @@
+{
+  "id": "news-52f50deb",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "www.xportsnews.com",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pWEdkUE85RmVCUXFONFB1VzlxTFEzSEhyMHI2RXlCZzhZV1NlbWFiQUgtaUk0Q29VWllpb05aWk9vYzhQLTM0X2xsbGcyZUtWVFotQQ?oc=5",
+  "title": "'ERA 7.41→재계약 불발' 日 국대 출신 베테랑은 떠났다…\"활용도 높아\" 이 선수는 다를까",
+  "published_at": "2026-11-30T03:04:03.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

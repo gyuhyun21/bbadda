@@ -1,0 +1,24 @@
+{
+  "id": "community-ac62723e",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "에펨코리아",
+  "url": "https://www.fmkorea.com/index.php?mid=baseball&page=8&document_srl=10610636554",
+  "title": "네일 기사대로면 영결행동 하나 - 야구",
+  "published_at": "2026-11-30T05:37:50.766Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "excerpt": "... 뭐? 키움히어로즈 레전드행동한다고? 1. [레벨:33] 10시22분 ...",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

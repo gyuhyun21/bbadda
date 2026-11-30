@@ -1,0 +1,26 @@
+{
+  "id": "youtube-aefb635c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "youtube",
+  "source_name": "트래민 | traveler",
+  "url": "https://www.youtube.com/watch?v=tPOhiCKRsgg",
+  "title": "엘지 트윈스 러브 기빙 데이, 진짜 마지막 잠길 불꽃놀이🎆",
+  "published_at": "2026-11-30T05:52:21Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 335,
+    "likes": 2,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 43,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

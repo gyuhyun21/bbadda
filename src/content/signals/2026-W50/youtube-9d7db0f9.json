@@ -1,0 +1,26 @@
+{
+  "id": "youtube-9d7db0f9",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "youtube",
+  "source_name": "김라온",
+  "url": "https://www.youtube.com/watch?v=gofMbK8Cm-w",
+  "title": "서건창·안우진의 귀환부터 충격의 '2용타' 승부수까지, 한눈에 보는 2026 키움 히어로즈 결산",
+  "published_at": "2026-11-29T22:00:38Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 111,
+    "likes": 4,
+    "comments": 2
+  },
+  "scores": {
+    "hot": 71,
+    "relevance": 50
+  },
+  "sentiment": "negative"
+}

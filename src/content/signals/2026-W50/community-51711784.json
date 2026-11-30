@@ -1,0 +1,24 @@
+{
+  "id": "community-51711784",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 white 알로그",
+  "url": "https://blog.naver.com/white_ailog/224498178997",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/1fIkxOOj2qg",
+  "title": "노시환부터 김주원까지 불꽃야구2 현역 12명, 팬들이 반발한 이유",
+  "published_at": "2026-11-30T14:05:00.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

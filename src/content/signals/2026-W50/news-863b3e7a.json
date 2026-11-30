@@ -1,0 +1,29 @@
+{
+  "id": "news-863b3e7a",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스타뉴스",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mY0dLZmZGNHNOVmpadm41a0FRczhNRDhoaU1qWnJSUkVTRGVzZ21WMmVPX3JyVkdNVC15WjlpTHpjTWlvYldkX2hyX3NwMXh4R3QxbnFhZEp3WEZtT1lQalBSVXNqTmpweFA2OG5TMW9hZ1diOHc?oc=5",
+  "title": "가을야구 부진에도 미워할 수 없는 이유→최원태 \"질타도 다 애정, 2027시즌엔 꼭 다른 모습 보일게요!\" [대구 현장]",
+  "published_at": "2026-11-30T00:29:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 97,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sTk55dG5PYjNUQnNzdFJSY1ZaQy11Y0pneUhaVmV4Z1lFb013TXV2Sk9hbzdKQTc3NU53U3NqMlFrMGVHQTZsc2lXczlGNlM2TmNrWUdzVFE1QXNYY0l0LWU1ekpHeElwR3fSAW9BVV95cUxOcXhYTW5FSnpkWkVsT0JLUjVyeU5oN2xXekNVcmRpM0lVTmhxVFFqLWQ3eVM2dFV4REtBdS1IanJRTEQ0TGk3bnhIcTNqMW5UZy1OOHEtR3pfczZ2V0RWdUppZ2hLQnRZdm51ZFFsem8?oc=5"
+    }
+  ]
+}

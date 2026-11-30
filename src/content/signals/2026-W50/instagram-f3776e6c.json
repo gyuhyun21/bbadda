@@ -1,0 +1,26 @@
+{
+  "id": "instagram-f3776e6c",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @hanwhaeagles_soori",
+  "url": "https://www.instagram.com/p/DgWoe6YIKFG/",
+  "title": "한화 이글스 공식 인스타그램: [한화이글스 전력분석원 선발 안내]",
+  "published_at": "2026-11-30T05:16:21+0000",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {
+    "likes": 2438,
+    "comments": 48
+  },
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

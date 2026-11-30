@@ -1,0 +1,23 @@
+{
+  "id": "news-cdc9f0d7",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "mhnse.com",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81R2ZiSGhlbmhGckEyVHRaV1A1QXpacDFMRjVIZFJfbVlLU3VPOVJHOEgwQ2ZlazJsV3dxcE5yS1JlVDFYMndrWS16ZUZJZmVrMWhieVdNZEVTOVg1MWxYZXZjUQ?oc=5",
+  "title": "'외신도 놀란' ML서 평범했던 레이예스 KBO 평정…너무 어려운 'ML서 살아남기' 새삼 대단한 이정후",
+  "published_at": "2026-11-30T03:42:10.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

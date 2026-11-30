@@ -1,0 +1,24 @@
+{
+  "id": "community-a4af88bf",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 오늘의 스포츠",
+  "url": "https://today-sport.tistory.com/101",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/89QlcXFH3SZ",
+  "title": "이승엽 2027년 | 요미우리 코치를 마친 국민타자, 감독 복귀는 '지금 당장은 아니다'",
+  "published_at": "2026-11-30T15:15:30.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

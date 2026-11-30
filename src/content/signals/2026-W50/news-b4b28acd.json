@@ -1,0 +1,22 @@
+{
+  "id": "news-b4b28acd",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "직썰",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LS1BHZlBVQVBzLXd2ZE5CQkoyYzN3ejFvbGZsMzNEQ1FxV0dOSkJsSVNvWjZjbDBMMC1kQ3VxRFNYZVBuWGFkQW5RZ0hJbXhNM194NXh6eG9zUzZlZE5vbEpXRXNVVzVQ0gFsQVVfeXFMT0RhVjJfLWpadGttNzBsZ0pCaHBWM1ZBYlBqZUJpNmkwT1h3N0p1Ullhdy1Jb1Fjcm42WkJVc0dNbVlCNlBqV0JYV2dGLXpCMVBpSjZwWGhJaEdLU25oYWJfT0xpbnMta01EMGJi?oc=5",
+  "title": "삼성라이온즈 ‘V9’ 20년 만의 카퍼레이드…대구 도심 1만여명 운집",
+  "published_at": "2026-11-30T01:10:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

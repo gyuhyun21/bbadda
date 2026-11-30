@@ -1,0 +1,26 @@
+{
+  "id": "instagram-e0ca58c2",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @lgtwinsbaseballclub",
+  "url": "https://www.instagram.com/reel/DgWkHkENj3U/",
+  "title": "LG 트윈스 공식 인스타그램: 잠실의 영원한 41번,",
+  "published_at": "2026-11-30T04:39:44+0000",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {
+    "likes": 3426,
+    "comments": 25
+  },
+  "scores": {
+    "hot": 67,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

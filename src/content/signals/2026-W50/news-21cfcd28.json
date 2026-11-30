@@ -1,0 +1,23 @@
+{
+  "id": "news-21cfcd28",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "뉴스핌",
+  "url": "https://www.newspim.com/news/view/20261130000172",
+  "title": "[프로야구] 'V9' 삼성, 20년 만에 대구 도심서 카퍼레이드…1만명 운집",
+  "published_at": "2026-11-30T00:03:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "삼성이 20년 만에 대구 도심에서 카퍼레이드를 열었고 1만 명이 모였다고 뉴스핌이 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 81,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "카퍼레이드에 1만 명 운집"
+}

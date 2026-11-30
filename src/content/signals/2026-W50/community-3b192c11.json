@@ -1,0 +1,24 @@
+{
+  "id": "community-3b192c11",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 려정의 여정",
+  "url": "https://blog.naver.com/prj0316/224498296982",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/CKRI1ahQprd",
+  "title": "11월은 12년만에 우승팀 팬이 되었어요🏆",
+  "published_at": "2026-11-30T15:03:00.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

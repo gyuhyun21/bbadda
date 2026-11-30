@@ -1,0 +1,23 @@
+{
+  "id": "news-a0cdc535",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "https://www.2news.co.kr/",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKOW9tOFZLN1pJQVJOdGk3dXNHQ3NPQnBYbmJ4M0ZYa2x2S2NzdEp2Unc3V2NnRGNvVU40ZGc1d0I2VTZKM2ZZdXFsWkxSdUtxV3hYeGNEdnhNQzdtSUhTdy1GdlFuZFha?oc=5",
+  "title": "김도영, FA 김태군·김호령 향해 공개 러브콜",
+  "published_at": "2026-11-30T03:00:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "news-c4fe8d03",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzYTEzVzNfaHdGby1mZS14ZGVWZlhyUE5tUXlMTzV3c1dyNDctSHoxX3hqLXlGbW5vbEJOZXdpOWEzLVV3RTMzNkExYnBKdW1tNENTYlpTVGZ2U01YSkd3VEVQa0E0UzF6aUpidjVGMNIBb0FVX3lxTFAzYTEzVzNfaHdGby1mZS14ZGVWZlhyUE5tUXlMTzV3c1dyNDctSHoxX3hqLXlGbW5vbEJOZXdpOWEzLVV3RTMzNkExYnBKdW1tNENTYlpTVGZ2U01YSkd3VEVQa0E0UzF6aUpidjVGMA?oc=5",
+  "title": "'日사회인 야구→입단테스트→육성선수→억대 연봉 코앞' SSG 29세 좌완, 12월 5일 '품절남' 된다!",
+  "published_at": "2026-11-30T03:29:23.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 83,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aWXV5RnY5UXc0YmxiVnZreldIM0VjanlfV0xvcy1MRDF0am9OQWhYUXhBVDVseFBhQjdZbkMtRVFONEZGbUZuUTVTMERQdmtodXJrSldVampBN0xkRU5iYnFCMUYzWGF3SWgxQXF1SU5rNkFQa3c?oc=5"
+    }
+  ]
+}

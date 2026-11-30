@@ -1,0 +1,32 @@
+{
+  "id": "news-6f910599",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "더게이트",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QWnRyak1mU3FncjVoRW05bFlOTjJEQmZvUVc1cC0wYmd5cjI5Y19uRnpXS2NBLTFWT0FXNGNhbHB5eWhkLXhTbTVMV1JnUHlmemNwdFBUUzgxclc3TWdrX1EtRE9JNUlR0gFsQVVfeXFMT1hvcEYwam01X1V6enpBRXZjcjRKblc1eUpSSWdpRUxzMU5sVWVoX2s5bTJHMU9tVE43Q0hfRkRzRDZCbjJnN2R0ay1KVV8yeVRZOU5pc1F3dGdkSHdySFBSbTNzWTMwQU5UTktC?oc=5",
+  "title": "비 오는 도쿄 시부야에 ‘오픈런’ 행렬…LG 트윈스 일본 팝업에 700명 방문, 현지 팬도 “또 와 주세요!”",
+  "published_at": "2026-11-30T05:25:07.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 83,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WRm05U1JYSmNJSERCSi1ORERCYmNFVzhza2JONkllZVZqaTdsU3ZWUlFGSV9rX3VLd3BOMVFBY2I0VnVQN3U5dWNXZG16Z0duMmRBOWwxX2FlQmZOM3J2V3prTVc5TmFTUnhBWnJtRjFvQQ?oc=5"
+    },
+    {
+      "source_name": "재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UWDJYYkxvSzNmVWhIbkN4ckd0NDZvRXp3ZHU3ZXJIdmdnaHNkQVk2U2FfNEtkZXUzUUZTSVhWeVZXb011TGVOYVV6Zw?oc=5"
+    }
+  ]
+}

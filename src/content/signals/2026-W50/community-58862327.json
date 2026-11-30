@@ -1,0 +1,24 @@
+{
+  "id": "community-58862327",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "엠엘비파크",
+  "url": "https://mlbpark.donga.com/mp/b.php?id=202611300120365466&p=1&b=mlbtown&m=view&select=spf&query=MLB&site=donga.com&pos=reply",
+  "title": "이마나가 완전 헐값 계약 이네요",
+  "published_at": "2026-11-29T15:37:50.766Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "excerpt": "... MLB X 롯데ON 첫구매 최대 5천원 혜택! 내 취향에 딱 맞는 브랜드별 혜택+중복 쿠폰!…",
+  "metrics": {},
+  "scores": {
+    "hot": 62,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

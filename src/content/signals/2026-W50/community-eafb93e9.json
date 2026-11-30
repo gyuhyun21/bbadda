@@ -1,0 +1,24 @@
+{
+  "id": "community-eafb93e9",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 FEEDER",
+  "url": "https://blog.naver.com/billionseed/224497855433",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/5H1zs4scAQV",
+  "title": "\"벌금 3번에 집행유예까지 받았는데…\" 전 국가대표 감독의 5번째 음주운전 결말",
+  "published_at": "2026-11-30T12:50:00.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

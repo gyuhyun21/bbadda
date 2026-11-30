@@ -1,0 +1,23 @@
+{
+  "id": "news-02ba934d",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "www.xportsnews.com",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yMnZhdFRqLXpNbWpzMVR0NEhHcDR2NEwxVTdhaVdkM1JPUmk3em9taXBSYkFtMjN4MkNTQW5IbksxY2JZbE1SWGZHVTVoX1p5UGJLaw?oc=5",
+  "title": "\"개척 정신 높이 평가\"…'미국 진출' 여자야구 김라경·김현아·박주아, 일구상 특별공로상 받는다",
+  "published_at": "2026-11-30T04:16:03.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

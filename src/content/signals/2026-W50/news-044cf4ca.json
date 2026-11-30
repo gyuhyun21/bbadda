@@ -1,0 +1,24 @@
+{
+  "id": "news-044cf4ca",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "hanwha",
+  "teams": [
+    "hanwha",
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "엑스포츠뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LYk5QMUl2TEZ1UGRZWWtsVE9BN2liN3JuUzlZZ1dhZThEWWU5REdsSEVmcVMxRG82N1F2Q0hnREhmLWVfMlNPaTVxS1FwRTQ3eFBzMw?oc=5",
+  "title": "'294억 전망' 노시환 대반전+진짜 미국행? \"훌륭한 영입 될 것\" 유력 행선지 등장…막판 극적 계약 터지나",
+  "published_at": "2026-11-29T23:23:36.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 81,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-24ba735a",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://www.sportschosun.com/baseball/2026-11-30/202611300100184550017118",
+  "title": "\"트레이드, 처음은 아니지만 아직 조금 어색해\"…키움 정철원 \"인연은 없다, 신인이라는 마음으로 녹아들겠다\"",
+  "published_at": "2026-11-30T06:24:54.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "트레이드로 키움에 온 정철원이 \"신인이라는 마음으로 녹아들겠다\"고 말했다고 스포츠조선이 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "정철원 \"신인이라는 마음으로\""
+}

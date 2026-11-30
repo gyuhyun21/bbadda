@@ -1,0 +1,24 @@
+{
+  "id": "community-3d9d614a",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 정카카의 일상",
+  "url": "https://blog.naver.com/09kwangsoo/224498355143",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/FcOMK6T5ilf",
+  "title": "KBO 아시아쿼터 이와시타 15만 달러 계약, 기존 외국인선수와 무엇이 다를까?",
+  "published_at": "2026-11-30T15:43:00.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

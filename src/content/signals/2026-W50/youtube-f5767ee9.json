@@ -1,0 +1,26 @@
+{
+  "id": "youtube-f5767ee9",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "오늘의 감자🐹",
+  "url": "https://www.youtube.com/watch?v=_a1NpHHio8w",
+  "title": "삼성라이온즈 카퍼레이드쇼 #라이온즈 #삼성 #구자욱 #흥 #싸인 #추천",
+  "published_at": "2026-11-30T06:45:39Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 226,
+    "likes": 3,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 46,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

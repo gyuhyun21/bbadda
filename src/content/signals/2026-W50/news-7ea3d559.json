@@ -1,0 +1,23 @@
+{
+  "id": "news-7ea3d559",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "위키트리",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESDJfcE83YmQxdV9YYzlfVzY1dnRBdFBWaVBvN1hiSWlHcEoyUThDZjhDSTMtU09vN3RaeG9BTzA0aUxwbWFIMHFLbDJ0aFdkVHBLNVpn?oc=5",
+  "title": "2년 열애 끝에… 오늘(30일) 깜짝 결혼 소식 전한 ‘프로 야구선수’",
+  "published_at": "2026-11-30T03:09:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

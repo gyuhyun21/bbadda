@@ -1,0 +1,24 @@
+{
+  "id": "community-2987afcb",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 kbo insider",
+  "url": "https://blog.naver.com/kboinsider/224498058928",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/UhzzV2oTkX",
+  "title": "KBO 구단이 FA를 못 사는 진짜 이유: 캡·래리 버드·보상·다년계약 4중 구조",
+  "published_at": "2026-11-30T12:58:00.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

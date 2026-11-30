@@ -1,0 +1,23 @@
+{
+  "id": "news-b80508b8",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠동아",
+  "url": "https://sports.donga.com/sports/article/all/20261130/135116201/1",
+  "title": "나란히 수비상 받은 키스톤 콤비+FA 중견수도 고정…SSG 센터 라인, 더 견고해진다",
+  "published_at": "2026-11-30T07:16:15.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "나란히 수비상을 받은 키스톤 콤비에 FA 중견수까지 자리를 지키면서 SSG 센터 라인이 더 탄탄해졌다고 스포츠동아가 짚었다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "수비상 키스톤, 센터 라인 탄탄"
+}

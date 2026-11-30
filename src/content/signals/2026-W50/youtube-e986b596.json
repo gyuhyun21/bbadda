@@ -1,0 +1,32 @@
+{
+  "id": "youtube-e986b596",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "source_name": "스포츠이야기",
+  "url": "https://www.youtube.com/watch?v=f-HEXtMHSgM",
+  "title": "SSG 한두솔 결혼! 미지명·日 사회인야구·입단테스트 딛고 선 인간승리 좌완의 새 출발 #한두솔 #SSG랜더스 #결혼 #인간승리 #입단테스트 #육성선수 #프로야구 #KBO",
+  "published_at": "2026-11-30T03:03:51Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 479,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 42,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "내외일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aNnVZWVpUeUFfX2dZVFZ6cUVZUHFBTzRRbC1PRDVuWlY2VnBWOU9FTGdCSFpuVnFHY0ppSkh2cEFUbFlGTFU0M2dzd1VDbDRtUWVIcXA5R2J4WFQ0RWV1SjJKNmlzaUk5U29DaXJkbw?oc=5"
+    }
+  ]
+}

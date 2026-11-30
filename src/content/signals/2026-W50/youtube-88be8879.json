@@ -1,0 +1,27 @@
+{
+  "id": "youtube-88be8879",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha",
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "이영우의 라이브 TV",
+  "url": "https://www.youtube.com/watch?v=5U7JaRT5J6Y",
+  "title": "한화 불펜 보강 위해 롯데와 트레이드? 롯데 현도훈,김강현 영입 가능한 트레이드 전격 분석! #한화이글스#한화 이진영#황영묵#롯데자이언츠 #kbo리그#이글스tv",
+  "published_at": "2026-11-30T07:00:26Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1293,
+    "likes": 109,
+    "comments": 15
+  },
+  "scores": {
+    "hot": 87,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

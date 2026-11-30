@@ -1,0 +1,29 @@
+{
+  "id": "news-e3e768c3",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QV2g5UDNLdk5fNElTdkdDS1pNcnhEb2tRZEdNX0NjMTdXcFdqLTVTY3BqTk5iYzdvM1RKNUNxY3Z6OHRRaGh4VDBiNVhuYzh0V0lXS1pZdzRqNG0tdFZmc1dnYjk3emUyT2fSAW9BVV95cUxQSk5Eb3BHdjlyejNoX3pKWWp1RXhoZlJLODFVNVdFbzlaY20wUkRsM0RlajhMcERXMDVCV21xOVF3ZHdsZmhubUYtaFUxamZxazdiMlBvU2RhMVFheVpabncxTEwtYVhEdzJ1UVJzdUU?oc=5",
+  "title": "로컬보이 '원구' 향한 박진만의 진심 \"FA로 이적하면 엄청 힘든데... 내가 해봤어\" 강민호와 같은 맥락",
+  "published_at": "2026-11-30T04:29:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 83,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52b2NxajlSOFBIOTFSdTVQNVdJVlR5VjZUaGFENThsZXIzRS1qNjR1a3JGN1pSYm5XQ1ZnSGN3dTFiQzhVTjZCUkx4cFJkUGRqNm9oeTJQeVFISHVjQ3JUMEcwZlBZVU95eFJkQ0VyU3EteXlVZnc?oc=5"
+    }
+  ]
+}

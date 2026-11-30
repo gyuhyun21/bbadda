@@ -1,0 +1,22 @@
+{
+  "id": "news-9d677652",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "뉴스1",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PRWVqaWVUaXh2dWR3VDF6QTZHbEgtOXN0Zk1NbElrWGZVTXlNLUhwOGRYeEJmTU9HMUtvR2JUYVJJd3pDV2lYS1gzLWZHZUNwdE80bHE2aw?oc=5",
+  "title": "프로야구 LG, KBO리그 최초 해외 협업 상품 팝업 행사",
+  "published_at": "2026-11-30T06:35:09.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

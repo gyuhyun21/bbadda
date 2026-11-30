@@ -1,0 +1,23 @@
+{
+  "id": "news-494f0ae2",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "조선일보",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVS0yR3JKclVFNXBpWkdZdVZMSURDeE1SbHBCdFVIZ09zTEZkN0JoSTZKbFRSRkVjc2xxSEdvVnFSVDBoRENLdnRHR3hjeVRicjNJUUtCem1pazItOHMxYVJaWURWVkd5RVYtRnFKZXVKdVRsaW9FbWU5WnVFbUZibUFhaw?oc=5",
+  "title": "\"이렇게 길게 빠진 건 처음\" 그래도 3년 연속 1차 목표 달성…'30홈런 거포' 탄생 꿈 아니다",
+  "published_at": "2026-11-29T23:45:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

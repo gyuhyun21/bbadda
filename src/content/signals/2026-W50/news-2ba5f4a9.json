@@ -1,0 +1,23 @@
+{
+  "id": "news-2ba5f4a9",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "https://www.mlbkor.com/",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zNTQ0TGJqQUw3QXZVWGRmZXRhbDloRnhES05XZG9BWTk0Zm9oZ1FHSmtZRUg3VFZIMURHWVdoYUJyRzd6X2h5dnFQeFdiVEJtWGpnZHdQU3g1bjc4Uk1LQzVUT2Z6cnc?oc=5",
+  "title": "'295억 전망' 버저비터 계약 따내나? 노시환 왜 갑자기 세인트루이스 영입 유력 후보로 떠올랐을까",
+  "published_at": "2026-11-30T01:23:43.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

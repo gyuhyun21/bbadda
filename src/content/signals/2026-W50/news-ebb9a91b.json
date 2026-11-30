@@ -1,0 +1,23 @@
+{
+  "id": "news-ebb9a91b",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93SThZNnU4d0EwaUJSYmg2QUJOWFFudTVTempSaWtvTkEybkRmbHRPQ3hIb2hKVnlfY0xoaFUtdlYtV2k2TkFPczRyOF81eFRqRHVWQW0xX2xCMzA?oc=5",
+  "title": "다시 9회에 울려 퍼질 사이렌, 마무리 복귀에도 고우석이 담담한 이유",
+  "published_at": "2026-11-30T06:10:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-7f090dcd",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠경향",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13WXBUVEh1bjVHOXhfdllsZ0tRb250TFQ1UlVwNkNRcmF3ZGhLR3Ztd2pIc1dzX1JmOWpfRGI0Y1dNWlhYWnFtTnN3aE5jVC01amR0RTZlRUJQcVViNGfSAWNBVV95cUxPWkszZjBKcHhGMy03c1laTnRRaEZoY2E4YlZOaWZIVU5ZSTJIQ0M3enVWeXlHNjVPcGxnZ19XUG5XQzhEYVlfRHFKMzRmUE5uT1RNSGd3cGpuajBncFFZQ2xiTmM?oc=5",
+  "title": "‘직장폐쇄 임박’ 어수선한 MLB 스토브리그, FA 계약 속속 나오는데···노시환, 포스팅 마감 직전 ‘버저비터...",
+  "published_at": "2026-11-30T06:23:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "community-7d30cb04",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 잡동사니",
+  "url": "https://blog.naver.com/dysum/224498090361",
+  "title": "[야구이야기] 2027년 프로야구 스토브리그 FA계약 현황 총정리 (11/30기준)",
+  "published_at": "2026-11-30T12:39:00.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}
