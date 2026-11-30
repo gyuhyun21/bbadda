@@ -1,0 +1,24 @@
+{
+  "id": "community-d524824f",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 매일매일 트렌드 노트",
+  "url": "https://blog.naver.com/croso2/224499161541",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/BBbpz7Q386F",
+  "title": "이범호 감독 그린 위에서도 우승? 70타 기록 대반전",
+  "published_at": "2026-12-01T06:10:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

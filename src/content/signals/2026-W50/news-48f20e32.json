@@ -1,0 +1,20 @@
+{
+  "id": "news-48f20e32",
+  "issue": "2026-W50",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "source_name": "동아일보",
+  "url": "https://www.donga.com/news/Sports/article/all/20261201/135118601/2",
+  "title": "가을야구 끝나자 겨울야구… 팬들은 즐겁다",
+  "published_at": "2026-11-30T19:30:00.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "동아일보는 가을야구가 끝나자 이벤트 매치 같은 '겨울야구'가 이어지며 팬들이 즐거워한다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 30
+  },
+  "sentiment": "neutral",
+  "brief_ko": "가을야구 끝, 이제 겨울야구"
+}

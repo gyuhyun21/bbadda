@@ -1,0 +1,26 @@
+{
+  "id": "youtube-ecc4d58d",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "youtube",
+  "source_name": "이글스라인업",
+  "url": "https://www.youtube.com/watch?v=8vMjUrtIXBA",
+  "title": "한화 박준영이 말한 목표는 2경기…숫자만 보면 놓치는 이야기 #한화이글스",
+  "published_at": "2026-11-30T16:15:35Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1925,
+    "likes": 18,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 53,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

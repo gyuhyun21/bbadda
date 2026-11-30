@@ -1,0 +1,23 @@
+{
+  "id": "news-c2beedc3",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "쿠키뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43dWFUREItTnRBOGEtWjQ1cktIREdyWUZxMS1XVEVoYTJsZncweUlrcHRvY1ppSEhFTk9xRlZyRDNSVzRYYlBzX252OWx5NTZqZzB3WUpRa2VqRjBQcXR0aUhDMA?oc=5",
+  "title": "PO 지배한 후라도, 시리즈 MVP…삼성, KIA에 3-2 신승 거두고 한국시리즈 진출",
+  "published_at": "2026-11-30T08:30:05.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

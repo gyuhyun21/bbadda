@@ -1,0 +1,23 @@
+{
+  "id": "community-06669101",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 스포링크",
+  "url": "https://blog.naver.com/link_wow/224498895832",
+  "title": "옵트아웃 가능했던 양의지, 굳이 FA 선언한 진짜 이유",
+  "published_at": "2026-11-30T23:01:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

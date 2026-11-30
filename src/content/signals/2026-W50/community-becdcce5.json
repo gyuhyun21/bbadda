@@ -1,0 +1,24 @@
+{
+  "id": "community-becdcce5",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 이슈 읽는 J",
+  "url": "https://blog.naver.com/rebirtharmy/224499121654",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/LpgfHIOfLiB",
+  "title": "KBO FA A·B·C등급 차이 총정리｜보상선수·보상금·보호선수 20명과 25명의 의미",
+  "published_at": "2026-12-01T04:33:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

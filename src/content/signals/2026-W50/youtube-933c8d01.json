@@ -1,0 +1,26 @@
+{
+  "id": "youtube-933c8d01",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "youtube",
+  "source_name": "레알이글스",
+  "url": "https://www.youtube.com/watch?v=qLGvEFY3qgw",
+  "title": "[레알이글스 분석] 내일 오전 7시 마감! 노시환 세인트루이스 가짜뉴스 실체. 피츠버그·휴스턴 협상 결렬 이유!  노시환 잔류 확정 시 한화 외부 FA·페라자 운명은?",
+  "published_at": "2026-11-30T16:00:10Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 2043,
+    "likes": 35,
+    "comments": 5
+  },
+  "scores": {
+    "hot": 61,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

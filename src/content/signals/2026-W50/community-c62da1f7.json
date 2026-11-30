@@ -1,0 +1,23 @@
+{
+  "id": "community-c62da1f7",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 G군2세의 기록보관소",
+  "url": "https://blog.naver.com/ham6870/224498961898",
+  "title": "불꽃야구 시즌 2 제 26화(61화) - vs 독립리그 대표팀 대국이자 승리를 향한 마지막 발걸음 편",
+  "published_at": "2026-11-30T23:47:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

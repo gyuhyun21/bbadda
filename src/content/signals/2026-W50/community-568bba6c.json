@@ -1,0 +1,24 @@
+{
+  "id": "community-568bba6c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 스포츠를 쓰는 남자",
+  "url": "https://blog.naver.com/qudckd1399/224499062741",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/DGkolY6BBZR",
+  "title": "SSG가 구자욱까지 영입한다면 신세계의 스포츠 마케팅에도 기대해 볼 만한 이유",
+  "published_at": "2026-12-01T02:04:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

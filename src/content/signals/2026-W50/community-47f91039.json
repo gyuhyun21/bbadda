@@ -1,0 +1,30 @@
+{
+  "id": "community-47f91039",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte",
+    "doosan"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 오늘의 메시지함",
+  "url": "https://blog.naver.com/todaymessage12/224498989405",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/972zTzdfHMC",
+  "title": "2027 KBO 보류선수 명단 공시, 총 568명 확정! 롯데 최다 62명·두산 외국인 선수 전원 제외",
+  "published_at": "2026-12-01T00:12:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "경상일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RQWhybkg5cHpxZzhla2JkRmphX1Z3aFhTMmZKQ2ZSWmFDR1VHYVlxN21xSGxGeFctY1NFOFpkTjEwN3NBNXNMV1RJUXh0UW43UmZYdUtIYXRVTUZRTGV1NWRxaUxoS2JUOVNsVg?oc=5"
+    }
+  ]
+}

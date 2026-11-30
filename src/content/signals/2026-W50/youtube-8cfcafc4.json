@@ -1,0 +1,26 @@
+{
+  "id": "youtube-8cfcafc4",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "youtube",
+  "source_name": "꿀반장TV",
+  "url": "https://www.youtube.com/watch?v=1YOCGwL42AU",
+  "title": "이의리 감싼 대투수 양현종ㄷㄷ #양현종 #이의리 #기아타이거즈",
+  "published_at": "2026-11-30T14:30:52Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 4918,
+    "likes": 82,
+    "comments": 2
+  },
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

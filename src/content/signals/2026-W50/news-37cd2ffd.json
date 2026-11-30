@@ -1,0 +1,23 @@
+{
+  "id": "news-37cd2ffd",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠월드",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUZnlpZno0WmtFekhMbjkyRkxlbC1vSXJBR09CV3FEWmpiVGxOU1NwVnlvamhhXy1YRXNUX0lBSGJ0eWFEZ1R3RE5aZW1nQm91STR0OUxPaWJRdDF5dERiLWNR?oc=5",
+  "title": "[SW포커스] 5년 기다림 끝 폭발한 ‘거포 본능’… 신인왕 허인서의 기대되는 미래",
+  "published_at": "2026-11-30T21:00:00.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

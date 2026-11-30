@@ -1,0 +1,24 @@
+{
+  "id": "community-9bf41f86",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 스포츠루",
+  "url": "https://blog.naver.com/sportsroo/224498923819",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/7qISe6OIwtp",
+  "title": "양현종에게 직접 내야수비 배운 날…구로구리틀야구단의 특별한 하루",
+  "published_at": "2026-11-30T23:21:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

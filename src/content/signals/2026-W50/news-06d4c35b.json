@@ -1,0 +1,23 @@
+{
+  "id": "news-06d4c35b",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠경향",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hYWdNYUFoYWprakJyVk8ySGozb3BSRTI5M3d2Y0hkdE44czYyQ2V2OUY2MFJQQ1RpYlVialVybTlwMHJVOTBVQmZFRldVZXJLODBVSUttS0lETFFETVHSAWNBVV95cUxPc0dsN3p2OUxtMkdDWFJsR0RYWl9iVnRhYy1rVlNoUmNpY1RGR19ON1o0QnVSZ3VXbHlCejl4SzF3NlVOemRVRkRia2JibUQ1MW5IUFZJQlN4QXFNMlgxQ0QtcEk?oc=5",
+  "title": "오늘도 ‘수비 달인’은 실수를 복기한다",
+  "published_at": "2026-11-30T21:00:00.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

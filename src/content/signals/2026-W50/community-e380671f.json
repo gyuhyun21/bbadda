@@ -1,0 +1,23 @@
+{
+  "id": "community-e380671f",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 9회말 투아웃",
+  "url": "https://blog.naver.com/health-119/224498185134",
+  "title": "FA 22명 중 계약 4명, 이적은 0명…12월 2일이 '진짜 개장일'인 이유",
+  "published_at": "2026-11-30T22:09:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

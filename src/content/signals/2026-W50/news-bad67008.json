@@ -1,0 +1,29 @@
+{
+  "id": "news-bad67008",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53ODRXcVc4ckNTR0FzNS1VTzNsRGdpUk8xSUN0VklaRHVxdlFvS3ZuTHA0RXg1WUIxTnM1V3lGMW9VNUJKTVBIaENEb3ZGSWxUUFo5NFJhakFJcXBuMks5VWRTMUxGd041YVlwcDBFd9IBb0FVX3lxTE53ODRXcVc4ckNTR0FzNS1VTzNsRGdpUk8xSUN0VklaRHVxdlFvS3ZuTHA0RXg1WUIxTnM1V3lGMW9VNUJKTVBIaENEb3ZGSWxUUFo5NFJhakFJcXBuMks5VWRTMUxGd041YVlwcDBFdw?oc=5",
+  "title": "노시환 관심 있는 MLB 구단 있긴 있다! 美 기자가 직접 밝혔다→촉박한 시간과 이적료는 변수",
+  "published_at": "2026-11-30T15:01:00.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 98,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2RnQ0ZkRqeVZKbnJ6aEhvS0c5aFBLN29KZHJ0X09GRWFvVm1FdGpCX25QLXJDeldkWFpOOHZ6MkVYNVgxbUg0d0d5bk1jYXJ6djhQS3RkOU9ENzZHbm1UVlVzdUs4ZHN3RlBwblZRSmRCMHJXV2c?oc=5"
+    }
+  ]
+}

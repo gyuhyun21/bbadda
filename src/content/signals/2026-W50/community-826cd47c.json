@@ -1,0 +1,24 @@
+{
+  "id": "community-826cd47c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 머니 살롱",
+  "url": "https://blog.naver.com/dopalink/224490446502",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/6R7AJDPFDg3",
+  "title": "\"외국인 연봉 상한 100만 달러라던데\".. 오스틴은 어떻게 200만 달러를 받았을까",
+  "published_at": "2026-12-01T05:10:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}
