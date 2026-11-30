@@ -1,0 +1,23 @@
+{
+  "id": "news-1fae6dcf",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스페셜타임스",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xUm4xc0g2VUdaYVR1c2lZbHl6Tzg2WEMwSVUxQmpiZmhXdFI1VE1xbDhfM0VXeVpod09PNUZmaXExR0I1dldOMjE0Q2VuZ2xBTDRPY0NnMUgzUktJNlp6Y19jQ2tFRV9teDdyTWVHYjkzbTA?oc=5",
+  "title": "경기도 이천 H1클럽, 제43회 골프대회서 110명 앞 이범호 감독 70타 우승",
+  "published_at": "2026-11-30T08:05:21.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

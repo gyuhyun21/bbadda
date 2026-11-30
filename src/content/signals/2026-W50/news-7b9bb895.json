@@ -1,0 +1,24 @@
+{
+  "id": "news-7b9bb895",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "조선일보",
+  "url": "https://www.chosun.com/sports/baseball/2026/11/30/MRRWKM3GGFSTMOBRMFSGGZLBGU/",
+  "title": "[오피셜] 롯데 유강남-한현희-노진혁 전부 묶었다! → 연봉 계약하게 된다. 2027시즌 보류선수 확정",
+  "published_at": "2026-11-30T09:50:00.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "롯데가 유강남·한현희·노진혁을 모두 2027시즌 보류선수로 묶었다. 이들은 롯데와 연봉 계약을 하게 된다고 조선일보가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 99,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "유강남·한현희·노진혁 모두 보류"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "community-e0e9d7dc",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "엠엘비파크",
+  "url": "https://mlbpark.donga.com/mp/b.php?id=202611290120353253&p=1&b=mlbtown&m=view&select=spf&query=MLB&site=donga.com&pos=reply",
+  "title": "선발도 아니고 2300만 말이 되나요?",
+  "published_at": "2026-11-27T15:00:00.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "excerpt": "... MLB X 롯데ON 첫구매 최대 5천원 혜택! 내 취향에 딱 맞는 브랜드별 혜택+중복 쿠폰!…",
+  "metrics": {},
+  "scores": {
+    "hot": 43,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

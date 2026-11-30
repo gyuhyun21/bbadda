@@ -1,0 +1,27 @@
+{
+  "id": "youtube-d1d9318e",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "LGTWINSTV",
+  "url": "https://www.youtube.com/watch?v=uRk-2MbUh1o",
+  "title": "Twins The Original : 직면(直面) - Face it, Carry on",
+  "published_at": "2026-11-30T08:59:10Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 38770,
+    "likes": 2697,
+    "comments": 133
+  },
+  "scores": {
+    "hot": 98,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

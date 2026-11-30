@@ -1,0 +1,23 @@
+{
+  "id": "news-0b7850ee",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "더게이트",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6a0xVMko1ZjV0eGd0dUN0VjI4Z2N3RzRhUUlvbW9XY3BkT1hwOHMxaEdkY2RjaXoycnBwZ2F1RTlSaFMtN3JRT1I3LS1tWExndjNmNk5SU0RzeDRCcmtRRWV6cDJRTG5pb1HSAWxBVV95cUxNSWJoYy1OS1lqd19zbEx5VWNPZkphcF9ndmFQZFlxRTdXeUhpQlQ3MTdJZG4ybVRUak1RWUx4V0dZNHNLTkZYNjdEcVZoQnpzcjB0TXhNVXIwUDgtZENoWktCbHJNRjhZd0ROTzg?oc=5",
+  "title": "골프장에선 꽃범호 감독이 챔피언…제43회 KBO 야구인 골프대회 우승, 최다 버디상까지 2관왕",
+  "published_at": "2026-11-30T08:00:10.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

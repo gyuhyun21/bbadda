@@ -1,0 +1,22 @@
+{
+  "id": "news-5a2fff92",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "대구신문",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yeEF1b2JaQ21oNkh5X1B6clRCYjJid0J2MEVFdE5VNklNYVM5bi0ySWFyV2tBYUVNcnBDRWZQWmhIOEV0MG5qdGtYVV9iX1daekFFMXJTbkQyb1FwRmVGbmdCQnI4dEV5Rmd3?oc=5",
+  "title": "우승의 기쁨도 잠시…삼성, 집토끼 사수 ‘비상’",
+  "published_at": "2026-11-30T12:15:36.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 80
+  },
+  "sentiment": "positive"
+}

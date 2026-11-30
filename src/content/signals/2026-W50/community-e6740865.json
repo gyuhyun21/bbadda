@@ -1,0 +1,22 @@
+{
+  "id": "community-e6740865",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 메이드 스포츠",
+  "url": "https://blog.naver.com/madesports/224498244269",
+  "title": "[롯데] 롯데가 테스트한 다케다 아이토, NPB 461경기 타율 .217 기록 정리… 김호령 대신 이 카드...",
+  "published_at": "2026-11-30T19:20:00.000+09:00",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

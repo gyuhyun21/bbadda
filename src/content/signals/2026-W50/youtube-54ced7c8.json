@@ -1,0 +1,27 @@
+{
+  "id": "youtube-54ced7c8",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "크보쌍둥이",
+  "url": "https://www.youtube.com/watch?v=Ef5-CvsIVBc",
+  "title": "[11.30 FA 소식정리 소통라이브!]   #엘지트윈스 #삼성라이온즈 #롯데자이언츠  #두산베어스 #기아타이거즈 #한화이글스 #kt위즈 #ssg랜더스",
+  "published_at": "2026-11-30T12:23:37Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 21077,
+    "likes": 91,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 58,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-4f394c73",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "네이트",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NbXQ2UkktbU1Qa1lhdUg0QW53NnhJVmFJaGlkbDBWRkVmdHFPRVJSMWkybThLU2JDUjNNMElxLXR4a09HSHBIc1p3QnQybDBmSkpPWFFn?oc=5",
+  "title": "노시환의 ML행, 언론이 만들어주는 게 아니다…후보 구단은 두 자릿수, 구단발 영입 보도는 '제로'",
+  "published_at": "2026-11-30T07:53:00.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

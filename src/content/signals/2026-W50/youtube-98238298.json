@@ -1,0 +1,27 @@
+{
+  "id": "youtube-98238298",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "SSG랜더스",
+  "url": "https://www.youtube.com/watch?v=_9aGA_J0KoA",
+  "title": "그때 야키니쿠는 내 맛 최애였잖아🥩🔥 맞잖아😚 #후니하니 그리고 #정이",
+  "published_at": "2026-11-30T11:07:29Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 13960,
+    "likes": 1737,
+    "comments": 283
+  },
+  "scores": {
+    "hot": 93,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

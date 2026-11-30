@@ -1,0 +1,29 @@
+{
+  "id": "news-dc4987b4",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "kia",
+  "teams": [
+    "kia",
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "노컷뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mZTBJRHdwZUNNVjZzZ0poMWtPM2JFMm5hN191N2wzWmJLVEJTNjR0OGthREI3Qkk0Z2l4UlZkMVJVVjNXS1BDWm9RM0owOGkwNUE?oc=5",
+  "title": "KIA 이범호 감독, 골프로 恨 풀이?…삼성 후원 대회서 우승",
+  "published_at": "2026-11-30T08:14:52.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 82,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LZE5PTHJWR0cyVThWZUxWV0hqUEhsOERzZWtWYVNqeG55TlNPNVlQa2pEcFV1VTgzT2kyZ1l2ZVlKaks1X2RsQU1aNEplRklRcTNyT2d3?oc=5"
+    }
+  ]
+}

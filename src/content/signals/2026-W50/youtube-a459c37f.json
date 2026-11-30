@@ -1,0 +1,26 @@
+{
+  "id": "youtube-a459c37f",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "youtube",
+  "source_name": "여름의 늠름한 하루(Summerism25)",
+  "url": "https://www.youtube.com/watch?v=skahgX3VRVs",
+  "title": "두린이는 비시즌이 없습니다 #두산베어스 #두린이",
+  "published_at": "2026-11-30T11:03:10Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 781,
+    "likes": 10,
+    "comments": 3
+  },
+  "scores": {
+    "hot": 50,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

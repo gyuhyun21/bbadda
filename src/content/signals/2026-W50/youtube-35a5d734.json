@@ -1,0 +1,26 @@
+{
+  "id": "youtube-35a5d734",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "youtube",
+  "source_name": "스포츠조선",
+  "url": "https://www.youtube.com/watch?v=xtAxHa3Ixoc",
+  "title": "NC 다이노스 이호준 감독 강력한 티샷",
+  "published_at": "2026-11-30T08:45:01Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 246,
+    "likes": 2,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 37,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

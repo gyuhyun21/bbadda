@@ -1,0 +1,26 @@
+{
+  "id": "instagram-48205fcb",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @ssglanders.incheon",
+  "url": "https://www.instagram.com/reel/DgXWETjK45w/",
+  "title": "SSG 랜더스 공식 인스타그램: GOGI FIGHTER🥩 - 🎤MC 후니하니정이",
+  "published_at": "2026-11-30T12:00:02+0000",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "likes": 2204,
+    "comments": 27
+  },
+  "scores": {
+    "hot": 67,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

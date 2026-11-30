@@ -1,0 +1,29 @@
+{
+  "id": "news-bea1b75a",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SNkhEWW1IRXVfREo4bHlTajNQRXp5T09DMnc5VjNxNEtQdWJiX05RSDh1YWpCa1ZhRzZ1UGZwN05LZjhuc2VrZGZ4RUpnUG42Yy1JYlBDV2ZRZ2ViaHpQYldnbkdUNjRLMmN0b2dxWdIBb0FVX3lxTE9SNkhEWW1IRXVfREo4bHlTajNQRXp5T09DMnc5VjNxNEtQdWJiX05RSDh1YWpCa1ZhRzZ1UGZwN05LZjhuc2VrZGZ4RUpnUG42Yy1JYlBDV2ZRZ2ViaHpQYldnbkdUNjRLMmN0b2dxWQ?oc=5",
+  "title": "‘스토브리그 마감 임박’ ML 하루 만에 12명 5000억 계약, 그런데 노시환·구자욱·원태인은 무소식",
+  "published_at": "2026-11-30T10:40:00.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 83,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wdVVTRmF6djh1SEoxTlJCSUhnSU9sNUNwMU8tc2M4a2YwX01mcG9pNmRQMVkzVF9jQUEySy11VDhPQ3B4N0xHZzVadnptczJYamlRTg?oc=5"
+    }
+  ]
+}

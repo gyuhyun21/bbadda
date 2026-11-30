@@ -1,0 +1,30 @@
+{
+  "id": "community-351fd30a",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 핑크어흥 님의 블로그",
+  "url": "https://news.livestoryforge.com/8441",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/8F3jtuXh5ZY",
+  "title": "월드시리즈 우승 투수 듀브론트, 39세 베네수엘라 리그 다승 공동 1위로 건재함 과시",
+  "published_at": "2026-11-30T21:05:06.000+09:00",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "MHN스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45VmlEUXlOVlV2WU1aZVhYbVhIS0JCNEpTWlJjZVd1Z1RGeEI0WDRqeE91OFVXXy05TWs3RVduMlJnMXJibkVoZFBhY1hadGRjRWlqVS0xVW5Uc3ZoQWJuazdvYw?oc=5"
+    }
+  ]
+}

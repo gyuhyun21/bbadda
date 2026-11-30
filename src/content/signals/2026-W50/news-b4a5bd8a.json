@@ -1,0 +1,23 @@
+{
+  "id": "news-b4a5bd8a",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LbnJmMDdjQTJiN181aXlQNWNXbEs5Q2xjYTlRNEU0OUNVWVgzWkFFZHFQMkhJMklJRF9VbzRIRkNxbHdsRHpHZFNiZnhXSGVZNXNTNmRicDIxU0NuTHhZX0V6NUdVVm1qRl9hQ2QwZExjUlBGak9KMkFCbXFIQQ?oc=5",
+  "title": "[포토] 염경엽 감독, 야구인 골프대회 메달리스트상 수상",
+  "published_at": "2026-11-30T06:34:34.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

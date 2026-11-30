@@ -1,0 +1,26 @@
+{
+  "id": "youtube-73ff6ede",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "라이온즈백서",
+  "url": "https://www.youtube.com/watch?v=dynKzM8KAXM",
+  "title": "강두기 대역이 진짜 삼성 선수가 됐다… 김동진의 야구 인생 #삼성라이온즈",
+  "published_at": "2026-11-30T10:15:33Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1904,
+    "likes": 33,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 55,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

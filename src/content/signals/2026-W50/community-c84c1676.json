@@ -1,0 +1,24 @@
+{
+  "id": "community-c84c1676",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 이우창의 일과 생각",
+  "url": "https://wcmania.tistory.com/4",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/HNUUwp3esy",
+  "title": "야구를 좋아하지 않았던 야구게임 마케터",
+  "published_at": "2026-11-30T21:43:22.000+09:00",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "community-be8a7415",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 인폼올 | 알아두면 이득인 오늘의 정보",
+  "url": "https://blog.naver.com/inform_all/224498803753",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/841eK1xAxpL",
+  "title": "김호령 FA 협상, 개장 보름째 잠잠한 이유…이 등급이 변수",
+  "published_at": "2026-11-30T21:35:00.000+09:00",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

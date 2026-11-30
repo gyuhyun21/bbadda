@@ -1,0 +1,24 @@
+{
+  "id": "news-2ef96589",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "ssg",
+  "teams": [
+    "ssg",
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "www.newsq.co.kr",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wS0haTE9qeEpsc1hpbzFfZGplRjBFQjdyenRNNC1LMW11TFlySW90Zm9QMUJDcUg2ZkNxZ2lBbEhqUDRMc3dhLUhmMURoV0NIS1Y3UXZYekpEQWFwQjJGT0VoZ2FMUVIteWc?oc=5",
+  "title": "쏟아지는 이벤트 매치, 달라진 야구장의 겨울",
+  "published_at": "2026-11-30T08:04:41.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

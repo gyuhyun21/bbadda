@@ -1,0 +1,26 @@
+{
+  "id": "youtube-9e9f8bb9",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "youtube",
+  "source_name": "이글스라인업",
+  "url": "https://www.youtube.com/watch?v=5ax7Cdv1IkA",
+  "title": "데뷔 첫 공을 넘긴 김태연, 두 번째 홈런까지 1523일? #한화이글스",
+  "published_at": "2026-11-30T10:15:06Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1298,
+    "likes": 10,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 46,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

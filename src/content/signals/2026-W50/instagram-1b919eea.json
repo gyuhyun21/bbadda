@@ -1,0 +1,26 @@
+{
+  "id": "instagram-1b919eea",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @lgtwinsbaseballclub",
+  "url": "https://www.instagram.com/p/DgWLRu2HzAZ/",
+  "title": "LG 트윈스 공식 인스타그램: 2026 Love Giving Day 현장 스케치",
+  "published_at": "2026-11-30T01:01:08+0000",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "likes": 5020,
+    "comments": 15
+  },
+  "scores": {
+    "hot": 63,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

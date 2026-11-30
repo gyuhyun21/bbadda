@@ -1,0 +1,27 @@
+{
+  "id": "youtube-c57d5aaa",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "SSG랜더스",
+  "url": "https://www.youtube.com/watch?v=v5RbTEBFA08",
+  "title": "GOGI FIGHTER🥩 - 🎤MC 후니하니정이",
+  "published_at": "2026-11-30T12:00:23Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 2863,
+    "likes": 359,
+    "comments": 32
+  },
+  "scores": {
+    "hot": 84,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

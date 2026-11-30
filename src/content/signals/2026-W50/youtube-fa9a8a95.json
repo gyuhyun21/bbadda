@@ -1,0 +1,26 @@
+{
+  "id": "youtube-fa9a8a95",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "youtube",
+  "source_name": "재준독스",
+  "url": "https://www.youtube.com/watch?v=7zd4WDNhKNs",
+  "title": "두산베어스 박찬호 응원가",
+  "published_at": "2026-11-30T12:34:28Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 44,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

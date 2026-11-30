@@ -1,0 +1,23 @@
+{
+  "id": "news-9d6a034a",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pMjVYbFZkUE1BVFJZY1ZxbVVacnZ2eFRvckgwdmVaUU1ISHUxQTI3dHp3TGhBMHZKam84OU5pbUxJTnYyOFg3LUtsQXcydzEtd3JLdGt5Z0E1aVE2QjczRVRMWXIyc1ZpUlZKSnR1bFNaSzdUeWRDbUFaNzdFUQ?oc=5",
+  "title": "[포토] 박진만-김원형 감독, 모두가 즐거운 야구인골프대회",
+  "published_at": "2026-11-30T06:36:47.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

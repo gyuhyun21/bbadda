@@ -1,0 +1,24 @@
+{
+  "id": "community-aa7c91a9",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "다음카페 쭉빵카페",
+  "url": "https://cafe.daum.net/ok1221/8mNz/1228770",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/96iwU758Uq8",
+  "title": "야구 관련 아무 tmi 풀어보자",
+  "published_at": "2026-11-30T22:09:03.000+09:00",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

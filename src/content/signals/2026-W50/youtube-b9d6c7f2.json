@@ -1,0 +1,26 @@
+{
+  "id": "youtube-b9d6c7f2",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "youtube",
+  "source_name": "루테라",
+  "url": "https://www.youtube.com/watch?v=IJtF4aF5ctQ",
+  "title": "이글스 엄상백 26시즌의 아쉬움 이미지 바꾸겠다 다짐  #한화이글스",
+  "published_at": "2026-11-30T10:45:21Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 417,
+    "likes": 13,
+    "comments": 3
+  },
+  "scores": {
+    "hot": 64,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}
