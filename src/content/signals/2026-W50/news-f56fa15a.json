@@ -1,0 +1,22 @@
+{
+  "id": "news-f56fa15a",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠월드",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2UnlKMVBTcVRoOGZmb2VDbkhMWkhyc3htZnNrUndpLUk3a1RiX1otdDd0UWZvMnNabDhleDItQ3FjVl9YSEN2QnlyZHdfSU8xWE80SFVLSUxLUkZtTFc3d1V3?oc=5",
+  "title": "[SW포커스] 기쁨은 나누고, 감동은 더하고…삼성표 우승의 맛",
+  "published_at": "2026-11-29T22:00:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-2cb8dd51",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠경향",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01bU9YZV8ycEhtWXBUTjZmX3ZUeTRFUkJGZDR0Q0lLOWFUcTVaTFUzOG9Da3pIWXBGaEx2VHJkbUtBTFFFUGN4bHg1WGExVVg5RC1Tdk94OU1nS205ekZuSnowWdIBY0FVX3lxTE01bU9YZV8ycEhtWXBUTjZmX3ZUeTRFUkJGZDR0Q0lLOWFUcTVaTFUzOG9Da3pIWXBGaEx2VHJkbUtBTFFFUGN4bHg1WGExVVg5RC1Tdk94OU1nS205ekZuSnowWQ?oc=5",
+  "title": "양의지 “우승한 형우·민호 형 너무 멋있었다…유종의 미 거두고 싶어”",
+  "published_at": "2026-11-30T03:09:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "news-523f99c5",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "뉴스핌",
+  "url": "https://www.newspim.com/news/view/20261130000215",
+  "title": "[MLB] 노시환 거취 주목...'3루 보강 필요' 양키스, 2루수 아라에스와 3년 계약",
+  "published_at": "2026-11-30T00:37:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "3루 보강이 필요하던 양키스가 2루수 아라에스와 3년 계약을 맺었다. 뉴스핌은 노시환의 거취에 관심이 쏠린다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "양키스, 2루수 아라에스 영입"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-907cccee",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "미주중앙일보",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmX0djMzl0cnY3b2RkZnlMUmZBVEZaY0g4RFFCS0NZZkppR0xmTFBubXo4bHNnVlE5OFhMUWJvdG9PNlVPOF9UUGtJRzBYSFM3VXk0ZzExYUVBSFJpakhJNW1B?oc=5",
+  "title": "노시환 진짜 STL 가나? 영입설 또 터졌다…베테랑 전문 기자까지 \"한국인 거포 3루수 관심\"",
+  "published_at": "2026-11-30T04:00:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

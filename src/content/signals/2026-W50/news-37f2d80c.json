@@ -1,0 +1,23 @@
+{
+  "id": "news-37f2d80c",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠경향",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VRXNHV0pZR3VGWEl0UGItdWRhSXlqaHhGTTJjRjE3NEU2UE8zY2lFems5UU40SnlUdi1mQ21EVFZVbXBULWI0alpQOTBFMUYxei1ESWR2UHFucVBNcUHSAWNBVV95cUxPRy1yTnlWNDFERm1WODFsYU9IOThTc2t3LWVEVHZpYXBtSTVzWl8tSXYtNVliZ2VVUkhrYnQxS3BVeFNac05hZ1pvUk5wTWMwRkpJTXZjbVBJWjlDamNjZXh2c0k?oc=5",
+  "title": "[스경x인터뷰] 11년 만에 이룬 ‘턱시도의 꿈’…KBO 역대 4위 마무리, 김재윤의 가장 따뜻한 겨울",
+  "published_at": "2026-11-30T07:27:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

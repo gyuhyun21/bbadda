@@ -1,0 +1,23 @@
+{
+  "id": "community-8731105c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 minimalbreeze",
+  "url": "https://minimalbreeze.com/1099",
+  "title": "김호령, 보상선수 없는 C등급인데 왜 FA 시장이 조용할까…인기가 덜한 이유 5가지",
+  "published_at": "2026-11-30T11:35:39.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

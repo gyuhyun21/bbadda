@@ -1,0 +1,22 @@
+{
+  "id": "news-eadab608",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "뉴시스",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NcVpKREVXa2xTR0ctaE1LcDJxZ2ZuY3NhSnl2Z3Z2TUNxYzR6MzJDS2V4WWxZa2JhVFRmSXFGcDdVdE4tcU51Rm1vcVdjYy1aOTBHQlhENU9QTDN1dVNOeg?oc=5",
+  "title": "FA 계약 마지막 해 앞둔 LG 임찬규 \"이젠 연속성이 가장 중요\"",
+  "published_at": "2026-11-30T03:40:25.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

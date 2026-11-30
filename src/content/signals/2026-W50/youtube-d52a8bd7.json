@@ -1,0 +1,26 @@
+{
+  "id": "youtube-d52a8bd7",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "대구MBC뉴스",
+  "url": "https://www.youtube.com/watch?v=ZRiJeUjAUqs",
+  "title": "[삼성라이온즈 우승특집] 2026 삼성 V9-VAMOS LIONS | 대구MBC뉴스",
+  "published_at": "2026-11-30T05:39:04Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1552,
+    "likes": 134,
+    "comments": 9
+  },
+  "scores": {
+    "hot": 88,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

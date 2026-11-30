@@ -1,0 +1,26 @@
+{
+  "id": "instagram-edc35f9f",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @always_kia_tigers",
+  "url": "https://www.instagram.com/p/DgWm2fDzueL/",
+  "title": "KIA 타이거즈 공식 인스타그램: -",
+  "published_at": "2026-11-30T05:02:19+0000",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {
+    "likes": 4586,
+    "comments": 9
+  },
+  "scores": {
+    "hot": 67,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

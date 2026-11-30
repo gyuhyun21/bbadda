@@ -1,0 +1,23 @@
+{
+  "id": "news-2a40ae18",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVnEyTjJxUjJXMUpiUllFODZJZE53NnFCc1l0QkNPNzVOTXRsT19ONkxmaWdtc3ViZzQ1SGd5NXBKcEpPU0ZZZVR0Zjhrdm83NW5CMVg3U3ZYNnc?oc=5",
+  "title": "'엘린이'에서 프랜차이즈 스타까지…'낭만 투수' 임찬규가 잠실야구장과 작별하는 법",
+  "published_at": "2026-11-30T02:02:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

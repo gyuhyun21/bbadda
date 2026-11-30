@@ -1,0 +1,24 @@
+{
+  "id": "news-11ca1080",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "MHN스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92Z1VzU1pFN3VvQS1md1RYQlB4aDY0ZG5YRDJmdlhMYjNwbWtDTWpWZm03VEh2WEJIYlEtX3ktWjhCRmoxTk1sSFlQUGVPdXl0eVU2ZVBxb3lrVDc5MlQtckZwMA?oc=5",
+  "title": "[오피셜]또 하나의 KBO 역수출 신화…日 캐릭터에 ‘트윈스’를 심어 시부야에 섰다",
+  "published_at": "2026-11-30T06:02:20.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

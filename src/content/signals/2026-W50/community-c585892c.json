@@ -1,0 +1,24 @@
+{
+  "id": "community-c585892c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "에펨코리아",
+  "url": "https://www.fmkorea.com/10610506056",
+  "title": "근데 윤석민 은근 컨텐츠가 많네 - 야구",
+  "published_at": "2026-11-30T04:37:50.766Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "excerpt": "... 친한 선수 불러다 노가리까기전설의 타이거즈 정신 결의대회윤문철고등학생들에게 볼배합 알려주기비시즌에 후배 불러다가 피칭 디자인 조언해주기…",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

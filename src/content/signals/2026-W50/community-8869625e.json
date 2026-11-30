@@ -1,0 +1,23 @@
+{
+  "id": "community-8869625e",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 오늘의 경기",
+  "url": "https://blog.naver.com/joojoo-secret/224497991766",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/2oIrgUfIpBA",
+  "title": "\"정철원 떠났는데 이이무라까지?\" 롯데가 외야수 아이토를 고민하는 이유",
+  "published_at": "2026-11-30T14:00:00.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

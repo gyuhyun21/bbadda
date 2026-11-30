@@ -1,0 +1,37 @@
+{
+  "id": "news-6024e6f5",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "Chosunbiz",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZFFmVVg4WHRHMkRvSnlReDhFQjJCUjV0ZS1SYkNvX19sTXdCWXRaX0FJVjhKZjZhbFdJYmY1T1FvSmdkaEkzd2RTc3BuR3NQREFYbEdmbW5zT3NXcU5aYkxYWk5DUEdLTUxUSGp3OU80Mno5ZXhmS1E0Q29Vd2RnSzdfd0FCY0NuUW5ZOXR6WXRLMnEtbzdN0gGXAUFVX3lxTFBkUWZVWDhYdEcyRG9KeVF4OEVCMkJSNXRlLVJiQ29fX2xNd0JZdFpfQUlWOEpmNmFsV0liZjVPUW9KZ2RoSTN3ZFNzcG5Hc1BEQVhsR2ZtbnNPc1dxTlpiTFhaTkNQR0tNTFRIanc5TzQyejlleGZLUTRDb1V3ZGdLN193QUJjQ25Rblk5dHpZdEsycS1vN00?oc=5",
+  "title": "프로 미지명→日사회인야구→육성선수→입단테스트…‘29세’ 인간승리 좌완 결혼 발표, “앞으로 야구 더 잘하고 싶다”",
+  "published_at": "2026-11-30T02:03:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 98,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMWhXeUNEcFFaRzlNZHQ3TS11eXRTRGlhYlNTQU9xNEgwaWRhQm51cThKcUEwSElrelV6MmhJTndUS3pSM0Ytc2VhcTNNSEc5UDdnTWV3d0pWRWFoVXFidnhtMk94ay1TcHhEOHhDMGt0NTZBMnRKNGJnTDk0ZW5IRXRjNA?oc=5"
+    },
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vVUtNUjF4eTB2em0tRTMwdHVCZWZEZG96bllTcEpqMHBpeFdnUzEtVmtta0lkTDMtZVpiOHlQV0pNWFAxbDN5ZjZuT0Y5dk9ha3JvdFdmQzJ2dEt1dDA3TDI1eGtEZGthY19VVVpLQdIBb0FVX3lxTE9vVUtNUjF4eTB2em0tRTMwdHVCZWZEZG96bllTcEpqMHBpeFdnUzEtVmtta0lkTDMtZVpiOHlQV0pNWFAxbDN5ZjZuT0Y5dk9ha3JvdFdmQzJ2dEt1dDA3TDI1eGtEZGthY19VVVpLQQ?oc=5"
+    },
+    {
+      "source_name": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RaklQcTFBMmh1RG9WdkxCZFU4QjRXNnhkaDc2ZjR0bnZPZk40aXdtZ2laa1VhTjFIcTlfNnE4UGpvbmNqZXVlNmV5NldvYUZGblBDU0pn?oc=5"
+    }
+  ]
+}

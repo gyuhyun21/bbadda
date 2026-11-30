@@ -1,0 +1,24 @@
+{
+  "id": "community-4f15a68e",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 kundon님의 블로그",
+  "url": "https://blog.naver.com/kundon/224498046696",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/B8Re7A4cTuj",
+  "title": "2년 전 0승 11패 최악투수였던 다카하시, 애리조나와 1년 300만 달러 계약",
+  "published_at": "2026-11-30T13:00:00.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

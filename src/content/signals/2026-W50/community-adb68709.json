@@ -1,0 +1,24 @@
+{
+  "id": "community-adb68709",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 베이스볼 인사이드",
+  "url": "https://blog.naver.com/jjubara/224498095198",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/5ipGGsieWhL",
+  "title": "이승엽, 국민타자의 탄생! 아시아를 뒤흔든 전설의 56홈런과 통산 467홈런",
+  "published_at": "2026-11-30T12:43:00.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "news-7d209308",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "노컷뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vSjNJdUpRV3V4VUhjTnNaQ0YxaU5VaHNSZGJ3RVVTQUdJVERENDdFM3JJdm81emdfM0ctN05FVWE1WmVrTkZpd25KNkRTb2lZcGc?oc=5",
+  "title": "야구만 잘해선 안 된다!…'LG 새내기' 14명의 특별한 3일",
+  "published_at": "2026-11-30T02:54:16.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-cafc739c",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "MHN스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41WXpDV1M4Mm1WY0tCcHZtQnZpTTF3M3pmcXdXbkljSE45cFhCQ20tMndkX3FyUndYTkg5amtNRWVwWVR0UUJGRVplTXdKS3NFcm96dWhYTjEtMkhEZjN1dlNJYw?oc=5",
+  "title": "하현승의 첫 캠프, 목표는 ‘프로 익히기’…투·타 겸업 시도는 없었다, 결정은 스프링캠프로",
+  "published_at": "2026-11-30T00:01:21.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

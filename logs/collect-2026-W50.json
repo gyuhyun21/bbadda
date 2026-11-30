@@ -66,6 +66,89 @@
           "community": 104
         }
       }
+    },
+    {
+      "week": "2026-W50",
+      "collected_at": "2026-11-30T07:37:50.766Z",
+      "sources": {
+        "news_rss": {
+          "total": 456,
+          "feeds": 18
+        },
+        "youtube": {
+          "total": 113,
+          "units": 1020,
+          "searches": 10,
+          "filtered_by_title": 13
+        },
+        "kakao": {
+          "total": 431,
+          "requests": 20,
+          "filtered_ads": 32
+        },
+        "instagram": {
+          "total": 72
+        },
+        "vertex": {
+          "total": 355,
+          "requests": 50,
+          "dropped_undated": 0,
+          "dropped_suspect_date": 68
+        }
+      },
+      "failures": [
+        {
+          "source": "news_rss",
+          "error": {
+            "feed": "gnews-league-KBO 포스트시즌",
+            "error": "HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+          }
+        },
+        {
+          "source": "news_rss",
+          "error": {
+            "feed": "gnews-league-프로야구 관중",
+            "error": "HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+          }
+        }
+      ],
+      "skipped": [],
+      "out_of_window": 601,
+      "dropped_no_team": 173,
+      "team_inferred": 189,
+      "dedupe": {
+        "dropped_existing": 210,
+        "merged_in_batch": 53
+      },
+      "dropped_cap": 89,
+      "new_signals": {
+        "total": 301,
+        "by_module": {
+          "team": 76,
+          "fans": 210,
+          "rivalry": 6,
+          "league": 9
+        },
+        "by_team": {
+          "kia": 34,
+          "ssg": 34,
+          "lg": 39,
+          "samsung": 42,
+          "hanwha": 37,
+          "lotte": 26,
+          "kiwoom": 20,
+          "nc": 20,
+          "doosan": 27,
+          "kt": 13,
+          "-": 9
+        },
+        "by_source": {
+          "news": 81,
+          "youtube": 69,
+          "community": 143,
+          "instagram": 8
+        }
+      }
     }
   ]
 }

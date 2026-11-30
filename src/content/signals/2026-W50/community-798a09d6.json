@@ -1,0 +1,26 @@
+{
+  "id": "community-798a09d6",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg",
+    "hanwha",
+    "samsung",
+    "kia"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 오늘의 주식, 야구이야기",
+  "url": "https://blog.naver.com/hy440512/224488316066",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/Hdl7mGISma2",
+  "title": "캠프 일정 달라진다｜1월 25일 공식 활동 시작! LG·한화·삼성·KIA 등 10개 구단의 겨울 준비, 무엇이...",
+  "published_at": "2026-11-30T13:29:00.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

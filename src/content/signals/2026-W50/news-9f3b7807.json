@@ -1,0 +1,23 @@
+{
+  "id": "news-9f3b7807",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MaXpjYkRBejRkdVUtN2ZJZVJmQ1laNG9ZX21CejFfaEpJYnlGcEV5amtzNk5aOTNkbWZ4WmU1UV9IbVdhWkNQNGxscE1lWFNLQm5iNlVjOXU0aDQ?oc=5",
+  "title": "\"우승 다음날부터 내년 구상\" 박진만 감독이 '성장형'이라 불리는 이유 [IS 인터뷰]",
+  "published_at": "2026-11-30T02:11:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

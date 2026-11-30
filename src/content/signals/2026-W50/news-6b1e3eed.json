@@ -1,0 +1,23 @@
+{
+  "id": "news-6b1e3eed",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261130112400007",
+  "title": "LG 트윈스, 일본 시부야서 팝업 행사…3일간 700여명 방문",
+  "published_at": "2026-11-30T05:34:48.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "LG가 일본 도쿄 시부야에서 팝업 행사를 열어 3일간 700여 명이 찾았다고 연합뉴스가 전했다. KBO 구단의 첫 해외 협업 상품 팝업이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "brief_ko": "도쿄 팝업 3일간 700명"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-a9b67221",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "kt"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠서울",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRSExMLUhqZmstY0lkSUNIaU54SFZYLUVhR0VzU0h1TkNITHE0ZTRqRmNESGVJTFpNeVBwNEJ1bTJaWjdTRjFObTdiMm9DbUw4dXJEeXJFeHc?oc=5",
+  "title": "‘KS 업셋 우승’ 삼성 박진만 vs ‘정규시즌 90승’ KT 이강철, 끝나지 않은 사령탑 경쟁 [올해의상 D-3]",
+  "published_at": "2026-11-29T22:49:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 80
+  },
+  "sentiment": "positive"
+}

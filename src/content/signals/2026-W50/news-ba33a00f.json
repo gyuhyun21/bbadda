@@ -1,0 +1,23 @@
+{
+  "id": "news-ba33a00f",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "서울신문",
+  "url": "https://www.seoul.co.kr/news/sport/baseball/2026/11/30/20261130500131",
+  "title": "LG 트윈스, 팬 자선행사 ‘러브기빙데이’ 수익금 등 1억여원 기부",
+  "published_at": "2026-11-30T03:33:06.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "LG가 팬 자선행사 '러브기빙데이' 수익금 등 1억여 원을 기부했다고 서울신문이 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "brief_ko": "러브기빙데이 1억여 원 기부"
+}

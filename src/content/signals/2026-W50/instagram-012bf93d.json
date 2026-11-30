@@ -1,0 +1,23 @@
+{
+  "id": "instagram-012bf93d",
+  "issue": "2026-W50",
+  "module": "league",
+  "teams": [],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @kbo.official",
+  "url": "https://www.instagram.com/p/DgWqEicmmEK/",
+  "title": "KBO 리그 공식 인스타그램: 라이브 보고, 댓글 남기면",
+  "published_at": "2026-11-30T05:30:13+0000",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {
+    "likes": 370,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 67,
+    "relevance": 30
+  },
+  "sentiment": "neutral"
+}

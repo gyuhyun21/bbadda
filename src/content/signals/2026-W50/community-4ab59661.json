@@ -1,0 +1,23 @@
+{
+  "id": "community-4ab59661",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 공놀이는 즐거워",
+  "url": "https://blog.naver.com/qkdrk2235/224498106639",
+  "title": "'반지의 제왕' 최형우도 7개인데... KBO 우승 반지 8개를 가진 레전드 2명은 누구?",
+  "published_at": "2026-11-30T12:52:00.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

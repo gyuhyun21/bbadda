@@ -1,0 +1,22 @@
+{
+  "id": "news-6ed99acf",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "뉴스1",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80VVVEX3ZkemZaUkdQY29kd1IwZWxyUkZRRzZzbEFobnJVQjFuYk14d0ZTVVdPYzRPMDU3Mk9iWWQzVVBLUTFKWURyd29SRm5ZMU93a0xDYw?oc=5",
+  "title": "SSG 투수 한두솔, 2년 열애 끝에 12월 5일 결혼",
+  "published_at": "2026-11-30T01:16:14.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

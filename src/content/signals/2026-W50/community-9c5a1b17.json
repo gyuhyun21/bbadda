@@ -1,0 +1,23 @@
+{
+  "id": "community-9c5a1b17",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 스포츠 핫라인",
+  "url": "https://blog.naver.com/sports_hotline/224498085917",
+  "title": "평균자책점 9.42 찍고 불펜행…이의리, 비시즌에도 일본 다시 찾은 사연",
+  "published_at": "2026-11-30T12:36:00.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

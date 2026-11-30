@@ -1,0 +1,24 @@
+{
+  "id": "news-7d6d9c28",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "ssg",
+  "teams": [
+    "ssg",
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "매일신문",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VSW55ZTFqeUt0MExZM21Vc2JjTDR3bUxfUm5KOXpwRHRpdWJiZUllSEhJYk1NVi1kQ2lhZTFQREpCNkV3MHR5bW5NVjU0MDROYlZjeUNLRDFQdTE4emxDVTRR?oc=5",
+  "title": "`구자욱, 원태인만 FA 아니다` 프로야구 FA 시장 알짜배기 선수 전병우 등",
+  "published_at": "2026-11-30T06:21:17.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

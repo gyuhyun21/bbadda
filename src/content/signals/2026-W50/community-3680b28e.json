@@ -1,0 +1,24 @@
+{
+  "id": "community-3680b28e",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 오늘의 경기",
+  "url": "https://blog.naver.com/joojoo-secret/224497868493",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/IaXzb62isCY",
+  "title": "\"KBO 신인왕은 이미 결정됐는데…\" 허인서와 문정빈이 다시 거론된 이유",
+  "published_at": "2026-11-30T13:29:00.000+09:00",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "news-5c0df2db",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "대구MBC",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqcjI3YTRud3R6RnVUZVhOalNaLUlIcTVCTHlwc2N0NkhrQ1RZNVhLenJVaFB1MERDN3pvTGVpNnhEQ1JYVENrdGpCYnU?oc=5",
+  "title": "2년 연속 우승 다짐한 삼성, 박진만 감독 \"FA 모두 같이할 거라 믿어\"",
+  "published_at": "2026-11-30T05:03:31.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

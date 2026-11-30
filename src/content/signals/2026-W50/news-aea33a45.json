@@ -1,0 +1,33 @@
+{
+  "id": "news-aea33a45",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "이투데이",
+  "url": "https://www.etoday.co.kr/news/view/2654862",
+  "title": "KIA 이범호 감독, KBO 야구인 골프대회 우승⋯버디 5개로 최다버디상도",
+  "published_at": "2026-11-30T07:20:00.000Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "KIA 이범호 감독이 KBO 야구인 골프대회에서 우승했다. 버디 5개로 최다버디상도 받았다고 이투데이가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 100,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42ZURrdXd3Ukd6VHp2VnpMaHQyUlF6Y1JVaGhvLWFNWWdJY0pkX2xUczR3VXJrdzNmWTZOVWNJRFYzMG1SVHFScWhnS1c3LUFHN2t2a0RxVXBRQmNGbi1aem1CTkhDRFR6VGZhMXA1TW4yekdEMkE?oc=5"
+    },
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNFd6YVFHNWNOSS0zZVoyLXQzdHVNQ0JWeVlFMF9lbUc2NHh3TFJHWFJfdHp1SnNZbWF4N3FELWRnTUJ1eE1GaXZhMENXMW1PZ3dEeThIaURVb29OdTlaM0p2aXYzem4waVHSAW9BVV95cUxQRzFWZDdMNnNyM21Kdmw0aHFhTElPYmFGQ2FTVmFSbVBXZG9rcmFXYVI0d20tRFN6eVAwN3R0NVdHX1o5TnZpTXZ6ZE9iQm5fQU9VV3AxZkVWd2gyUS10dEs5Zmd0c0poMEVBWFgxODg?oc=5"
+    }
+  ],
+  "brief_ko": "이범호 감독, 야구인 골프 우승"
+}

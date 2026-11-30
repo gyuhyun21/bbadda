@@ -1,0 +1,27 @@
+{
+  "id": "youtube-d1629fba",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "LGTWINSTV",
+  "url": "https://www.youtube.com/watch?v=M6FI4KD00m8",
+  "title": "잠실의 영원한 41번, 김용수의 시구로 막을 올린 영구매치",
+  "published_at": "2026-11-30T04:39:41Z",
+  "collected_at": "2026-11-30T07:37:50.766Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 10130,
+    "likes": 446,
+    "comments": 18
+  },
+  "scores": {
+    "hot": 97,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}
