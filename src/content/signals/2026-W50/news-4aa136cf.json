@@ -1,0 +1,23 @@
+{
+  "id": "news-4aa136cf",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "뉴스핌",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkVFhabmprNnYwSF85enM1NHpubnRuWTloV0JIQ1lSbTdER2RRdFFQaGQ4a1J4Zm9hLS1YZ29VQ1dYYUhXWXdDWEZUVEFqTklxdnFUWU95YWQ2Y0tF?oc=5",
+  "title": "[MLB] 노시환, 세인트루이스 유력 행선지로 급부상…美 매체 \"294억원 규모 예상\"",
+  "published_at": "2026-11-30T06:01:00.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

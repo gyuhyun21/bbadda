@@ -1,0 +1,27 @@
+{
+  "id": "youtube-ca1a844c",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "NC 다이노스",
+  "url": "https://www.youtube.com/watch?v=TUFYPkfZTiA",
+  "title": "재환&장한 휴식일 밀착 취재 👀🌴 |  CAMP 1 오키나와",
+  "published_at": "2026-11-30T09:00:13Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 10061,
+    "likes": 292,
+    "comments": 43
+  },
+  "scores": {
+    "hot": 77,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

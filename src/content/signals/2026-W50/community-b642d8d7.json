@@ -1,0 +1,24 @@
+{
+  "id": "community-b642d8d7",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 날아라설까치1",
+  "url": "https://blog.naver.com/rlxo_2001/224498733134",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/HIiJqqKPiX5",
+  "title": "네일, 당신이란 선수는 정말… 파도 파도 미담만 나온다, 월간 MVP 상금 절반 기부",
+  "published_at": "2026-11-30T20:35:00.000+09:00",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

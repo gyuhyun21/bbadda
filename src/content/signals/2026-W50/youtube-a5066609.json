@@ -1,0 +1,27 @@
+{
+  "id": "youtube-a5066609",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "Giants TV",
+  "url": "https://www.youtube.com/watch?v=kTSDlI-eqyo",
+  "title": "진욱's 차타고 스쿨치얼업 같이 가요!🚗 with 세진 | 스쿨치얼업 가는길💨",
+  "published_at": "2026-11-30T12:00:20Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 6757,
+    "likes": 530,
+    "comments": 61
+  },
+  "scores": {
+    "hot": 89,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

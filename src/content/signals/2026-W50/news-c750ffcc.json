@@ -1,0 +1,23 @@
+{
+  "id": "news-c750ffcc",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "위키트리",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EQ1NVeVVzaW04M2Y4Wnc1Y2NnQ0stemFCZm55YW5sc09iV3oyekVyS1BleU1ZazVtNDRiNFRjdzZrUVJrQTdLNmtCdDlxcFBVdE1IMXRR?oc=5",
+  "title": "노시환 MLB 포스팅, 일본 3인방 계약 마쳤는데 영입 제안 소식은 아직 없다",
+  "published_at": "2026-11-30T08:32:00.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

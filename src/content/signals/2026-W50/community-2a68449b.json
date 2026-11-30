@@ -1,0 +1,23 @@
+{
+  "id": "community-2a68449b",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 River Thumbs UP!",
+  "url": "https://blog.naver.com/kang_eumji/224498532787",
+  "title": "⚾️2026 직관기록⚾️ 야구와 함께 보낸 행복한 시간",
+  "published_at": "2026-11-30T17:42:00.000+09:00",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "news-07fa652b",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "조선일보",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSXlFNjlianpQZTVsR01WaVdQdjdTTWt6b0drbmd0QVpqWk16YkczdU8tamtBRFJIZUdPODJaZVdrM0xyUUY2QV9UWEx1d2hqaENGWkJvRUdsWmJrZnJ5eUprcVIyTnE1YzFRUXFBTUZYdldaSGVsd2hKUy1hek5nU25fUQ?oc=5",
+  "title": "\"우승 감독님!\" 축하 세례 이렇게 좋을 수 없다…이제는 V10 정조준 \"목표 의식 생겼네요\"",
+  "published_at": "2026-11-30T10:59:00.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 83,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

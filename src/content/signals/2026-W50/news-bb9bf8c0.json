@@ -1,0 +1,22 @@
+{
+  "id": "news-bb9bf8c0",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "재경일보",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LSzhfNkpfd2FVNTZkeUFnZzZHeVFmSEJaeEJwaDJWOXNwMlJVWUczRXF2V084eUFDVzdfaWJCM1hNWFdaM2dnZmV0Zw?oc=5",
+  "title": "삼성 라이온즈 치어리더 5인…스타 대상 후보 추천 : 스포츠",
+  "published_at": "2026-11-29T23:15:00.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

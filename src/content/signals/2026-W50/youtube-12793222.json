@@ -1,0 +1,26 @@
+{
+  "id": "youtube-12793222",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "롯팬",
+  "url": "https://www.youtube.com/watch?v=etxnp7uup5E",
+  "title": "대호야!!! 동희 좀 쉬게해줘! #롯데자이언츠 #찜질방",
+  "published_at": "2026-11-30T11:32:05Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 407,
+    "likes": 11,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 55,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

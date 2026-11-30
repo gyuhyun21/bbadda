@@ -1,0 +1,27 @@
+{
+  "id": "youtube-d2a5b990",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "Eagles TV",
+  "url": "https://www.youtube.com/watch?v=u2IWGNobdv0",
+  "title": "우리가 봄을 준비하는 법, 정은원·강재민·최인호·박준영의 요코하마 유학기",
+  "published_at": "2026-11-30T09:00:03Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 54336,
+    "likes": 1232,
+    "comments": 163
+  },
+  "scores": {
+    "hot": 81,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

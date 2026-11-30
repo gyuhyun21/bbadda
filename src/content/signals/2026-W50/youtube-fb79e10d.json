@@ -1,0 +1,27 @@
+{
+  "id": "youtube-fb79e10d",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "키움히어로즈",
+  "url": "https://www.youtube.com/watch?v=QGu33L6c52E",
+  "title": "그때 그 도파민을 다시 한번✨ 웅빈&성진이 풀고 간 2026 명장면 비하인드📺",
+  "published_at": "2026-11-30T09:30:09Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 5740,
+    "likes": 255,
+    "comments": 52
+  },
+  "scores": {
+    "hot": 88,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

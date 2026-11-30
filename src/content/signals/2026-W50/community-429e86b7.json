@@ -1,0 +1,24 @@
+{
+  "id": "community-429e86b7",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 안맞아도 풀스윙!",
+  "url": "https://blog.naver.com/zinx220/224498750177",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/GrLDF7Edf7q",
+  "title": "\"선수들, 선배 섭외에 난처해한다\" vs \"박용택·이대호, 그럴 힘 없어\" 불꽃야구의 현역 선수 경기 논란...",
+  "published_at": "2026-11-30T21:32:00.000+09:00",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "community-7bbad9e7",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 공놀이랑",
+  "url": "https://blog.naver.com/fromlovee/224498710553",
+  "title": "KBO 프로야구 2027년 보류 선수 명단 공시 에레디아 톨허스트 보류권 유지",
+  "published_at": "2026-11-30T20:29:00.000+09:00",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 99,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBeElQSEdsLWlNdTVjbkFEOE5mQmFScGVhaEV2X0Z0ZUhuQ29JeG5VRUZTWVFOdHlON2tEOWdQTzk2dnBidlV3X2l0Y1ZMOWg3dUIwQ2JJR0U3T191d0RXT9IBYEFVX3lxTFBBeElQSEdsLWlNdTVjbkFEOE5mQmFScGVhaEV2X0Z0ZUhuQ29JeG5VRUZTWVFOdHlON2tEOWdQTzk2dnBidlV3X2l0Y1ZMOWg3dUIwQ2JJR0U3T191d0RXTw?oc=5"
+    }
+  ]
+}

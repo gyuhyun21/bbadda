@@ -1,0 +1,24 @@
+{
+  "id": "news-0f61c9d0",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "데일리안",
+  "url": "https://m.dailian.co.kr/news/view/1721081",
+  "title": "한도는 460만 달러…삼성·KIA, 외국인 선수 재계약 고민 ‘동병상련’",
+  "published_at": "2026-11-30T12:01:00.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "외국인 선수 연봉 한도는 460만 달러다. 데일리안은 삼성과 KIA가 외국인 재계약을 두고 같은 고민을 안고 있다고 짚었다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 80
+  },
+  "sentiment": "neutral",
+  "brief_ko": "외인 한도 460만 달러, 같은 고민"
+}

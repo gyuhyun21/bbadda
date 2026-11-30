@@ -1,0 +1,26 @@
+{
+  "id": "youtube-efc92bc9",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "함바로그",
+  "url": "https://www.youtube.com/watch?v=ZhoL4RIWAw4",
+  "title": "엑소요? 저 승민인데요 #이승민 #삼성라이온즈 #블루웨이브",
+  "published_at": "2026-11-30T10:15:31Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1463,
+    "likes": 40,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 62,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "community-75cf5a85",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 트렌드 레이더_Neo",
+  "url": "https://blog.naver.com/factchecker-trend/224498616017",
+  "title": "\"페라자, 톨허스트는 묶었다\"...2027 KBO 보류선수 명단 공시｜등록·보류·제외 선수 총정리",
+  "published_at": "2026-11-30T18:49:00.000+09:00",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "youtube-c728ae99",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "youtube",
+  "source_name": "야구좋아하세요?",
+  "url": "https://www.youtube.com/watch?v=Sb6EDgjhHAA",
+  "title": "원태인+김호령 영입?! NC의 우승 재도전!?",
+  "published_at": "2026-11-30T11:46:15Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1681,
+    "likes": 20,
+    "comments": 2
+  },
+  "scores": {
+    "hot": 51,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

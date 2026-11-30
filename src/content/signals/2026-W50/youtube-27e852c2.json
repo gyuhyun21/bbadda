@@ -1,0 +1,27 @@
+{
+  "id": "youtube-27e852c2",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "kt wiz - 위즈TV",
+  "url": "https://www.youtube.com/watch?v=80vyEptfvxg",
+  "title": "풀버전으로 안 추면 체포하겠어🚨#김정운",
+  "published_at": "2026-11-30T09:30:28Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 4360,
+    "likes": 161,
+    "comments": 4
+  },
+  "scores": {
+    "hot": 76,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

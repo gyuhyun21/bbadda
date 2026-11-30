@@ -1,0 +1,29 @@
+{
+  "id": "news-60f82d9c",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/amp/sports/2026/11/30/2026113016480130431",
+  "title": "키움, 서울시설공단과 손잡고 고척돔서 유소년 130명과 '일일야구교실' 개최",
+  "published_at": "2026-11-30T07:51:20.000Z",
+  "collected_at": "2026-11-30T13:37:38.479Z",
+  "summary_ko": "키움이 서울시설공단과 함께 고척돔에서 유소년 130명을 대상으로 일일 야구교실을 열었다고 머니투데이가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIRUNlbFFUbDlnYlRxMTFRSUhKTm5aaEZkc3VDeXo2ejFSVGc5REpmSHBTSlA4TVBIZ3hWZkxYZkVFVElybDRJRkUtMmtpbWIyMjlsQTlJamIwYmpEdlBLdjZMUHFwUHV0bEpHNkNUSTUweXdVd1E?oc=5"
+    }
+  ],
+  "brief_ko": "고척돔 일일 야구교실, 유소년 130명"
+}
