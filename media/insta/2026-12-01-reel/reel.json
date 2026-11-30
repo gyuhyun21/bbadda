@@ -1,0 +1,88 @@
+{
+  "music": "bgm-morning",
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 6,
+      "credit": "KBO",
+      "yt": "idfMOBRLHDs",
+      "kick": "롯데 170억 FA 3인방",
+      "head": "170억 FA 셋<br><b>FA 재자격</b> 실패",
+      "sub": "170억 FA 셋, FA 재자격 못 얻어",
+      "note": "출처: OSEN·조선일보(2026-11-30) · 영상: KBO(2025-04-05)",
+      "say": "a1.mp3",
+      "text": "백칠십억 들인 에프에이 셋이, 계약이 끝났는데도 에프에이가 다시 못 됐어."
+    },
+    {
+      "src": "motion1.mp4",
+      "kind": "motion",
+      "template": "compare",
+      "props": {
+        "items": [
+          {
+            "name": "유강남",
+            "value": "80",
+            "unit": "억",
+            "note": "4년"
+          },
+          {
+            "name": "노진혁",
+            "value": "50",
+            "unit": "억",
+            "note": "4년"
+          },
+          {
+            "name": "한현희",
+            "value": "40",
+            "unit": "억",
+            "note": "최대 4년"
+          }
+        ],
+        "highlight": "유강남"
+      },
+      "kick": "2022년 겨울 FA 계약",
+      "head": "셋 합쳐<br><b>170억</b>",
+      "sub": "80억 + 50억 + 40억 = 170억",
+      "note": "출처: OSEN·다음스포츠",
+      "say": "a2.mp3",
+      "text": "유강남 팔십억, 노진혁 오십억, 한현희 사십억이었거든."
+    },
+    {
+      "src": "motion2.mp4",
+      "kind": "motion",
+      "template": "stat",
+      "props": {
+        "value": "145",
+        "unit": "일",
+        "label": "채워야 1시즌 인정",
+        "prefix": "한 해 1군 등록"
+      },
+      "kick": "FA 재자격 조건",
+      "head": "1군에 없으면<br><b>시즌</b>이 안 쌓여",
+      "sub": "1군 등록 145일 = 1시즌",
+      "note": "출처: OSEN·뉴시스",
+      "say": "a3.mp3",
+      "text": "에프에이가 다시 되려면 한 해에 일군에 백사십오 일은 있어야 한 시즌으로 쳐 줘."
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 6,
+      "credit": "허캐티비",
+      "yt": "1GDeKoYGLOA",
+      "kick": "2027시즌 보류선수",
+      "head": "방출 없이<br><b>셋 다</b> 묶었다",
+      "sub": "셋 다 보류, 내년 일반 연봉 계약",
+      "note": "출처: 조선일보·OSEN · 영상: 허캐티비(2023 입단식)",
+      "say": "a4.mp3",
+      "text": "그래도 롯데는 셋 다 방출 없이 보류 명단에 묶었어."
+    }
+  ],
+  "end": {
+    "kick": "롯데 170억 FA 3인방",
+    "head": "170억 FA 셋<br>내년엔 <b>살아날까?</b>",
+    "cta": "롯데팬 친구한테 보내 줘",
+    "say": "a5.mp3"
+  }
+}
