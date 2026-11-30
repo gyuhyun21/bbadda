@@ -1,0 +1,24 @@
+{
+  "id": "community-1b466f7e",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan",
+    "lotte"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 스포츠 다이어리",
+  "url": "https://blog.naver.com/sportpulse/224498984238",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/JIuFfPBYsLI",
+  "title": "\"두산과 1차 미팅 결렬됐는데? 중견수 약한 롯데에 FA 정수빈 떠오르는 이유",
+  "published_at": "2026-12-01T04:00:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

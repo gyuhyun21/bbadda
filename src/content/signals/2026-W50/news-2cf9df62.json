@@ -1,0 +1,22 @@
+{
+  "id": "news-2cf9df62",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠서울",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVWnBqdV8xOG1Hak00Q1lPNGFpeHZTS0RJb3V0aHhsd0lmaGdWTHhmdGNEU3dsSEFPSHoyXzhycnE5Z3ZpQ05CajJMN1pKSzN2dF84ck1xVHo?oc=5",
+  "title": "‘기부만 20억’ 삼성, 우승 기쁨 ‘팬들’과 함께…에버랜드-강식당-블루웨이브 ‘3연타’ [SS시선집중]",
+  "published_at": "2026-11-30T01:47:13.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 61,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

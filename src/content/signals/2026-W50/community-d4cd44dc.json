@@ -1,0 +1,23 @@
+{
+  "id": "community-d4cd44dc",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 마데베이스볼",
+  "url": "https://blog.naver.com/madebaseball/224497468043",
+  "title": "[KBO] 은퇴 투어는 단 세 명, 이승엽·이대호·오승환의 공통점",
+  "published_at": "2026-11-30T22:00:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

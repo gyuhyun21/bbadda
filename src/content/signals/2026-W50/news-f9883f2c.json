@@ -1,0 +1,24 @@
+{
+  "id": "news-f9883f2c",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "hanwha",
+  "teams": [
+    "hanwha",
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5URU05Qm53cUdaamszT1FscWktZEk3VjI4MzliVHE2MnFSbG1STjBESFQ5SHYwdE1VWE5oWlhPczNTU2ZVRWhjLXIxc19LVTYwYWstZ0NoTF8xY1N4VUthLQ?oc=5",
+  "title": "노시환 ML 가고 구자욱·원태인 ML 안 가면 KBO FA 시장 뜨거워진다…12월은 11월과 180도 다르다",
+  "published_at": "2026-11-30T21:10:00.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 92,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "youtube-202a51b8",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "자이언츠백서",
+  "url": "https://www.youtube.com/watch?v=PTvQ251DN3k",
+  "title": "이태연의 시작엔 선생님이 있었다 #롯데자이언츠",
+  "published_at": "2026-11-30T19:15:23Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1068,
+    "likes": 9,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 48,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

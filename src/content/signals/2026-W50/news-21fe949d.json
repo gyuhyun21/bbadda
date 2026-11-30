@@ -1,0 +1,29 @@
+{
+  "id": "news-21fe949d",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "lg",
+  "teams": [
+    "lg",
+    "hanwha",
+    "ssg",
+    "nc",
+    "kt",
+    "lotte",
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "금강일보",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sMWZSR28waFJYNzRaS1ptU042akJEOUJMZFdwSnZCMVVDV240VUhfSy1qRHRCRHlramlvVG01U05VTUh6UVE0OG1qY2x5Z0RJUVk5U0JUbkxQSXhDN2M4VVRJTmx5aGRzb0E?oc=5",
+  "title": "KBO, 2027시즌 보류 선수 568명 명단 공개... 누가 풀리고 묶였나?",
+  "published_at": "2026-11-30T11:28:29.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 96,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

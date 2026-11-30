@@ -1,0 +1,23 @@
+{
+  "id": "news-a7e561e6",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://www.sportschosun.com/baseball/2026-11-30/202611300100185300017244",
+  "title": "충격! 10개 구단 44명 풀릴 때→키움 단 1명, '계약 끝' 유토만 풀고 다 묶었다…2027시즌에도 칼같은 '집토끼 사수'",
+  "published_at": "2026-11-30T15:11:44.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "10개 구단에서 44명이 보류명단에서 풀렸지만 키움은 계약이 끝난 유토 1명만 풀고 모두 묶었다고 스포츠조선이 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "negative",
+  "brief_ko": "보류 해제는 유토 1명뿐"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-5258ab21",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://www.sportschosun.com/baseball/2026-11-30/202612010100003140017236",
+  "title": "KIA '20억 투자' 승부수 아쉽네, 감독은 경고했다…\"몸쪽 안 던지면 안 쓴다\"",
+  "published_at": "2026-11-30T16:22:00.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "KIA 감독이 \"몸쪽 안 던지면 안 쓴다\"고 경고했다. 스포츠조선은 KIA의 '20억 투자' 승부수가 아쉬움을 남겼다고 짚었다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "\"몸쪽 안 던지면 안 쓴다\""
+}

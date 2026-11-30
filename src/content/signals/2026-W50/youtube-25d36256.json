@@ -1,0 +1,26 @@
+{
+  "id": "youtube-25d36256",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "youtube",
+  "source_name": "어쩌다 김부장",
+  "url": "https://www.youtube.com/watch?v=iMNnahw7DRk",
+  "title": "#ROY대전#NC다이노스#박민우#이재학 #마산스트리트#어쩌다김부장",
+  "published_at": "2026-11-30T20:45:49Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 430,
+    "likes": 4,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 43,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "community-be2e0aa4",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 스포트렌드(SPOTREND)",
+  "url": "https://blog.naver.com/01697676807/224499025505",
+  "title": "6년 전 이종범이 한국행 권했는데…결국 이정후 친정팀에 온 일본 투수",
+  "published_at": "2026-12-01T04:00:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

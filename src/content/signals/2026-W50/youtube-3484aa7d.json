@@ -1,0 +1,27 @@
+{
+  "id": "youtube-3484aa7d",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "9이닝 90분",
+  "url": "https://www.youtube.com/watch?v=nYA0R4QXtT4",
+  "title": "홍창기, 타율 .239인데 출루율 .375? 출루율 상위 20명 중 유일한 2할대",
+  "published_at": "2026-11-30T15:37:15Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1041,
+    "likes": 2,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 44,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

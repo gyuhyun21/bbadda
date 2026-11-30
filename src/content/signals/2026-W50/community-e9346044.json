@@ -1,0 +1,23 @@
+{
+  "id": "community-e9346044",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 NOMADISTZINE",
+  "url": "https://blog.naver.com/nomadist_3/224498827033",
+  "title": "손아섭 함덕주까지 명단에서 빠졌다, 2027 KBO 보류 제외선수 44명",
+  "published_at": "2026-11-30T22:25:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-2b45d525",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "한겨레",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zM1gtSFlWVUhPZDNlTkpqNmlIM3p3bnFQaHdmT1ZWMkVXZnloLWROM0NKSlFSUGFyQXFSY0JYRWdSZEZTeGJ4dDg4SWx6cnVGSHRJZEVBcHF2WWtUZmFqWHdyRnNTWlU?oc=5",
+  "title": "잠잠한 FA 시장, 폭풍 전야…구자욱·원태인 거취에 달렸다",
+  "published_at": "2026-11-30T05:59:00.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 62,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

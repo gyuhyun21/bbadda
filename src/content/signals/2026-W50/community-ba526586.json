@@ -1,0 +1,24 @@
+{
+  "id": "community-ba526586",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 대가 없이 얻을 수 있는 건 없다",
+  "url": "https://blog.naver.com/double_s_121/224499150716",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/IRLANbsGvNH",
+  "title": "“무릎 근육 찢어진 채 한국시리즈에 국대까지 뛰었다?”… 우승 카퍼레이드 뒤늦게 밝혀진 ‘김지찬...",
+  "published_at": "2026-12-01T05:46:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

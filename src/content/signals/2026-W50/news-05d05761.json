@@ -1,0 +1,24 @@
+{
+  "id": "news-05d05761",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "조선일보",
+  "url": "https://www.chosun.com/sports/baseball/2026/12/01/HEYWMZJQHA2GKY3EG5RDMMBWGU/",
+  "title": "170억 FA 트리오, 재자격 취득 실패→방출 없었다…\"써야죠\" 이동욱 구상에 이들도 있다",
+  "published_at": "2026-11-30T21:10:00.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "롯데 170억 FA 트리오가 FA 재자격을 얻지 못했지만 방출되지 않았다. 이동욱 감독은 \"써야죠\"라고 했다고 조선일보가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "negative",
+  "brief_ko": "170억 트리오, 이동욱 \"써야죠\""
+}

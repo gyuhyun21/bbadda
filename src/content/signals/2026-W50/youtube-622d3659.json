@@ -1,0 +1,27 @@
+{
+  "id": "youtube-622d3659",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte",
+    "kiwoom"
+  ],
+  "source_type": "youtube",
+  "source_name": "앤트자이언츠",
+  "url": "https://www.youtube.com/watch?v=P157ttHu5P8",
+  "title": "롯데·키움 1:1 트레이드! 정철원 ↔ 임지열, 어느 팀이 이득일까? ⚾ #Shorts",
+  "published_at": "2026-11-30T12:07:39Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 16,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 57,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

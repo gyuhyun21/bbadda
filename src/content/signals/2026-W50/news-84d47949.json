@@ -1,0 +1,23 @@
+{
+  "id": "news-84d47949",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "조선일보",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcGZlTnBSdEU5SHNDNTZvNHdwMTFtQktna3V2aHprMDNtQ3ktSjlISVVSalVxSEZYUU9pRWFZNVpsdXJwNGV3OFNRNWQtUlVxaktPcTRRUmkzT1B6X2wzbk9fSW9vYnZhSVl6OEptbVVvVm5YckhfbmhqazhaT1ZSSW05SQ?oc=5",
+  "title": "허문회 타격코치는 왜 인기가 많을까? → \"좋은 학교도 나오지 않았고.. 스타 출신도 아니고\"",
+  "published_at": "2026-11-30T16:13:00.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

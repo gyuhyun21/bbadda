@@ -1,0 +1,23 @@
+{
+  "id": "news-21ed9204",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠경향",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43VTlDUEU2Q3NZSFZVOXV1NHBmM3Ywd0dueUcyNVFkWDIwenBBb3hSZHp1V2VEYlFPckhCaFpDZjVRUTNCOXVSTExfZXM4WENFTnVPcUJrNTU0djVCRGVTVVFNVdIBY0FVX3lxTE43VTlDUEU2Q3NZSFZVOXV1NHBmM3Ywd0dueUcyNVFkWDIwenBBb3hSZHp1V2VEYlFPckhCaFpDZjVRUTNCOXVSTExfZXM4WENFTnVPcUJrNTU0djVCRGVTVVFNVQ?oc=5",
+  "title": "로열티 남다르다지만 계약은 늘 비즈니스 아니던가",
+  "published_at": "2026-11-30T15:00:00.000Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

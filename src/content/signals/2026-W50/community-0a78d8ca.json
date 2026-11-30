@@ -1,0 +1,24 @@
+{
+  "id": "community-0a78d8ca",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "에펨코리아",
+  "url": "https://www.fmkorea.com/10610884915",
+  "title": "쓱창기는 안된다 - 야구",
+  "published_at": "2026-11-30T07:37:54.302Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "excerpt": "... 보인다 보여 기아타이거즈의 적극적인 구애에 국내잔류를 결심한 원태인 · 정세영 구자욱 관련해서는 뭐니볼에서 했던…",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

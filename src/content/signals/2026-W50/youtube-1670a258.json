@@ -1,0 +1,26 @@
+{
+  "id": "youtube-1670a258",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "함바로그",
+  "url": "https://www.youtube.com/watch?v=iy6l-OTtUR8",
+  "title": "블루웨이브 선수단 블루존으로 #이재현 #블루웨이브 #삼성라이온즈",
+  "published_at": "2026-11-30T14:15:27Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1564,
+    "likes": 31,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 60,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

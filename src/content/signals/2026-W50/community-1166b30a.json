@@ -1,0 +1,24 @@
+{
+  "id": "community-1166b30a",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 스포츠 인사이트",
+  "url": "https://blog.naver.com/base-goal/224498502456",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/LFb0JhVaVVq",
+  "title": "\"지금이 홍창기 저점 매수 타이밍?” ABS 변화에 달린 FA 몸값",
+  "published_at": "2026-12-01T01:00:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

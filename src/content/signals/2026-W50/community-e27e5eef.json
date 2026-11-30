@@ -1,0 +1,23 @@
+{
+  "id": "community-e27e5eef",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 스포츠 수다방",
+  "url": "https://blog.naver.com/chankorea17/224498941493",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/HZbeoHasnFA",
+  "title": "\"105경기 타율 0.287·8홈런\".. 수비만 남은 롯데 나승엽",
+  "published_at": "2026-12-01T06:00:00.000+09:00",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

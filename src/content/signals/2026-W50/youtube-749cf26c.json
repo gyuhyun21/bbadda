@@ -1,0 +1,26 @@
+{
+  "id": "youtube-749cf26c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "자이언츠백서",
+  "url": "https://www.youtube.com/watch?v=YT0jJ4L32G4",
+  "title": "141km로 만든 정현수의 첫 승 #롯데자이언츠",
+  "published_at": "2026-11-30T16:15:01Z",
+  "collected_at": "2026-11-30T21:37:54.302Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1629,
+    "likes": 22,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 55,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}
