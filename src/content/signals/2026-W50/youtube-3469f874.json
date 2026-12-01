@@ -1,0 +1,26 @@
+{
+  "id": "youtube-3469f874",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "youtube",
+  "source_name": "한팬",
+  "url": "https://www.youtube.com/watch?v=pb1XevSbYU8",
+  "title": "前 kt 위즈 문상철 응원가-MV",
+  "published_at": "2026-12-01T19:12:18Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 5,
+    "likes": 0,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 12,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "community-f16dd362",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 소지팜의 장애뛰어넘기",
+  "url": "https://blog.naver.com/zooeat/224500438599",
+  "title": "구자욱 영입전 — 세 구단 다 만났다, 200억 전망과 12월 첫째 주 분수령",
+  "published_at": "2026-12-01T23:40:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

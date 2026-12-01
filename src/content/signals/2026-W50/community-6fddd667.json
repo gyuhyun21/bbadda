@@ -1,0 +1,23 @@
+{
+  "id": "community-6fddd667",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan",
+    "ssg"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 밥먹고 야구만 보는 밥야구",
+  "url": "https://blog.naver.com/babbaseball/224500397040",
+  "title": "“두산에선 빠졌고 SSG가 손을 내밀었다” 통산 45홀드 김명신, 인천 불펜에서 어떤 상황을 맡을 수...",
+  "published_at": "2026-12-02T00:02:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

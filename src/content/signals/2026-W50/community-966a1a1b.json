@@ -1,0 +1,24 @@
+{
+  "id": "community-966a1a1b",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 람로그",
+  "url": "https://blog.naver.com/2_garam_/224500639092",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/69yIYLTCM3C",
+  "title": "김도영이 야구로 받은 전기차 세 대, EV3·EV9 다음은 왜 EV5였을까",
+  "published_at": "2026-12-02T05:22:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

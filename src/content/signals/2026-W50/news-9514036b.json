@@ -1,0 +1,24 @@
+{
+  "id": "news-9514036b",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "hanwha",
+  "teams": [
+    "hanwha",
+    "nc"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqeC1uaU5rU1A5dlE3N0JndkMtWFhvSGVkaXZKbEJuUEVUX2tyM0Fid3ExOTMzV05oSGpESHZWcTRNOEI2WkVTUFZKN09sTlNHQW9IWnRQUUE0M1JpLTQ2RA?oc=5",
+  "title": "노시환은 포스팅 실패했지만 김주원과 김도영은 다르다? 강정호는 이것을 말했다…韓야구 위상 달라진다",
+  "published_at": "2026-12-01T17:20:35.000Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

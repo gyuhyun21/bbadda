@@ -1,0 +1,24 @@
+{
+  "id": "community-01b78323",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "에펨코리아",
+  "url": "https://www.fmkorea.com/index.php?mid=baseball&page=5&document_srl=10615242368",
+  "title": "사야랑 동아리 야구 병행하는 사람인데",
+  "published_at": "2026-12-01T13:37:51.719Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "excerpt": "... 원태인 삼성 라이온즈 계약시 혜택 생각해봤는데 [2]. 7 분 전 자유 ...",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

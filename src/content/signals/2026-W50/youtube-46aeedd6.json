@@ -1,0 +1,26 @@
+{
+  "id": "youtube-46aeedd6",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "이과장의 스포츠",
+  "url": "https://www.youtube.com/watch?v=WxA81hQr8do",
+  "title": "삼성라이온즈 구자욱과 원태인 , 푸른피에도 가격표가 있나?",
+  "published_at": "2026-12-01T15:41:30Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1689,
+    "likes": 10,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 57,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "community-9cf10b0c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "에펨코리아",
+  "url": "https://www.fmkorea.com/index.php?mid=baseball&page=3&document_srl=10609513910",
+  "title": "맨시티보다 욕 더 먹고 있다? - 야구",
+  "published_at": "2026-11-29T15:00:00.000Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "excerpt": "... [오피셜] 키움히어로즈가 외야수 고종욱을 2027시즌 연봉 1억원에 영입. 고종욱은 8년 만에 히어로즈 컴백 ...",
+  "metrics": {},
+  "scores": {
+    "hot": 48,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

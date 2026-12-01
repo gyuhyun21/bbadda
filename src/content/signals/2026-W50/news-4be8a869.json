@@ -1,0 +1,23 @@
+{
+  "id": "news-4be8a869",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JZzFXNDdmcVdIcFpHdXUydFpFeGVCZGxXOFlyRWRSQ1NhdldiTW9URC1kN09rczNzaFZWUjV6N2hGbkNWOE5XN19teTE2aC1LUFU0WjRLTnNTOUk0Unl0UHNNVGJXVzhQZWJ1bTZJWdIBb0FVX3lxTE9JZzFXNDdmcVdIcFpHdXUydFpFeGVCZGxXOFlyRWRSQ1NhdldiTW9URC1kN09rczNzaFZWUjV6N2hGbkNWOE5XN19teTE2aC1LUFU0WjRLTnNTOUk0Unl0UHNNVGJXVzhQZWJ1bTZJWQ?oc=5",
+  "title": "韓日 차별, 이 정도인가…노시환은 문전박대, 日 3루수는 포스팅 비용만 263억, 亞 야수 최고 1590억 ‘KBO리그 민낯’",
+  "published_at": "2026-12-01T16:10:00.000Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

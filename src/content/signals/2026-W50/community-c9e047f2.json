@@ -1,0 +1,23 @@
+{
+  "id": "community-c9e047f2",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt",
+    "hanwha"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 오늘의 스포츠 직구",
+  "url": "https://blog.naver.com/thermdlkitchen/224499706078",
+  "title": "KT 투수 한승혁, 친정팀 한화 이글스로 컴백할 수 있을까?",
+  "published_at": "2026-12-01T17:44:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

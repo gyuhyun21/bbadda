@@ -1,0 +1,26 @@
+{
+  "id": "youtube-071d7280",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "youtube",
+  "source_name": "광주일보",
+  "url": "https://www.youtube.com/watch?v=btlNhgtcNIE",
+  "title": "KIA 지현, 그래서 달렸다 |  지옥의 러닝 | 확신의 목표 | 1군서 던지고 배운 것은 | 로케이션 |  스피드 업 | 오키나와 첫 방문 |  마무리캠프 |  기아타이거즈",
+  "published_at": "2026-12-01T14:56:54Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 5876,
+    "likes": 119,
+    "comments": 5
+  },
+  "scores": {
+    "hot": 77,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

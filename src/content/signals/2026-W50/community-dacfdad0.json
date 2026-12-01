@@ -1,0 +1,23 @@
+{
+  "id": "community-dacfdad0",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 하프타임 | 3분 스포츠 브리핑",
+  "url": "https://blog.naver.com/iiieyeiii/224500450845",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/4alUmgTglE7",
+  "title": "KIA 김도영 2026 리얼 글러브 올해의 선수상 3관왕, 64.8% 투표와 45홈런 MVP 기록 총정리",
+  "published_at": "2026-12-02T00:22:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

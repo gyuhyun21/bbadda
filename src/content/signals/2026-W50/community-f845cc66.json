@@ -1,0 +1,24 @@
+{
+  "id": "community-f845cc66",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg",
+    "doosan"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 오늘의경기",
+  "url": "https://blog.naver.com/oneskinkim/224500454607",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/KyKE9XteRw3",
+  "title": "김명신 SSG행, 두산 방출된 45홀드 투수의 반전",
+  "published_at": "2026-12-02T00:34:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

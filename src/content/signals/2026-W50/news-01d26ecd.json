@@ -1,0 +1,23 @@
+{
+  "id": "news-01d26ecd",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스타뉴스",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OQkpLM1BBU0pnNFNlZWdSS1VlTnRHRVMzTWNETnR3YkkzZTZMcUluTFBXdERQQk9LNWZtV05palk5NU1yQ1QwTWRxWmQtU2JMVUhFd3p5OVVzanRBT2hXMTZCUVl3ZmFDcmFoajh2WklLeklFclE?oc=5",
+  "title": "'노시환은 美행 불발인데...' 대만 국대 투수는 극적 성공! 쩡쥔웨, 뉴욕 메츠와 계약 임박",
+  "published_at": "2026-12-01T18:33:00.000Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

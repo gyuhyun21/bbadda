@@ -1,0 +1,27 @@
+{
+  "id": "youtube-28cc5af7",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "크보_bbaden",
+  "url": "https://www.youtube.com/watch?v=L1tp1P7P3sM",
+  "title": "김현수와 손아섭을 뛰어넘을 재능을 가진 야구선수",
+  "published_at": "2026-12-01T13:16:23Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1772,
+    "likes": 13,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 58,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

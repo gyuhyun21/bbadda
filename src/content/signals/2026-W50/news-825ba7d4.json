@@ -1,0 +1,23 @@
+{
+  "id": "news-825ba7d4",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://www.sportschosun.com/baseball/2026-12-02/202612020100010900000445",
+  "title": "초비상 화력 보강! '30홈런 거포' 찾는 두산 外人타자 리스트 오른 록클리어vs노엘→김원형 감독 원픽은?",
+  "published_at": "2026-12-01T20:56:39.000Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "두산이 30홈런을 칠 외국인 타자를 찾고 있다. 스포츠조선은 후보로 록클리어와 노엘이 올라 있다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "외인 거포, 록클리어냐 노엘이냐"
+}
