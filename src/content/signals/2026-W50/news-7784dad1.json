@@ -1,0 +1,34 @@
+{
+  "id": "news-7784dad1",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "한겨레",
+  "url": "https://www.hani.co.kr/arti/sports/baseball/1289889.html",
+  "title": "노시환, MLB 도전 사실상 무산…미 매체 “KBO 복귀 예정”",
+  "published_at": "2026-12-01T00:32:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "노시환의 MLB 도전이 사실상 무산됐다. 미국 매체는 노시환이 KBO리그로 돌아갈 예정이라고 전했다고 한겨레가 보도했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 97,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "세계뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81Z2g1OHBvUHB2UXF5N09XcVBBRjNIVi1SVnNTbHlONWJ6WlhQTnN0a0VuLWRvanFnMlBVYnZxMGNrNHc0dDFRSmJUak45SHJMSWg3VG1HTXBYdGdZQVhoYW5LME9nbmRqcFpjU3M1dE5QOEUz?oc=5"
+    },
+    {
+      "source_name": "굿모닝경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95ZFdEZkVVS2t6Mk1ERHF2aUJrc2tjUVNyNEZYdWxJR1hYSFl3eUVKSl9QbkZlMWtSWGtyNTNXWk5PVWRxNThOdkFhUEhQTkJIU2tCYXF2ZU9RVE8wSk42N01SRVRQWGZRanpENg?oc=5"
+    }
+  ],
+  "brief_ko": "노시환 MLB 도전, 사실상 무산"
+}

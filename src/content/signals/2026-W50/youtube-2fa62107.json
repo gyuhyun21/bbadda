@@ -1,0 +1,27 @@
+{
+  "id": "youtube-2fa62107",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "LGTWINSTV",
+  "url": "https://www.youtube.com/watch?v=Z3wFso3eRUA",
+  "title": "[리허설직캠] 최원영 x 문정빈 x 이주헌 ’체포하겠어’ 단독 공개🚨",
+  "published_at": "2026-12-01T03:14:34Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 14735,
+    "likes": 1138,
+    "comments": 85
+  },
+  "scores": {
+    "hot": 97,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

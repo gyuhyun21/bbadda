@@ -1,0 +1,34 @@
+{
+  "id": "news-1e4c5cc6",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "doosan",
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "OSEN",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZVmtWamZsZGdDN3FqUWg4bWxnNExrelQ2U2I4SDd6M1EwZVVmTDZzbTN3WS1ybV9EOTVIdW40REZlNE40YzAzX2d5RVlIbUVnN0Zz?oc=5",
+  "title": "삼성 잔류? 두산 or SSG 이적? 'FA 200억설' 구자욱이 사라졌다…선수협 리얼글러브 어워드 불참 [오!쎈 장충]",
+  "published_at": "2026-12-01T03:10:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 90,
+    "relevance": 80
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNalUxdk1uT2RLMHVjcEJlTTRod1RWRGZkZHVMb0NTRHJ4NTdUQ2FKejNlUzVSVHlZX2hMcU1xbnVnbnkwWE5NWlp6SG1JR2RSbVM0cGZIWnB4YkpuVFdtTUV3Tm5tZlM1YmljRkZqZ3NCWXdDbnFiXzU1NlBGYlJZUmNSUQ?oc=5"
+    },
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqMlZIazg4OTBvdmZ5NzBKbTNjdW9KbkhKMWxHNTVRcTN2N1Y3Q1h2ZFVFMi0zVXpXd3RUUzhoRl85amROUkRNdGNORTFUTmx2Tjh4WHU1OXNVM1NUbmE0TFFSUXFFZkk1bGRJMFJPRdIBb0FVX3lxTFBqMlZIazg4OTBvdmZ5NzBKbTNjdW9KbkhKMWxHNTVRcTN2N1Y3Q1h2ZFVFMi0zVXpXd3RUUzhoRl85amROUkRNdGNORTFUTmx2Tjh4WHU1OXNVM1NUbmE0TFFSUXFFZkk1bGRJMFJPRQ?oc=5"
+    }
+  ]
+}

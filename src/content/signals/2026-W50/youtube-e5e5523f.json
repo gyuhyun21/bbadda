@@ -1,0 +1,26 @@
+{
+  "id": "youtube-e5e5523f",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "youtube",
+  "source_name": "우유",
+  "url": "https://www.youtube.com/watch?v=DgVE1p27Dko",
+  "title": "두산 김민석 응원가 🐻⚾️ #로블록스 #야구 #두산베어스 #김민석 #응원가",
+  "published_at": "2026-12-01T05:37:29Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 199,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 35,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

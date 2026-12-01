@@ -1,0 +1,24 @@
+{
+  "id": "news-a3e26d1e",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "kia",
+  "teams": [
+    "kia",
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠한국",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qWXVILVRVWlBSeU4yMldfUVVkc25uLTdXYnR1dGJkaDE3dzNLVjhfcE1NcGJDSkludUtNbWJNa0szZ3FFVW1GVmlWaHZ0NEc5aHBrZ1ZLOWFXN1hRaWNJUWJBUWE5TVp2MzhEMFAzcWXSAXRBVV95cUxQWElQLTFBQ00tYVVHVW9zYVBaT1JWdFhlbzUtTnBGUkExTU92OVBRcy1xQkRhVFpuTjhhLWFVajRrdkdVVGZXR0tfeFpRQUZ6MWxLN2VGRG5WcEI0YzY2em52a2pjQXgxUTA2WEhMbWZiaDQwag?oc=5",
+  "title": "'역시 슈퍼스타' 김도영, '올해의 선수' 포함 3관왕…곽빈은 선발투수 황금장갑(종합)",
+  "published_at": "2026-12-01T03:35:57.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

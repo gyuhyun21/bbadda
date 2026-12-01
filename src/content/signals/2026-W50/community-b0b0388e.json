@@ -1,0 +1,23 @@
+{
+  "id": "community-b0b0388e",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 일상수집가 베리",
+  "url": "https://blog.naver.com/berry1986/224499606592",
+  "title": "40억?? 더 줘 리그삼진갯수 3위선수의 FA 배짱",
+  "published_at": "2026-12-01T13:43:00.000+09:00",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

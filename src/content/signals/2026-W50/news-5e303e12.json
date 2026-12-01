@@ -1,0 +1,23 @@
+{
+  "id": "news-5e303e12",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "Naver Blog",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPanJLRlJNQlRzTW5yT0FJblFOZ3lFTWNIOUxkZFNyTlMzQ0d4UFNYbzQxbzg0N2k4cTltSjZvUC1mUVozSUkxMHVvR3ZjN1hIbk5NQmxQYU1IRnhvZlU1RXdKWUtuT3QtcmNSYUlMSDFTS1ZPVk1fMEJHb1dXNllINnVTdTBHbUxCelpXUVpTZTRYWTNQ?oc=5",
+  "title": "‘NPB 에이스도 1년 300만 달러 저평가’ 곽빈은 MLB 진출 시 과연 얼마를 받을까(KBO) : 네이버 블로그",
+  "published_at": "2026-12-01T00:45:09.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

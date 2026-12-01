@@ -1,0 +1,22 @@
+{
+  "id": "news-465ee491",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "중앙일보",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QN2tlb0lBa0VYczI0eXZWSnkwM0FXQ2tyeGNIX0dLM3E4a1FvUmpOZGJacGNweWJrUVBkR09pcmwyWTA1QVoxWjZMUlVyTElSNHMycWV3?oc=5",
+  "title": "시부야에 LG 트윈스 팝업이? 먼작귀, 헬로키티 콜라보 굿즈 인기",
+  "published_at": "2026-12-01T01:19:29.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "community-b799f46f",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 YK경제연구소",
+  "url": "https://19minuteup.tistory.com/156",
+  "title": "SSG 김명신 영입, 통산 45홀드를 쌓은 베테랑의 마지막 도전",
+  "published_at": "2026-12-01T12:05:18.000+09:00",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 82,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IdmhXVnByRWFmd1ozUndaTlBlY2NTbzFsZkwtaTNRQUtKNy1uNXE4ekQ5YnhXMFdwOFFORnJRTkdtVV9KRFVBREFPeWN1TXF2YkxXdXRrcWVlWkEz?oc=5"
+    }
+  ]
+}

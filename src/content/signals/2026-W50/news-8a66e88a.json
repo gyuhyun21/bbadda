@@ -1,0 +1,23 @@
+{
+  "id": "news-8a66e88a",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "메디컬투데이",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4Tmo5ck5HMmxfMk9yT0lVRUIyUUs4Wl9ZRmF6VkdmQ1NaLXdOUjhDZFZMc3liaWNYWkdMaXJGaFVMWWxEckdueGNUZDRzSE84UG5kYUZqQmFjTl9DaFJkVTlXaTd6eElfXzUyVw?oc=5",
+  "title": "29홈런에도 높은 삼진율이 발목…노시환, 빅리그 도전 난항",
+  "published_at": "2026-12-01T07:00:08.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

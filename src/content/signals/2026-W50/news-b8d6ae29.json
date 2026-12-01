@@ -1,0 +1,29 @@
+{
+  "id": "news-b8d6ae29",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "doosan",
+  "teams": [
+    "doosan",
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "더게이트",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YQnhRNDd5b3ZiaDRuRTFRQk1aTUp4Q1dLWVhLRGpORFFTa2lPSVpCRV9FV0RiZzFTbXlzSHJFNExLOGtXQkZSRGExWFFGYXRwUEcyOTRkYngycFdHODlOVDl1dTg4azZl0gFsQVVfeXFMTlMwTGlYeHZTZE9XUE5BUzJJME9KY2tTLTJCXzNLTHBHNlRLbHFaU3p5M3BqSFd2Q2w4SDhMWWR2OFBpM2U0cFdJTEV2QnZUVzFSMHhvVVl5X3VRZEhMZUE5MlV6NTVzcWF1MjRk?oc=5",
+  "title": "“선수 생활의 마지막 도전” 두산에 먼저 방출 요청한 김명신, SSG 유니폼 입는다",
+  "published_at": "2026-12-01T01:23:11.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 82,
+    "relevance": 70
+  },
+  "sentiment": "negative",
+  "also_in": [
+    {
+      "source_name": "www.xportsnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GMFdVcmRkZXA0RThqMWRCX0dDSlJGYXdpNWxCZ0piVXR5UWlVMExhYmdjVWUxWWdJLW9qT1J0dDJKNUdPMGpRU1ZXRXVRaWQzUUtvYQ?oc=5"
+    }
+  ]
+}

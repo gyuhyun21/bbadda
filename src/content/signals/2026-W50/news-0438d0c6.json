@@ -1,0 +1,24 @@
+{
+  "id": "news-0438d0c6",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "스포츠경향",
+  "url": "https://sports.khan.co.kr/article/202612011005013/amp",
+  "title": "[오피셜]투수 김명신, SSG 유니폼 입는다…“마지막 도전이라는 각오”",
+  "published_at": "2026-12-01T01:05:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "두산에서 방출된 투수 김명신이 SSG 유니폼을 입는다. 그는 \"마지막 도전이라는 각오\"라고 말했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "김명신 영입, \"마지막 도전\""
+}

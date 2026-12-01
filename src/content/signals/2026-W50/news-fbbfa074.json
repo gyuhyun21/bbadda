@@ -1,0 +1,24 @@
+{
+  "id": "news-fbbfa074",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261201138600007",
+  "title": "박해민 프로야구선수협회장 \"ABS 조정 의견 내년 초 KBO에 전달\"",
+  "published_at": "2026-12-01T06:20:01.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "박해민 선수협회장이 ABS 조정에 대한 선수들의 의견을 내년 초 KBO에 전달하겠다고 밝혔다고 연합뉴스가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "박해민 \"ABS 의견, 내년 초 전달\""
+}

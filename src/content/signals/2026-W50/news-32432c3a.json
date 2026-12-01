@@ -1,0 +1,29 @@
+{
+  "id": "news-32432c3a",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "스타뉴스",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HMHgtYVZaQkp6NEM0SXJiTjJoOGZWVFJXcUg2c0dfRENaVXpBM3lYZmNIN0RsQ2R5X1JSQW5EZWhyOE1wenBGem95bjJhcVh2X3hPUEI4M1RSRUJOazliTUZEZ1NpM0pQcFJzQV96UHZlTnlCNmc?oc=5",
+  "title": "[오피셜] '라일리 미국행' 에이스 잃은 NC, 日토다부터 잡았다→총액 21만 달러 재계약",
+  "published_at": "2026-12-01T01:37:24.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 90,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hTGh0bTFQemUwSXBSTUpBVWRsSDE5MWpnVHM0cUF5THZ5bWVpSlJnQmFwcEh5Vk5PVjI4VEstVzVJUnA0SEtwY0R2SDB6TmdyU20xUUpNd25mWlFucmdzTV93YjJ4UEJleEp5M0pYTdIBb0FVX3lxTE9hTGh0bTFQemUwSXBSTUpBVWRsSDE5MWpnVHM0cUF5THZ5bWVpSlJnQmFwcEh5Vk5PVjI4VEstVzVJUnA0SEtwY0R2SDB6TmdyU20xUUpNd25mWlFucmdzTV93YjJ4UEJleEp5M0pYTQ?oc=5"
+    }
+  ]
+}

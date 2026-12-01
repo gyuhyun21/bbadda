@@ -1,0 +1,46 @@
+{
+  "id": "community-b7381617",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg",
+    "doosan"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 야구로운 하루",
+  "url": "https://dalcho.com/63",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/DyG2YzWavvp",
+  "title": "SSG 랜더스 김명신 영입, 통산 297경기 45홀드 두산 출신 투수의 새로운 도전",
+  "published_at": "2026-12-01T11:13:53.000+09:00",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 98,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yczd6TU9EZ1FNMlg3M0JheW1HM1plUEJvQUJydkVNZFk5eGpYY0RuelM5dEpVUXA3TmZwcDdKM1pBS0xsRUdYWDg0Qk0zVnJzeXlfSnB0QWtMRGx5dlZwUtIBYEFVX3lxTE9yczd6TU9EZ1FNMlg3M0JheW1HM1plUEJvQUJydkVNZFk5eGpYY0RuelM5dEpVUXA3TmZwcDdKM1pBS0xsRUdYWDg0Qk0zVnJzeXlfSnB0QWtMRGx5dlZwUg?oc=5"
+    },
+    {
+      "source_name": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TeExmbDc0WkJGTkZiSlc2RVcwS25NQnZqTWxNTUQ4N2xEV2VOUi1Fcmd4WVRIbnZCSEJfcVRQbHRVUjhUVHZjTG5mWERuVE1Lek9oZk1oZU90Q1YzbzhDT9IBeEFVX3lxTE16eGNSdGp0NEJDczhHTXN0Tmt2RkFEQnI1R2g3WWxSU0xWLWplNlJvSnpHT2hhc1lyYVB4MFJsekExUWktd1BGazFOeDNobTRjTktZaVo2TFFrS0NTblR2V0hWaUJfUk5BR2JuY1FtVGZpMjJGQVNJeQ?oc=5"
+    },
+    {
+      "source_name": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Vk1TYlBycjFQTE5lODlQN3QxTllxTngwck00ZkViT3NTTlFmWVlubnhuT3IxNmJzeTd4S3Uwem5rY1JEb2VqWllnc3prVUdyM0JpZ1lFTmpmaVpIMVExZktlQW8yekE?oc=5"
+    },
+    {
+      "source_name": "쿠키뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nRG1nYkdKTWQycjdBZ2dfcnNla3ZjMDhxV1hLY0pZZndubjViV1Qxa1pzYktxUzRqN3lMcmQ2MGI3Q1lMcUY3RE81V01FQ3k3SnVudk9kdFlGUi1EeWdkdEJaRQ?oc=5"
+    },
+    {
+      "source_name": "천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LdXhtdXdJdVI5ZWFsVVowMlZNQi14d0hrdDdEMDA3dTNNWFNpMXBkcXc0TzlfSC1PcFlHU0dnaV83WjBQZ0lXTWZncmlydXBmWVY0N1gwVkVYY3gwa2dkejNlNjlqZXZ0NWc?oc=5"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "community-55c254b9",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 LJ 글로벌픽",
+  "url": "https://blog.naver.com/lj1162/224499582493",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/8QEGNBR6VAt",
+  "title": "노시환 MLB 무산, 12월 2일 직장폐쇄가 KBO FA 시장 흔든 이유",
+  "published_at": "2026-12-01T13:09:00.000+09:00",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

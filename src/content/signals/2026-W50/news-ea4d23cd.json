@@ -1,0 +1,24 @@
+{
+  "id": "news-ea4d23cd",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "kia",
+  "teams": [
+    "kia",
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "SPOTV NEWS",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04SDU1bG5ORjA0Q1lER1hWcUprMUEtSXBna1pFQ1hSVE52UDlsWkZZSjdQamVsbWtoWXBRcWlfZTMxaUJManMwa1ZBN1lDeTQyMDBva2RkazhQNlB2RVdpS3ctWmh4eGUtZS1IdUVlMW8?oc=5",
+  "title": "[오피셜] 'KIA서 방출' 고종욱, 키움과 '연봉 1억'에 계약 완료…타율 0.094 아픔 딛고 반등할까",
+  "published_at": "2026-12-01T05:33:01.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

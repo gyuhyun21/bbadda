@@ -1,0 +1,44 @@
+{
+  "id": "youtube-caa84418",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "youtube",
+  "source_name": "곁선",
+  "url": "https://www.youtube.com/watch?v=5sN5UPG13DA",
+  "title": "노시환 포스팅 마감 하루 전 ESPN KBO 복귀 예정 보도 한화 11년 307억 계약 그대로 잔류 전망에 한화 팬들 반응",
+  "published_at": "2026-12-01T05:04:40Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1042,
+    "likes": 4,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 44,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEeTVtaDJlTjh3UnpwSGp2czR1THFJUXU2Tmp2LUpRWTZOYUdHY1ZQbXd1eE53RkVPZlN3SHc4cER5REdqSVVGdGFUa0xCLXBHZzVSVmRn?oc=5"
+    },
+    {
+      "source_name": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5NVZYbG9PVHJnNmlCMWhjeHFydTZid1VhcndyeGlpN1BVTHh6MWlkU3ljUVQxcTYwMDZmTUxkQXY2QS12Z1FINE9UckZYakYtRDBDWHN5bGFZTzc2U1V2NVFxUQ?oc=5"
+    },
+    {
+      "source_name": "제주교통복지신문",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qTnd6WEtrWFVXOTQybG5vRy1lT2xpMk5jSWJsTHZBWmRXZmg3MzRVRG5fcUkyamtaZUhvQ2g2MFNSNkgydXIzYk1lOW9ISWhuNHIybGs5MFZXcFVfbHNyag?oc=5"
+    },
+    {
+      "source_name": "톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KdkJqdTdiOEstOVlBbnRYMnZzaG5MSDNqOUphaXRNdUlIRGpsM0tBbGZyMVpLTTV1NjY5RmMxYUJpTktfbktfaVFZZDREcnd2MHd5bUtJZEVjeTYtVGxqODNaVDJSODRTNWVERW81MlNfZw?oc=5"
+    }
+  ]
+}

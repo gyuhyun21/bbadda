@@ -1,0 +1,23 @@
+{
+  "id": "news-7fc377d9",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CM1pienBLNF92eVdWblJIeTZaaEJ6RWJheW92Zm5ZdzU0X2NmV0pCVU14MXVvNXptM2hBNjFINURGYTVNWW96VThmWVByT2FmcUdkbC1pSW16bVE?oc=5",
+  "title": "방출 모면한 '170억 트리오', 이동욱호에서 재기 겨냥",
+  "published_at": "2026-12-01T02:31:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "news-b3919d3c",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WeWw5M3RuM1lIWXhsaUtHV2R4TlJmNFpkeXF6Rk5TRFFXcUtqWUVhYjVOMjVvelFwNEgtTHV1Sl9XZHZ5UElHNzhVbnlUN0hDR0EtczJkTlVLTW84Mk1Zb3ZUMDFySFVGQzNEVmRTd3E2NnRCZHRFdThkZ2FtZw?oc=5",
+  "title": "'리그 1위 투수' 이런 승부욕이라니…첫 태극마크에 맞은 홈런, 이유 있다고? \"3B 순간 잘못됐는데\"",
+  "published_at": "2026-11-30T22:49:32.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 81,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTNnZ0VuV3NheGktMXRQNzMtTjNhakU3akhhcVpEbU85WjN5ZS1iOFlzN0JNUnFxam85NDNRejgyVDdEY01yUUY3RWp1VGF4SzJ0OXdfbjlRSHMwV21zaWZpWXJTQ0owMHhmZzA5c2ZnQnlReTFUeXkwMzVoUjZEVTFRTQ?oc=5"
+    }
+  ]
+}

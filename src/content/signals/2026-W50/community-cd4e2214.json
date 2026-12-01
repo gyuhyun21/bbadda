@@ -1,0 +1,23 @@
+{
+  "id": "community-cd4e2214",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 오늘의 이슈",
+  "url": "https://blog.naver.com/deca_coffee_lab/224499663030",
+  "title": "김도영 유격수 전환, MVP 타격만으론 부족한 이유",
+  "published_at": "2026-12-01T13:45:00.000+09:00",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

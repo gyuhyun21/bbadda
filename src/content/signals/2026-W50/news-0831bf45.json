@@ -1,0 +1,24 @@
+{
+  "id": "news-0831bf45",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "mhnse.com",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0RHU2SUNhWF9QYXpfdy1OVldUNElZcUJxaFp3UFdvUDJGRG9mRGkxRVVYSXI0bDVwOGtpRmJxeEFtYjkxRjBWSFpOZ09lWGo4d3ZiMVk0VGxLU2ZLVjR2dUpINA?oc=5",
+  "title": "[오피셜]’고영민의 발+이종욱의 타격 센스’ 고종욱의 귀환…친정서 다시 쓰는 1000안타의 꿈",
+  "published_at": "2026-12-01T07:02:17.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

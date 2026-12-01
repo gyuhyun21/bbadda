@@ -1,0 +1,28 @@
+{
+  "id": "news-cecd6e7c",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "동아일보",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pMUdINnlHNWVJNkRiX0xLUWpFMVlsQTF3dmF0RUk3akZUYkF0ek0zckVkQi1KVkdrMDFDcjJuSGNTRi0yak9hMEpMR2otZHpsS0xpMzZHcjd4REY5WEgtMjM0ZXlZUdIBZkFVX3lxTE5pMUdINnlHNWVJNkRiX0xLUWpFMVlsQTF3dmF0RUk3akZUYkF0ek0zckVkQi1KVkdrMDFDcjJuSGNTRi0yak9hMEpMR2otZHpsS0xpMzZHcjd4REY5WEgtMjM0ZXlZUQ?oc=5",
+  "title": "20년째 이어온 연탄 나눔…KMI, 두산베어스와 겨울나기 지원",
+  "published_at": "2026-12-01T02:50:10.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "컨슈머타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRYXF4a2xCM2FFT3JYMnFFSWpYc3hRTk9FbkFISkV4cUpfTDNMM0xaVDc4XzFPQ29OaXNoYlltdHJSdzNOSFZYZ2x2MGNrMXVtbE1wcEFKS2hmempJY2FDVFRqRjFhSFJOdlE?oc=5"
+    }
+  ]
+}

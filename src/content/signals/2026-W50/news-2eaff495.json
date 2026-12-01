@@ -1,0 +1,42 @@
+{
+  "id": "news-2eaff495",
+  "issue": "2026-W50",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "source_name": "연합뉴스",
+  "url": "https://www.yna.co.kr/amp/view/AKR20261201102200007",
+  "title": "'슈퍼스타' 김도영, 프로야구 선수들이 뽑은 올해의 선수",
+  "published_at": "2026-12-01T03:36:09.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "김도영이 프로야구 선수들이 직접 뽑은 올해의 선수에 선정됐다고 연합뉴스가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 99,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13TFVoNWlaelkzOVRhSC1NVG5tYVVEMGhXaWpldmNCRzBnQmN3RFkyQXc1M3MwbERFcVpqWHl0OE1UbDVDaVFZYUJSU2h6ZGJSQk1oakZzY2JmUEN3OVBUM9IBeEFVX3lxTE43SWtFXzYwUjlORzl1MmJMTW9QQWZva3k3SkREdERoRjJQYXhlRWYyWHBqbFdvVkdzVFVmS0YtY19qT2VQWFVLc012a2NNVDVrN3FXdzRCVEhKTThzYTdXNjlYTVc1MWpPUEhJUTNWM2xxeDJmR2xIOQ?oc=5"
+    },
+    {
+      "source_name": "진일보 | 전남일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jQS12WDNlMmlvQnhRYkx6Nmd6TEJucXA1VFJCMjktMGZyRU9NZ29mR2ZoUy1YUlVmWW9Sb1B5dkJqVEVGNlIyTWtxYmN6WExGUnZ2SjhOZHVTXzFKOS02VW5MekNjS0xUVExWTzZJQQ?oc=5"
+    },
+    {
+      "source_name": "news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNjBZRWhubXFzRW5KWHlZYXJ6WVdPLVVXU0I4QmphcmZLZVlWWGh1TGJnbmJILUJpUTBWaWJtT1NUVUdsYV9mVDN1LV9mdmNlUVdnVlZnelJyN2w2c0hYUzFMUGdtNzdkeEpWbi1KajRjQkU1SGRpZ25IRjJqc204UjJpM21zVWxLcFBsdVdZUQ?oc=5"
+    },
+    {
+      "source_name": "서울신문",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ITkZMWkdDRjhZOE1RYTVLUTNuXzVxQ01HQndZVTFQWWpHQlBDdnlQVW5kUVBYMll2M1ZvVDY3OHdJSGt3LUgtbnJwcmtWRjdqZXRLQ2dXOA?oc=5"
+    },
+    {
+      "source_name": "KBC광주방송",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zUzh6ZUE3ang0WVRWa0p1dmdNNDF0YkxLUVZVOWNSWTJ3MmFUbWc2aGRiUkNZYjl4TW1ncFNmUFNSR19sdV9QeUZtZUpFSWQwUHQwc2xYa1JEYmUxR0NNWg?oc=5"
+    }
+  ],
+  "brief_ko": "선수들이 뽑은 올해의 선수 김도영"
+}

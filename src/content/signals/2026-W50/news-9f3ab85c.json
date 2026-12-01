@@ -1,0 +1,23 @@
+{
+  "id": "news-9f3ab85c",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "미디어펜",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QMDhmNzJnQ1IzNDFCMkNhRXdwc3dPN2tLa19Demd0YU9TNXViQ3hnQ0xRdlBuVS10MUFVMC12cXh6bDVlbF82TWdpeXRadkN5SDB6MtIBWEFVX3lxTE55cDBQQmNNRlY0UGgzbnkzZEdUb1ZPeHZ5d2VZUDh0N1NjOUQzYkkzSWdWLXRacmNUYVdqWUtoMUg5a3A0VnAtbTF1LWNhRzlsNTFXNjAtTV8?oc=5",
+  "title": "노시환 메이저리그 진출 불발…포스팅 마감 하루 앞두고 美 기자 \"MLB 구단과 계약 안해\"",
+  "published_at": "2026-12-01T04:20:25.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

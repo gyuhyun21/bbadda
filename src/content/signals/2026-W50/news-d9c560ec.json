@@ -1,0 +1,29 @@
+{
+  "id": "news-d9c560ec",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "ssg",
+  "teams": [
+    "ssg",
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "알파경제",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uQzAyam9Bbm90OGhQbElIZ09xZ3otQnplYmswcFN1YTVLOGp2QXJQUkFlYnAxT0F6dlZOUFVnbW53WTJ3WU92N3V5alBqcTNGLWFweVBGVFpydTlEM2pCZ3lQSUdJMk16V1lNQjN3?oc=5",
+  "title": "SSG, 두산 출신 김명신 영입…베테랑 우완으로 불펜 보강",
+  "published_at": "2026-12-01T02:03:50.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "미디어파인",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rNng0XzhOSE5tbG1vYmMtcWR4eVhsMUZiaGkwUEZqTVlUR0hVMWtKRkhVMjdrS0dZR0liV3hZUl8wV1l2STJMbW93RWFQUzk5Q3BGMFhUQXpoMW02TWZrYVZJRE5aOVJOQ2dBbnZB?oc=5"
+    }
+  ]
+}

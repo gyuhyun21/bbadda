@@ -1,0 +1,57 @@
+{
+  "id": "community-b94ff145",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 메트로폴리탄 니커보커클럽",
+  "url": "https://nymetsandknicks.tistory.com/2450",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/4FTxsKE6hIK",
+  "title": "메츠, NC 투수 라일리와 2년 700만불 계약",
+  "published_at": "2026-12-01T11:07:31.000+09:00",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 98,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IZ0g5WmJEVW56LUpvaThnTnRPajNhU050YUo4TTFGLWZZYkxpTU9FX244ZGNvTFVVMjlzRlkwTHZlU0NMdXVZYXc0dVpOSFBuWloySXRrNTZ0MjE2eGRiTWpxMWZYTUNieTdKMG9Nb0RubkdNMWc?oc=5"
+    },
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nLTNkWnZzVlRoczFwZjFzbnpXbmVGNkpSbzRsSldkN2lNb1dsdW1lQWRoN3FXd180NDRKakN1RzJ1UkdwczdUQUR2bDhoUU5UQ1RxTGp0MWhrUTFMVFdrVldZQWozdi1pUzhiUVB2UdIBb0FVX3lxTE9nLTNkWnZzVlRoczFwZjFzbnpXbmVGNkpSbzRsSldkN2lNb1dsdW1lQWRoN3FXd180NDRKakN1RzJ1UkdwczdUQUR2bDhoUU5UQ1RxTGp0MWhrUTFMVFdrVldZQWozdi1pUzhiUVB2UQ?oc=5"
+    },
+    {
+      "source_name": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpOVhjV2lhVmpUT2xneENFS2JqcXpzeEl1cGxjcDVKNTJKUUtUYmNZVk1OSGU1OHpPOWt3T05IcVNOUEhId0tqcEVrNm95bnVXeDJLRU53?oc=5"
+    },
+    {
+      "source_name": "더게이트",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VZVdYdHhFSG4tb0ZfVXFkZWJMWGJaTHJfdUFJQldDLW1wTDJNR1V5LUVydlVNbTJxRVN2cnQ2R09IMzBxUnRnVVlHajY4dWFpYmFpekxEbjVzb0VNckpoT2lCNktzbDNk0gFsQVVfeXFMT1dYQmRNeGJHUW13UG13dmZid21wTmttMUdmTDhlZTZZTE9IZWp4NnkyQW90Z19RSHMxdDJ6eDNJTDh0dEpsUFZQRFo5cjFEUmJSdGg4R3VQaHBRMWJFdmQwOEJscjZVVG5oQmtx?oc=5"
+    },
+    {
+      "source_name": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TM3VWSVl5S1RJai1vT3hxZlFiNmpKdXdvajlaNHQxYnV0VjYwdkpEVndLZVlZcVhLSndXemVwSmtNZEs1NmFKQTBIaC1Gc1BsN29jSC1yNi16eW5i?oc=5"
+    },
+    {
+      "source_name": "스포츠한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SYTdtdjYxRVU4RElCcDZfUEt5dlVOZ1ptNVFqSVlqR1NPV0ExX1RqTjFKanVmVlZDdHF5NjFNR2xyY1hkdzRhVW51a1VJeEYyY2FqYWh1aTBRYjNheXd5c0JJc2tGSnlocTl4d1BxZ1_SAXRBVV95cUxQYUlNLVBPQ2V0S2NyLTNqejRVbTBaZndTc3p3dnVYOEo5SGxzaGRPUGRpWDA0bmwwc1ltd0pqcWlCQlFQTHp4WDN5LUNZT0tmcWFNMXB0RVZYbG53VHp1VUVkc0tNb2Jtd2xMVW1XSHEtU05PQw?oc=5"
+    },
+    {
+      "source_name": "위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wR244T3Y1dG1reFZ2aFV3Z2tkR2NuRERNdHlDbGZQVkdfZ2huekFqYXBDRmtPZi1scTZfV1o4OTNJcjBhQ0FXb1FvWXlTamhZeHhNM1hR?oc=5"
+    },
+    {
+      "source_name": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUaXVUd1NLMl9KalpwT0pXRXBMYnBaZURPTzdLWW1vUHVheHlzaG8xUk1qRWdwU1prdTdTZkR3a1hQY19YLTJ4Y0NBVFg5Y1NXaG9fYlpBa1dwWjVQT2l4NNIBeEFVX3lxTE9SR1c4eDZDRk9ZNGNQeWRjQ09UdXdhWEkwbTlWaHRTMGhIZUpzTVZMbmRHRWlhRDZOU0tqNnJnY3IwWVAtS2ZTdHB4WllHSHZ4S1VtUTQ5V0xMQ1NTd2Y5aGM4cTlNS21GTVVPM2FTSkVrc1pKVTFsdg?oc=5"
+    }
+  ]
+}

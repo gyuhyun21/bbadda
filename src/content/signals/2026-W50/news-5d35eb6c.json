@@ -1,0 +1,23 @@
+{
+  "id": "news-5d35eb6c",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "www.sidae.com",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rTDI0cXlldXRTXzY1VDJnbm9QM21CS1JlRWYtUjFPZHJqXzEzckx0NVpHblZkZzNicldyekFndkpLQzFfbTBZc1FFUExqdzk3ZThQbXZlUEkxaHYtQ3c?oc=5",
+  "title": "노시환, 빅리그 진출 사실상 무산…미 매체 \"KBO리그 남을 것\"",
+  "published_at": "2026-12-01T00:50:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-b3ea3312",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ucGp1cmg4ajZtN3FCMlVDRE90MkRnZUdqMzlCRElndHA2dUJic1pqLTBGUWpuSlk3Mk52UktMSDNGSzlNS2tjcmxqNWZEdGwzc19RaDVYay0wYTRUa053enlHck5SUQ?oc=5",
+  "title": "노시환은 실패했다, ML 포스팅 2027 곽빈&김주원→2028 안우진→2029 김도영→韓야구 도전은 계속된다",
+  "published_at": "2026-12-01T07:15:07.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

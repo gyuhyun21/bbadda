@@ -1,0 +1,22 @@
+{
+  "id": "community-0db5a834",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 오늘의 스포츠 직구",
+  "url": "https://blog.naver.com/thermdlkitchen/224499590616",
+  "title": "'최지훈급 67억 대박 노리며 호기롭게 나간' KT A등급 중견수, 보상금 5억2천·20인 폭탄에 FA 미아...",
+  "published_at": "2026-12-01T12:49:00.000+09:00",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

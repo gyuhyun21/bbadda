@@ -1,0 +1,36 @@
+{
+  "id": "news-f0c7c4e4",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "MHN스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mUk9EblJoNXl6UHhZOHBOUEVtLXFMeWQ3R0hNOWtQTEdSRVdVVEE3UlVRNGtreWlDV0d2djNmc2pwY0xna2R4c3YxZ3BBZE5Bb3BkREFtV1JBRTB0eXE5NkF0cw?oc=5",
+  "title": "NC 에이스 미국 간다! 한국서 2년간 378탈삼진→93억 잭팟…라일리, 메츠와 계약 합의",
+  "published_at": "2026-12-01T00:47:45.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 90,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fOTcyc3dWT0RMYm1xenE5ZVVjaTZKRW9Tb1NHOVFiMTNXc05HOGlPVEVhT2RYQlA1LXlia2hoSUs4MjBXZ1BlRlFiY2xRLTVEU2FBM3VPR2lEZU1LZ2R4N2pLUFkweFhUZ01ZZUNnNNIBb0FVX3lxTE9fOTcyc3dWT0RMYm1xenE5ZVVjaTZKRW9Tb1NHOVFiMTNXc05HOGlPVEVhT2RYQlA1LXlia2hoSUs4MjBXZ1BlRlFiY2xRLTVEU2FBM3VPR2lEZU1LZ2R4N2pLUFkweFhUZ01ZZUNnNA?oc=5"
+    },
+    {
+      "source_name": "미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93LWVVTGMtRkczekJxTU0tcG9mR2xjSUwxcUU5VjJuRGVlaUNHZ3lKTEowUFRZMndaVFdCX1lGcnUtRzAtSEEwb0RObEJ4Mm5Cc2lmd01zU29rck85ZFJQXzdn?oc=5"
+    },
+    {
+      "source_name": "OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yYWp5OVNRZm9HOXNSRTBwdEtCMGY0THd5RTNTZmxzeHlhdTRSZlZHYzViZFhVX0VreHJDVjgzaDZDRHZZd2kyNUZRTXpOcTEyZkRVcA?oc=5"
+    }
+  ]
+}

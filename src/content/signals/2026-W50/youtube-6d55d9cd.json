@@ -1,0 +1,26 @@
+{
+  "id": "youtube-6d55d9cd",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "youtube",
+  "source_name": "쓱단장",
+  "url": "https://www.youtube.com/watch?v=kN8tfo89jn8",
+  "title": "KT 타선 새 정답! 빅게임헌터 황재균 · 가을사나이 힐리어드 #컴프야V26 #야구 #컴프야",
+  "published_at": "2026-12-01T06:00:12Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1142,
+    "likes": 19,
+    "comments": 3
+  },
+  "scores": {
+    "hot": 57,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

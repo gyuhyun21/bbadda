@@ -1,0 +1,26 @@
+{
+  "id": "youtube-d7f911f9",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "youtube",
+  "source_name": "봄데연구소",
+  "url": "https://www.youtube.com/watch?v=ue2ymgNBFA4",
+  "title": "LG 주전 포수 박동원, 이적할까?",
+  "published_at": "2026-12-01T05:33:18Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 333,
+    "likes": 4,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 46,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

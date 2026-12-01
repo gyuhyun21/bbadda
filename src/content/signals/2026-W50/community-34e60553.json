@@ -1,0 +1,29 @@
+{
+  "id": "community-34e60553",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 더블킥오프님의 블로그",
+  "url": "https://blog.naver.com/fddss00_/224499861195",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/HT0V5MjOOUy",
+  "title": "키움 히어로즈, 베테랑 외야수 고종욱 영입! 8년 만에 친정팀 복귀 (고종욱 프로필 플레이스타일 분석)",
+  "published_at": "2026-12-01T15:57:00.000+09:00",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0dQX0NlZnc2VzNVNkVOTVd3QmNtX3FQUVA1Qjktd1Q2NFZEU193RlJ1SnRKaXp4QTlCYm1NVlVSZ0I3bmVhQ3dMSEVwTHFGYW1MeFJTeDJjXzVYeDdHRlhuREt4ZmpCRklYc2M1NWdLR2VZNkdrNjVocU12QTBLYnFkOW1ZWnV3QnUtbWtRSQ?oc=5"
+    }
+  ]
+}

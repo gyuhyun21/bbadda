@@ -1,0 +1,23 @@
+{
+  "id": "news-af838403",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "doosan",
+  "teams": [
+    "doosan",
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "서울신문",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuWVY3MU5lRUVjLXAzd3NoaEVQckhJTFRhNkwzREN1ckVXcGZURTFnZlVNSVJUNXh5TEJkTzR1c19wNEwzWWNGYXFwcGF2S0tXeXlwbHhmUQ?oc=5",
+  "title": "두산 떠난 베테랑 투수 김명신, SSG에 새 둥지",
+  "published_at": "2026-12-01T03:12:44.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

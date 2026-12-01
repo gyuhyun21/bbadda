@@ -1,0 +1,39 @@
+{
+  "id": "news-86b41f4f",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "ssg",
+  "teams": [
+    "ssg",
+    "doosan",
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MSmZiRHA3SDRrUE5rc0lqTVh4a3dRMFpqeUxjUnhkMENUNVV5cnN0TFMxMHNEZmdBTkswOHdxWHNaQ3dBUkE3WnZHNThVeWhleklxTXQ3bUhJbHRGbU9ueE1NZ0cxcDRzREM1SmhZVdIBb0FVX3lxTE1MSmZiRHA3SDRrUE5rc0lqTVh4a3dRMFpqeUxjUnhkMENUNVV5cnN0TFMxMHNEZmdBTkswOHdxWHNaQ3dBUkE3WnZHNThVeWhleklxTXQ3bUhJbHRGbU9ueE1NZ0cxcDRzREM1SmhZVQ?oc=5",
+  "title": "[오피셜] SSG, '두산서 방출' 김명신 영입! '前 키움' 이주형 등 육성선수 8명도 품었다",
+  "published_at": "2026-12-01T01:06:21.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 98,
+    "relevance": 70
+  },
+  "sentiment": "negative",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CZ3FLS0dabF9pcWc5My1CVlF0WHV1TTJmbXM0bWwwNmUtQmNRb0N4VTBqcWtHX3RYdUYwT2M5eFl3TjVvWVp5TUVDdG93Zm1GVHM2YnI5d0llMHhDYVJMaFJnaUZ5V1BjaWJDd3V6UGF4Z2drOUE?oc=5"
+    },
+    {
+      "source_name": "SPOTV NEWS",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlUk53X1ZiVXdPM1hHWm0tLWh5M0dRb1RYNzI0TmZyMmlpak0yZlVRSDA5SEJsSU9OdG1xM3hUX3VkT2praVBpLVRmSk14S0Q1V2hqUTdyRkszYXpfUVJnNjRTaFdfUzFxSWdSWUF6NDk?oc=5"
+    },
+    {
+      "source_name": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OX242Zi12ZmNTZ1pza2VTU0hsWS1fcmZpOF9Pa2tzeWpwRjZVZm5TQVBDM08yblRIY05rSmZ3V0Y0NHdTX20xQU5qUjQyTkFaNlp2UQ?oc=5"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "instagram-5ac66f6c",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @ncdinos2011",
+  "url": "https://www.instagram.com/p/DgY1sj0TFU6/",
+  "title": "NC 다이노스 공식 인스타그램: NC 다이노스가 아시아쿼터 투수 토다 나츠키 선수와 총액 21만 달러에 재계약하며 2027시즌에도…",
+  "published_at": "2026-12-01T01:51:11+0000",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "NC가 아시아쿼터 투수 토다 나츠키와 총액 21만 달러에 계약했다고 공식 인스타그램에 알렸다.",
+  "metrics": {
+    "likes": 9821,
+    "comments": 226
+  },
+  "scores": {
+    "hot": 98,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vVDBQNGw4RHpHczUzSUlFUFc5MEd3bHYtVzM1eVhxOGZKY245VWZzY25QVDRMbkxNVmxDajlJNVhyMjNHeG5JaWNyS1ZlWHFVaXVOaFREbWF5dw?oc=5"
+    },
+    {
+      "source_name": "스포츠월드",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hTFM1M1lZUjFtdGU0dzIyMTJKeGl4cDVhUTdzdC1KZDd3VzFHYkY4bEhZbG9OcXR6eGRhdG1RcHVzblBQeDlnWF9weVlDZURraVk5YkJaRHNiMFY3NDlub053?oc=5"
+    },
+    {
+      "source_name": "서울신문",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tVDRGSUdxUUtlMmhHMmpES1VvejRfWTN4REZOUko0eDVQclNFV1haWGRyOUJ3b0YyaUZ4Mm1BbTNtU1p3dFR2a2wyR2NpUnJBcl9UZzVVYw?oc=5"
+    },
+    {
+      "source_name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wZkgxVGtXcjB5dklyNE1pMlhabjE3Tm5EX09uTzJ4dEJfS3BwWl9TZHdBTmRBYUpSclJ6cTQzeGdHcnlOaTJka2VJeGxWaWo0eU1rYlpXaDNRVV9EX0REYTlvb0NORVlaT3piVnRkSm5aOVZpYUFr?oc=5"
+    }
+  ],
+  "brief_ko": "아쿼 토다, 21만 달러 재계약"
+}

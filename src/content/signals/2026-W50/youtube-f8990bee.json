@@ -1,0 +1,26 @@
+{
+  "id": "youtube-f8990bee",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "youtube",
+  "source_name": "꿀반장TV",
+  "url": "https://www.youtube.com/watch?v=4XeP_Pm-Udc",
+  "title": "마지막 타석 뒤 나성범이 꺼낸 말 #나성범 #기아타이거즈 #주장",
+  "published_at": "2026-12-01T07:00:28Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 735,
+    "likes": 23,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 64,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

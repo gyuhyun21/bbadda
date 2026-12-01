@@ -1,0 +1,23 @@
+{
+  "id": "news-d6cdb93d",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "source_name": "더게이트",
+  "url": "https://www.spochoo.com/news/articleView.html?idxno=132589",
+  "title": "키움 히어로즈, 나이키와 14년 동행 마침표…감사의 뜻 담은 ‘THANK YOU, NIKE’ 팝업 운영",
+  "published_at": "2026-12-01T03:37:54.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "키움이 나이키와의 14년 동행을 마치며 감사의 뜻을 담은 'THANK YOU, NIKE' 팝업을 연다고 더게이트가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "brief_ko": "나이키와 14년 동행 마침표"
+}
