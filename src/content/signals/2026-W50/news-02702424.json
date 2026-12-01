@@ -1,0 +1,23 @@
+{
+  "id": "news-02702424",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "위키트리",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aaF9oQXdydnVESVktZjNNcTl5cEdYQWs0eEd5b3dSMTBxc2tpV0RDb2tKMTdxNDBBT2ppaEFtZUJsUk1fa0lSWjRkSjI4NmJXS0F0LTZ3?oc=5",
+  "title": "부담이 너무 심했나… FA 구자욱, 오늘 갑자기 아쉬운 소식이 전해졌다",
+  "published_at": "2026-12-01T08:42:00.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-cc97c5c3",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DeHctVUZYMUd3Z2hMc2NmenpESFZ4Z1gwUkxGbmdoSVBaTWxQRmxDYzBtQm5QeUpvS2FHZG81T25LcEZtd1lwUnZxNFgwc2lWbWgweXlKbU9mblpoOW1fRg?oc=5",
+  "title": "‘200억원설’ 구자욱 이제 두문불출인가, 이해해줍시다…韓 FA 시장의 관심을 한 몸에, 12월은 ‘구원의 달’",
+  "published_at": "2026-12-01T11:30:00.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

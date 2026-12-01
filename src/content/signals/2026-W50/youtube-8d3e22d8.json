@@ -1,0 +1,26 @@
+{
+  "id": "youtube-8d3e22d8",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "youtube",
+  "source_name": "야구한컷",
+  "url": "https://www.youtube.com/watch?v=FUnCfNUIT-M",
+  "title": "베테랑 허도환이 생각하는 LG 유망주 김범석의 진짜 실력은#김태균 #한화이글스 #야구레전드 #야구선수",
+  "published_at": "2026-12-01T12:15:20Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 852,
+    "likes": 7,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 42,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

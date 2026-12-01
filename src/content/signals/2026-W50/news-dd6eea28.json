@@ -1,0 +1,24 @@
+{
+  "id": "news-dd6eea28",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "kia",
+  "teams": [
+    "kia",
+    "lotte",
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "CBC뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGeS1aYlVpQWIzei1vcHlJd01lSlF3WnZaZmVldzdZRDlIcVloUnBaNFFHYjh4QnlLNk1WWUo0SnhKTUFieXBDRWNKb3FUUjlLcXJUYjVZdHl4VUxqUDBfWEdzcUFQalk?oc=5",
+  "title": "KIA 타이거즈, 프로야구상 2개월 연속 1위…롯데 두 계단 상승·두산은 9위로 [하반기 결선]",
+  "published_at": "2026-12-01T07:49:54.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

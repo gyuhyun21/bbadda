@@ -1,0 +1,23 @@
+{
+  "id": "community-2fa78e50",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha",
+    "nc"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 야구디코더의 분석 리포트",
+  "url": "https://baseball-decoder.tistory.com/196",
+  "title": "마감 24시간 전' 노시환 MLB 진출 최종 불발·한화 '11년 307억' 잔류 확정 & NC 1선발 라일리, 뉴욕...",
+  "published_at": "2026-12-01T21:42:04.000+09:00",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

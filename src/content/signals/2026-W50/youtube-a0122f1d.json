@@ -1,0 +1,30 @@
+{
+  "id": "youtube-a0122f1d",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg",
+    "kia",
+    "doosan",
+    "lotte",
+    "hanwha"
+  ],
+  "source_type": "youtube",
+  "source_name": "야구부장",
+  "url": "https://www.youtube.com/watch?v=8EXpLUoz1HE",
+  "title": "[LIVE] 구자욱 대시 SSG, 플랜B도 놀랍다/KIA&홍창기 관련/김호령과 옵션/두산 홍창기 관심 속내/박민우 베스팅옵션풀이/함덕주/롯데/한화/KBO예의주시",
+  "published_at": "2026-12-01T12:05:49Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 96095,
+    "likes": 1887,
+    "comments": 22
+  },
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

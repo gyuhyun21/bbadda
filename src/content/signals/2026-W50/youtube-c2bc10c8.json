@@ -1,0 +1,28 @@
+{
+  "id": "youtube-c2bc10c8",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte",
+    "hanwha",
+    "nc"
+  ],
+  "source_type": "youtube",
+  "source_name": "최강볼펜",
+  "url": "https://www.youtube.com/watch?v=p3Gl5rvCwCc",
+  "title": "KBO리그 치명적 약점? 롯데 한화 NC 수비올인",
+  "published_at": "2026-12-01T12:00:21Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 752,
+    "likes": 5,
+    "comments": 2
+  },
+  "scores": {
+    "hot": 42,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

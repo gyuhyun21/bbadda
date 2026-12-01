@@ -1,0 +1,26 @@
+{
+  "id": "youtube-542aca99",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "youtube",
+  "source_name": "actv",
+  "url": "https://www.youtube.com/watch?v=q3Vf21navIU",
+  "title": "261128 곰들의 모임 / 수상한 심판 #두산베어스 #박찬호 #박준순 #곰들의 모임 #잠실야구장",
+  "published_at": "2026-12-01T13:33:46Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 0,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 40,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

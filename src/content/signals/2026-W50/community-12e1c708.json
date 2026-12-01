@@ -1,0 +1,24 @@
+{
+  "id": "community-12e1c708",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 스포츠 이야기 Go!",
+  "url": "https://blog.naver.com/mylooklife/224499021897",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/1Pa1ZARXrKk",
+  "title": "구자욱·원태인이 계약 안 하니까 KBO FA 시장이 멈춰버렸네 ㄷㄷㄷ",
+  "published_at": "2026-12-01T22:00:00.000+09:00",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-dfa43922",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "شبكة تواصل الإخبارية",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPM3QtaUQwMlpBd21jS2ZTbERZNDUtNXhRU3F3OFJtQkhIcVdRb2R5MmJRaWVmaFdaNG1EbndVOFMzbXVsMW54anhLeVhzX0FhNXNV?oc=5",
+  "title": "박해민 선수협회장 “ABS 조정안, 내년 스프링캠프 초반 전달”",
+  "published_at": "2026-12-01T10:31:00.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

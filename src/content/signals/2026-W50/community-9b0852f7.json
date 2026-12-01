@@ -1,0 +1,23 @@
+{
+  "id": "community-9b0852f7",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "community",
+  "source_name": "엠엘비파크",
+  "url": "https://mlbpark.donga.com/mp/b.php?id=202612010120379443&p=1&b=mlbtown&m=view&select=spf&query=MLB&site=donga.com",
+  "title": "노시환 한화복귀",
+  "published_at": "2026-11-30T22:37:46.325Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "excerpt": "... 11월 1일 포스팅된 한화 이글스 3루수 노시환이 내일 마감되는 데드라인 전에 메이저리그…",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

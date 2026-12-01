@@ -1,0 +1,29 @@
+{
+  "id": "news-557c8a57",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/amp/sports/2026/12/01/2026120117245221765",
+  "title": "'투수 부상만 21차례' LG, 2027시즌 반등 위해 의료 지원 강화... 국민체력센터와 지정병원 협약 체결",
+  "published_at": "2026-12-01T09:01:00.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "올해 투수 부상만 21차례였던 LG가 국민체력센터와 지정병원 협약을 맺고 의료 지원을 강화한다고 머니투데이가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 90,
+    "relevance": 70
+  },
+  "sentiment": "negative",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BZmVuTVV0aVk1Vk9ET3hLa2JRTUxkS2d5QTFmZnE4X19PSW9Cekx1TFZnMU9PWFBWZk0tX2FKN3k0M2I5UDRaV0RtRlFYWFdZdl9BZFhhRlB0RU5OT2J0azJoQjUwT05WUkpncE10TURwTHZENUE?oc=5"
+    }
+  ],
+  "brief_ko": "투수 부상 21차례, 의료 지원 강화"
+}

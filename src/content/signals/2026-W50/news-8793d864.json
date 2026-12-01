@@ -1,0 +1,23 @@
+{
+  "id": "news-8793d864",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "경남신문",
+  "url": "http://www.knnews.co.kr/news/articleView.php?idxno=1556396&gubun=",
+  "title": "NC 마운드 퍼즐 맞추기 ‘안갯속’",
+  "published_at": "2026-12-01T11:10:54.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "라일리가 떠난 NC의 마운드 구성이 아직 안갯속이라고 경남신문이 짚었다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "라일리 떠난 마운드, 아직 안갯속"
+}

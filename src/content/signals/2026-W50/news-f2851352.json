@@ -1,0 +1,23 @@
+{
+  "id": "news-f2851352",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "네이트",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rd2NydWRDaHBHNDRSdnA0WmV6NkNyeGhIQjM3c0dRLXNybVNfeW5BbWROSjN2RnhqamRaU1lsUXljRGhmQWd0RXJ0dWpuLU9mNjFLOEtn?oc=5",
+  "title": "'ML 실패' 노시환 성적, 수준 낮은 KBO 투수 공 친 결과?…자존심 상하지만 어쩌겠나, 더 잘하는 수밖에",
+  "published_at": "2026-12-01T08:29:00.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

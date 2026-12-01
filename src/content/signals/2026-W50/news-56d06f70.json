@@ -1,0 +1,23 @@
+{
+  "id": "news-56d06f70",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "국제신문",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaWE0cjA0WnJMeG5Ka0h2ekk5SlpHeFRXYjE3clBoeGk4eWpzU29XZ3BuRlNvazgyTmo4WE5oUVhTSTVRcERHaWtMbVpqVmE1MTBnckdlaVdmMmtTb2tkY1dFc3RXTUkyRVpzVk1mY3JDTGFDaEVvek1LZHBGa2NSZ24xeVFkUTVBdEFR?oc=5",
+  "title": "현역 은퇴 오선진, 울산 웨일즈 코치로 합류",
+  "published_at": "2026-12-01T10:20:00.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

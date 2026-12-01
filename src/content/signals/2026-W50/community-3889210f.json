@@ -1,0 +1,24 @@
+{
+  "id": "community-3889210f",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "에펨코리아",
+  "url": "https://www.fmkorea.com/index.php?mid=baseball&page=8&document_srl=10614375032",
+  "title": "본가 컴프야 2026 신규 시그 출시(팀별 1명씩) - 야구",
+  "published_at": "2026-12-01T08:37:46.325Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "excerpt": "... 두산 최민석삼성 이승민한화 김태연롯데 황성빈기아 올러엘지 송찬의ssg 정준재nc 라일리kt 류현인키움 김건희.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "youtube-acfdb307",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "크보탑",
+  "url": "https://www.youtube.com/watch?v=eOhf9YS9VlI",
+  "title": "🏆 2026 KBO 다승왕 누가 더 잘 던졌나? #kbo #임찬규 #고영표 #엘지트윈스 #kt위즈",
+  "published_at": "2026-12-01T08:27:05Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1183,
+    "likes": 2,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 39,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}
