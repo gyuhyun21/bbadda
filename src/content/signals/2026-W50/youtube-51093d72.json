@@ -1,0 +1,26 @@
+{
+  "id": "youtube-51093d72",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "youtube",
+  "source_name": "챈챈의 직관트윈스",
+  "url": "https://www.youtube.com/watch?v=f12BU1wgU58",
+  "title": "싸인해 ! 계약해 ! LG트윈스랑 !",
+  "published_at": "2026-12-01T14:52:46Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1067,
+    "likes": 5,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 53,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

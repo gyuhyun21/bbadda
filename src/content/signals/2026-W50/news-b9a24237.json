@@ -1,0 +1,25 @@
+{
+  "id": "news-b9a24237",
+  "issue": "2026-W50",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "source_name": "www.mlbkor.com",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tSW1xNE5VWlZ5SjZodlJCUFJtVXdQWXFfaWZsNHpXVTBQSnphSHpmZ2l5bEJRaW9OX1RyXzFaYkhpWFR6V3BIR0NZcDJhUXFYdmtvMVdNbGJYdzNOZDU1VlQtRGliQkU?oc=5",
+  "title": "\"노시환 우려 있었다, 의문 제기돼\" ML행 실패, 돈 때문만이 아니다?…왜 계약 주저했나",
+  "published_at": "2026-12-01T10:14:32.000Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 72,
+    "relevance": 30
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "SPOTV NEWS",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13Q0VudlFXUll4aFRCS20wcHhDd0NjQ0JvM01HLUtHbjlneFl0UkdBd0FyTUFCSmpzTURkMjd4eU5yRDZ1OVI3N3F1REtSeDRTNzlqWXdWU2VEUkFqUjFKRFBLbG1MVDFZVEtjam9XX0s?oc=5"
+    }
+  ]
+}

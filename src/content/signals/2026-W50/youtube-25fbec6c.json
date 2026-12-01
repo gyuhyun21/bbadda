@@ -1,0 +1,26 @@
+{
+  "id": "youtube-25fbec6c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "라이온즈백서",
+  "url": "https://www.youtube.com/watch?v=06XWFWPCEEM",
+  "title": "박병호가 따라 할 때까지? 김헌곤 하트 세리머니의 진짜 시작 #삼성라이온즈",
+  "published_at": "2026-12-01T16:15:12Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 804,
+    "likes": 10,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 56,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

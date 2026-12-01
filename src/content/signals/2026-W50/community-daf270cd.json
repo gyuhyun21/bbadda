@@ -1,0 +1,23 @@
+{
+  "id": "community-daf270cd",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 크보한입",
+  "url": "https://blog.naver.com/dyts60/224500379770",
+  "title": "\"대선배가 직접 연락하면 거절할 수 있을까?\" 이대호·박용택의 불꽃야구 논란에 결국 입을 연 박해민",
+  "published_at": "2026-12-02T00:00:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

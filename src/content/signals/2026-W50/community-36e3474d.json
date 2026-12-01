@@ -1,0 +1,24 @@
+{
+  "id": "community-36e3474d",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 내 一生 祖國과 民族을 爲하여.",
+  "url": "https://blog.naver.com/dgbtbilions7530/224500645371",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/KPZKN4F4ZKa",
+  "title": "당신의 고객은 왜 야구장에 있을까?",
+  "published_at": "2026-12-02T05:40:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

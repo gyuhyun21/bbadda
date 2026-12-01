@@ -1,0 +1,27 @@
+{
+  "id": "youtube-b486c766",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "야구는 왜그럴까",
+  "url": "https://www.youtube.com/watch?v=RaK67s3PbIo",
+  "title": "수비 한번 잘했더니 벽에 박제당한 강백호ㅋㅋ",
+  "published_at": "2026-12-01T21:00:09Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 391,
+    "likes": 2,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 45,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

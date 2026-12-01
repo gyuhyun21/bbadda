@@ -1,0 +1,26 @@
+{
+  "id": "youtube-bc60c15c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "거대갈매기",
+  "url": "https://www.youtube.com/watch?v=OxeuRLJHINc",
+  "title": "[롯데 레전드 기록 ①] 이대호, 몇 경기 연속 홈런까지 쳤을까? #롯데자이언츠",
+  "published_at": "2026-12-01T12:32:21Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1037,
+    "likes": 4,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 52,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "community-54fa13f6",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 야구의 시간, 엄마의 기록",
+  "url": "https://blog.naver.com/doiya_logwin/224500458434",
+  "title": "구자욱 vs 김도영, 2026 올해의 타자상 주인공은?",
+  "published_at": "2026-12-02T00:24:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

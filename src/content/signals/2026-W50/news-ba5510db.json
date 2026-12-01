@@ -1,0 +1,23 @@
+{
+  "id": "news-ba5510db",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJdzlyT25IRGdtS1UxS2I3cFE2MzcxaFRqR2g2U1BCNlFzLUlwb0tDbmZJa1BMNHZfTU51XzgxUmNVVHVscDRVTVFHdjRLLWxGb1VlSENzSGYyWjZRb0IwWU82UWswZndFMHl5VFVKT1M?oc=5",
+  "title": "비시즌 훈련? 잠실에서 하죠…잠실야구장 '아낌없이 주는 나무'인가, 끝까지 소임 다한다",
+  "published_at": "2026-12-01T19:30:00.000Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

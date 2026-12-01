@@ -1,0 +1,23 @@
+{
+  "id": "community-9f0aded3",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 memesport",
+  "url": "https://blog.naver.com/memesport/224500505321",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/NClddvp2Ev",
+  "title": "\"19안타 중에 10개가 홈런\" NC로 돌아온 박한결, 외야 판 흔들까",
+  "published_at": "2026-12-02T01:35:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

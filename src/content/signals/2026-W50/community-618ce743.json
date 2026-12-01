@@ -1,0 +1,23 @@
+{
+  "id": "community-618ce743",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 memesport",
+  "url": "https://blog.naver.com/memesport/224500491366",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/9ncz3Ao3ghB",
+  "title": "\"마이너 100홈런인데 빅리그 1할\" SSG가 노리는 리스 하인즈의 반전",
+  "published_at": "2026-12-02T00:35:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "community-df13b0d1",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 Heroes Museum",
+  "url": "https://blog.naver.com/seoul-heroes/224500463275",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/3WCNqeMoEv1",
+  "title": "[히어로즈 소식] 키움히어로즈, 나이키와 14년 동행 마무리",
+  "published_at": "2026-12-02T00:03:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

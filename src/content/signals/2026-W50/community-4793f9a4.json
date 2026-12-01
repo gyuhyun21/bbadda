@@ -1,0 +1,24 @@
+{
+  "id": "community-4793f9a4",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 경제적 자유 프로젝트",
+  "url": "https://blog.naver.com/getitdone1000/224500093899",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/5EXHbM8NXdA",
+  "title": "\"연봉 계산과…\" 공제 항목 통장에 실제로 들어오는 금액 기준",
+  "published_at": "2026-12-02T00:40:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

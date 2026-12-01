@@ -1,0 +1,27 @@
+{
+  "id": "youtube-065e76d1",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia",
+    "kiwoom"
+  ],
+  "source_type": "youtube",
+  "source_name": "얼음밑",
+  "url": "https://www.youtube.com/watch?v=oUh1BAj_Ylg",
+  "title": "KIA에서 32타수 3안타로 방출된 37세 고종욱 친정 키움이 8년 만에 연봉 1억으로 다시 불렀다 통산 992안타 중 553개를 친 그 팀 1000안타까지 8개",
+  "published_at": "2026-12-01T14:55:39Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1099,
+    "likes": 3,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 51,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

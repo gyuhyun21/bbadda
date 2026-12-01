@@ -1,0 +1,23 @@
+{
+  "id": "community-870d4d61",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 야구 읽어주는 사람",
+  "url": "https://blog.naver.com/ddaassrr/224497345216",
+  "title": "[피드메이커] KBO 외국인 선수 샐러리캡의 역설 : 지키기도 데려오기도 어렵다? 개편 논의의 필요성",
+  "published_at": "2026-12-02T00:34:00.000+09:00",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

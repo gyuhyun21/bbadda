@@ -1,0 +1,29 @@
+{
+  "id": "news-d28dd2dd",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0eWt4MG4yTWpCZ1Z2Umo0U2x6SUxRQzNxVDNJQ0pYLW5WVG9TU1E5aVRuaHNoemVwQnF4SUhYdldVMGxLS1pQNm1ta0VnNDZVTnAyTzJtdlRpMEc2YlAwSVExWGhINWZ1dnfSAW9BVV95cUxPRHFTQ25fQ0FNeGYtRFNuR1I5aDZZLWoxdUR5TG9URkhYLTJPRWE3MXlTZU1KQzJETFcyT0xXNllDUElTZlI4d2JqX0JhOG1YUzBtZVRxclp3TklZbDBOLUt4ZHc0UlZoZnFCSk1tazQ?oc=5",
+  "title": "\"원래 후보에도 없었다\" 박해민 회장 뜻밖의 당선 비하인드, 14년 전 육성선수가 프로야구 대표됐다 \"투표한 표 허투루 되지 않도록 하겠다\"",
+  "published_at": "2026-12-01T21:01:00.000Z",
+  "collected_at": "2026-12-01T21:37:51.719Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Wb3Y5MEFER2NrNERRYUFwOUtoMml3ZVhqXzR6Skw2SEF5VFZ6dEwxQzdNeW1KZS04NktRN1VHQ0U3X2NZMkxKekJTNi1CVmk4UHVaSS1pTUd6RkJsaUNERWFvMG9iWGh2TktvMjlJYVhzQXJKaUE?oc=5"
+    }
+  ]
+}
