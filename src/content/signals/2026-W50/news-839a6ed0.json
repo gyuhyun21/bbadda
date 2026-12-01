@@ -1,0 +1,22 @@
+{
+  "id": "news-839a6ed0",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠월드",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LaGh2UXUwdkkzc25tVl9hTTAzQ2k5NW94bU9aU0RXVV9LckNXVlAtQVVFc1dfVmt0bzFsNXBmb0p4OGJTR1podVhoeGRHWXp2VWx6UHRORlhRMGMxNUM1bW5n?oc=5",
+  "title": "[SW포커스] 야구의 경계를 넘어 일본으로…LG, KBO 최초 해외 팝업",
+  "published_at": "2026-11-30T07:57:45.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 60,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

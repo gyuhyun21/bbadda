@@ -1,0 +1,23 @@
+{
+  "id": "news-5e712a95",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "제민일보",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93ZlZVanJkVDc5dWUyODV1dDV1Z2lrczJCNG4tS0dDZkdFdFhoaDVfenBzTnVZY0hUUFF4S0pPbm5xNnYyNGFHdEljVU9QUXNyXzBHUzlHWGxqUDRxa2FXR2k5T0xaQQ?oc=5",
+  "title": "김도영, 선수들이 인정한 KBO 최고 스타…리얼글러브 3관왕",
+  "published_at": "2026-12-01T05:54:36.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

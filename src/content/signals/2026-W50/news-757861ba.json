@@ -1,0 +1,32 @@
+{
+  "id": "news-757861ba",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "후생신보",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1fVjI1bmhZU0lkU3J3LWZFY1Nmc1hWb0xxTWhheUVhUWlaNE1UM0hhaWVKSzRoNkNYS3k4TXpwRzVrd0hy?oc=5",
+  "title": "KMI한국의학연구소, 20년째 연탄 나눔…두산베어스와 온정 전달",
+  "published_at": "2026-12-01T00:05:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 81,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "의학신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10ejRld1JUa05ZeDFQUWJhQm1jNGZLWFdIY0IzeXdSZjBNblY3YW9ZZ21qcjF6MjRYR3RSNmtTS1BUZEFHN21oZVB0dWhxY2FIZHhLR01DWkVhNC1MM3F6RnBINUszSXo3ZFE?oc=5"
+    },
+    {
+      "source_name": "쿠키뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DbW03WkxpTXNDY3dfalEwcXZSWFhyeG1MSFNCenNONDh2NkFkNUREWmstcnJOelpYaUlUT2JqV0d5Mkl2ZWJDWlVMa1NwVWpOQmJmeGRicGRLRWlJalZPX3FSdw?oc=5"
+    }
+  ]
+}

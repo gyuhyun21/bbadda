@@ -1,0 +1,22 @@
+{
+  "id": "news-aa4a5110",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "재경일보",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBleFNwV185ME1hUXl3ZlNlR3p3bWJQQkY5VHotQnlQbkNGaFRtTDBCUVZxQllaRGRVTnVzellIYVMyZklOS0RWSUk2WQ?oc=5",
+  "title": "SSG, 오른팔 투수 김명신 영입…불펜 전력 보강 : 스포츠",
+  "published_at": "2026-12-01T04:03:29.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

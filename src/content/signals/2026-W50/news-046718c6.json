@@ -1,0 +1,33 @@
+{
+  "id": "news-046718c6",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "스타뉴스",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByby02U2QxWkFxSFRvMk5HVE9rODJXOTFIS21wdDR0RXdfbVJGZ2VsS2l2UGhrcXhXdHdIZjM5QkRjUGZ1UVVkdlRxRmcyRUJUSWgxNWw0b2ZhZkx0NjRJMUxBc3Rhc2xGMHhWQ0RzM2Y3X3h0dnc?oc=5",
+  "title": "[오피셜] '키움서 은퇴' 오선진, 지도자 변신! 울산 웨일즈 수비코치 맡는다→2027 코칭스태프 확정",
+  "published_at": "2026-12-01T05:15:52.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 99,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SQklyVE1mcGxSNlBodTVlSkxqUEFqWlluUFhyVWU1NjdmanFwRGlPdmVCVGY5MzZyUktlb1hKVFo0WUhhU04zVWxEWWJwWC1ERC1lM25WYmZWa3lvUGZxOXRrQkZjcU5BbVprTF9WSdIBb0FVX3lxTE1SQklyVE1mcGxSNlBodTVlSkxqUEFqWlluUFhyVWU1NjdmanFwRGlPdmVCVGY5MzZyUktlb1hKVFo0WUhhU04zVWxEWWJwWC1ERC1lM25WYmZWa3lvUGZxOXRrQkZjcU5BbVprTF9WSQ?oc=5"
+    },
+    {
+      "source_name": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2ejlrVlVjSmxaRndSN2gyV1Fzc05kX0MyNjY2WVloUWdEMkdYLVlMSmkxeE9nNElIa196NEpJLU1FUnVVRmhabm5sUFlIUTVRb0lxdXlBc0psSEFl?oc=5"
+    }
+  ]
+}

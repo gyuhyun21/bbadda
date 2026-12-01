@@ -1,0 +1,32 @@
+{
+  "id": "youtube-7f45a95c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "youtube",
+  "source_name": "야구인물사전",
+  "url": "https://www.youtube.com/watch?v=R6zW2CgyGpU",
+  "title": "고종욱 키움 복귀#shorts",
+  "published_at": "2026-12-01T06:30:29Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 7741,
+    "likes": 243,
+    "comments": 14
+  },
+  "scores": {
+    "hot": 79,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "알파경제",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91RFdhOTVURFhNYWYteHdYLWpobjZ5SHVKX3BGZ1FHTFRoRTN2b1JLMnlFSFVmdF9MMFBHZ2NqVGcxQ0pXQnF1Q3d6a0NlUVBFQVR6MzVwMEJzZFg2OUFGN0xDRl92VGpER2U1OVJB?oc=5"
+    }
+  ]
+}

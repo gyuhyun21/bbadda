@@ -1,0 +1,26 @@
+{
+  "id": "instagram-88a89dd7",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @ssglanders.incheon",
+  "url": "https://www.instagram.com/p/DgYwboSIpC5/",
+  "title": "SSG 랜더스 공식 인스타그램: -",
+  "published_at": "2026-12-01T01:05:01+0000",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "likes": 10332,
+    "comments": 134
+  },
+  "scores": {
+    "hot": 66,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

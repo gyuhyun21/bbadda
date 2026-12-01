@@ -1,0 +1,22 @@
+{
+  "id": "news-7dc8fd0d",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hc0lNNXJZTHFOTThUT05rZEs4Y0taN0pocDF3WnAtZVZpelRMVTF4UGg5cThlZGJnZ0Nra1c1NjZJQXNlUTN4RDRaTHpVQkFMTzZZeTR3ZEVsNmk3SzRXXw?oc=5",
+  "title": "'NC 대충격' 30세 다승왕과 전격 결별, 무려 93억에 이 팀 간다…\"ML 한 번도 뛰어본 적 없는 투수인데, 韓 활약을 반영했다\"",
+  "published_at": "2026-12-01T00:41:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 82,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

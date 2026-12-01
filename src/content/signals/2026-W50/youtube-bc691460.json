@@ -1,0 +1,32 @@
+{
+  "id": "youtube-bc691460",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "이슈야",
+  "url": "https://www.youtube.com/watch?v=C7uxzE5ICds",
+  "title": "170억 쓴 롯데 FA 셋 결국 어떻게 됐나?",
+  "published_at": "2026-12-01T03:30:29Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1442,
+    "likes": 8,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 47,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "파이트타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xb1lXU2RaSHhXbmFPdmt0YkFRWVdSbnpRMGlOdVktSXJhV2RHY0xnVFYwb0RnbXpTOGNTRVJWSnZBR3llbWExem5Ja1psbExocWVzX2JCSHpfRkl2dEtZeE9Pc1V5Zw?oc=5"
+    }
+  ]
+}

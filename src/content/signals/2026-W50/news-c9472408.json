@@ -1,0 +1,23 @@
+{
+  "id": "news-c9472408",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "뉴시스",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WUS1Zazg3WTdadC11dXhoYmdMQUhZckJHenRGUzFoREpBXzZEU1ZDVzFHWWtpWW03ckRkVloxalJzTjVYRkV4a1BYaTlqeWFObTR4YTFiTV91Sk12WmMyTNIBeEFVX3lxTE1FVHp4N05hcUdvMmZtb25MSVhJeExJaTVzdlVXc2V2dXN6c2FZQkI4Z3lZdUVCQkIwQ1NCQWJ1bHNNcWZvUkMwVGM3WHg4dWNfemVtRDFEcHNPQk4wTUVmZHJDaUtmMndGaU1pWWVxdWpqbV81akRwUQ?oc=5",
+  "title": "MLB 협상 마감 하루 앞둔 노시환…美 기자 \"계약 없이 KBO 복귀할 듯\"",
+  "published_at": "2026-12-01T00:59:34.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

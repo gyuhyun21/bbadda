@@ -1,0 +1,23 @@
+{
+  "id": "news-5e0700cd",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1QW43TnlPZVF2ZnRmVVd1Yms3QlVFMl9zSDc4U01XTHlSSFhfZjI4RHNiZEFrcllVNW0yTVU2WFc1UlByVTFjY285XzhkWDktckYxeGh0a29NQlU?oc=5",
+  "title": "[IS 피플] 자이언츠 구단·KBO리그 새 역사 노리는 레이예스",
+  "published_at": "2026-11-30T21:42:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 72,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

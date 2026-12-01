@@ -1,0 +1,23 @@
+{
+  "id": "community-a092dc4c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 재미있는 일만 하기에도 인생은 짧다",
+  "url": "https://blog.naver.com/ranma1215/224499524422",
+  "title": "2026 프로야구 연말 시상식 총정리! KBO 시상식부터 리얼글러브, 골든글러브까지",
+  "published_at": "2026-12-01T12:31:00.000+09:00",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

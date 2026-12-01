@@ -1,0 +1,25 @@
+{
+  "id": "community-ff04ae1d",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "doosan",
+    "ssg"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 오늘의 스포츠픽",
+  "url": "https://blog.naver.com/forehfrhdiddl/224499626196",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/KkfPe2vmloZ",
+  "title": "\"삼성은 지금 뭐 하고 있나요?\" 구자욱 영입에 적극적으로 나선 두산과 SSG의 현재 협상 상황! 이제...",
+  "published_at": "2026-12-01T16:00:00.000+09:00",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

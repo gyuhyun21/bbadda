@@ -1,0 +1,29 @@
+{
+  "id": "news-4c8b2d48",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "이데일리",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZURiVGh1VS0ydW5teEg5b25FblE4NS1QMzNjM001VEJDS2lqdk1PZ2VUWm5vZzE0VHp5V3o2ZWF4cEhJMGd6NVVZc3AzX0ZBcGhxQnRoY1dDQ3VwZzFIM042RFZlUGtWWFFIdF9kSXJhajhXT1RITGhFaUxMcDVmQg?oc=5",
+  "title": "동료들도 김도영 찍었다...'홈런왕' 김도영, 리얼 글러브 3관왕 등극",
+  "published_at": "2026-12-01T04:24:03.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 83,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WUEl3Tm1HSXdPVy16RHIySzJXLXc4dTN3U0FPcW8yQmp6WDFuVTExRUx2dlZaLVlFUWEySWREazJRSlFETjFsTVM3UllZZHhtSHZzX0Q2ZkpJbzE3?oc=5"
+    }
+  ]
+}

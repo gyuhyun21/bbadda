@@ -1,0 +1,34 @@
+{
+  "id": "news-a6067c46",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DX0RQTWxUZ0hpY1pLRUFTdndvM0ZSamQxQkJUblFsWm8ydjd1SVN1YnVpS2ZZYU42Z1J0OGZwVXRuR3NVeFVBZW1xbVRaek1oa21kYk4wTFVhdDkwUE9WZThyTGFyQnlqSE9SWDlsUdIBb0FVX3lxTE1DX0RQTWxUZ0hpY1pLRUFTdndvM0ZSamQxQkJUblFsWm8ydjd1SVN1YnVpS2ZZYU42Z1J0OGZwVXRuR3NVeFVBZW1xbVRaek1oa21kYk4wTFVhdDkwUE9WZThyTGFyQnlqSE9SWDlsUQ?oc=5",
+  "title": "기자들도 선수들도 팬들도 '김도영'이었다! 리얼글러브 3관왕→시상식 싹쓸이 시동, 'FA 최대어' 구자욱은 또 불참 [장충동 현장]",
+  "published_at": "2026-12-01T03:54:06.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 91,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44d1ZoazJ4Q0p3X2pxUDlhQ2wtN2htcTZVVWpoVGZBenJIVnNwUXZEeXhwd29vSldJeU5FN0xOa3ZzN2pQT2ZWYlVWX1JoVkpQRGFXbmhnLTZMdTY0NDhzRmZ0RGRaLXVfZG5kVVhYQkI1ZHlTN3c?oc=5"
+    },
+    {
+      "source_name": "www.xportsnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uSnI3X0tFbUozazdsMVdMNzJ2bk10V1FnOHBfSFRkUnM1YUJyRXRLRmJkZkVpbkVwQm1sWi1JS3VPbTNEa18yUnFrZ2s1OHZoOEQyYQ?oc=5"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "news-bf35a244",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "lotte",
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "연합뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lMHNLMS1OVTNCVnJhZkJYWEJDSTNncXMtZnBmSFUyUHNIZWVjYk9NSmZkeFVPRW15WVdaTTJOZ3NLMWVZQkZYZEV6UE5Fd3JqRnpPc3VTdnhFRkhQOXZicdIBYEFVX3lxTE5lMHNLMS1OVTNCVnJhZkJYWEJDSTNncXMtZnBmSFUyUHNIZWVjYk9NSmZkeFVPRW15WVdaTTJOZ3NLMWVZQkZYZEV6UE5Fd3JqRnpPc3VTdnhFRkhQOXZicQ?oc=5",
+  "title": "19년 현역 마친 오선진, 프로야구 울산 수비 코치로 새 출발",
+  "published_at": "2026-12-01T05:20:52.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 83,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

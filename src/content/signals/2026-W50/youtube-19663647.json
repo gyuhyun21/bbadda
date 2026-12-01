@@ -1,0 +1,27 @@
+{
+  "id": "youtube-19663647",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "youtube",
+  "announcement": true,
+  "source_name": "스포츠이야기",
+  "url": "https://www.youtube.com/watch?v=tbXhKy-aCrw",
+  "title": "[오피셜] 키움, 고종욱 8년 만의 친정 복귀! 1000안타까지 단 8개 #고종욱 #키움히어로즈 #키움 #1000안타 #친정복귀 #KBO #프로야구 #FA #야구",
+  "published_at": "2026-12-01T05:51:25Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 763,
+    "likes": 5,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 44,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "news-1250daf4",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "대구MBC",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42R2ExLTBwd1JCTkRvRW0ySGl6NWNMcXQ5VWl0OXkxX3ZoYmMtdjl1bk14UmdkNnF4bTk4WlRrLURXQlZpRjlOZDMxYmM?oc=5",
+  "title": "[만평] 박진만 감독 \"옮기는 건 쉽지 않아\"···삼성 FA 잔류 기대",
+  "published_at": "2026-11-30T23:30:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

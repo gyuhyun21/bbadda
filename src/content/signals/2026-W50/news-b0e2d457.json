@@ -1,0 +1,25 @@
+{
+  "id": "news-b0e2d457",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "kia",
+  "teams": [
+    "kia",
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "마이데일리",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ReDZGOEJTT0lLdkJpclBVMTFMc2FvTXJ2akVLUmJDRWNRYzB6UjJvc0hNRXZsZzMyMEFxN2ZmYU9ZcGlwSzZNME1wN3NtbE56aU5nalNPZDVWR2cxQy1fSQ?oc=5",
+  "title": "[오피셜] \"다시 돌아와 기쁘다\" 8년 만에 친정팀 컴백…고종욱, 연봉 1억원 히어로즈 유니폼 입어",
+  "published_at": "2026-12-01T05:28:44.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

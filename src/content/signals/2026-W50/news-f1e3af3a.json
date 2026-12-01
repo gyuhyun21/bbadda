@@ -1,0 +1,23 @@
+{
+  "id": "news-f1e3af3a",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "OSEN",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14Y29NTkZ5U2pzQnRrbF9HRkxoRUV6cHZON3pvaWpTcms1YnN5TWFKTEpUQW4td3gzWmJ3ay01TlBFbndhWVNFTlc5N0RpNGw4bk4w?oc=5",
+  "title": "\"노시환 ML 불발, 그리 놀라운 일 아니다\" 왜? 307억 메리트부터 타격 능력까지, 美 매체는 어떻게 분석했나",
+  "published_at": "2026-12-01T07:30:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

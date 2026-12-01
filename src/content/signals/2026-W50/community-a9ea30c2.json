@@ -1,0 +1,24 @@
+{
+  "id": "community-a9ea30c2",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 젠지한 스포츠",
+  "url": "https://blog.naver.com/rlarudah117/224499555748",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/H1yMUp8121d",
+  "title": "\"이미 경쟁이다\" 55도루 황성빈, 도루왕 트로피 들고도 자리 걱정! 배정대·김호령에 아시아쿼터 외야수...",
+  "published_at": "2026-12-01T12:50:00.000+09:00",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

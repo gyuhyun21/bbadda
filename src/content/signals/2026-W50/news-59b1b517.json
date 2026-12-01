@@ -1,0 +1,23 @@
+{
+  "id": "news-59b1b517",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FeUJTYnplZThoYW16REhVaE1zNTN0ek41R2htak50cC0zS2h5T1U1ZTk0SnlrcXQydHN1VU1VRTN6V1pqODNNY05nVURoU1RGbGp3M3A5MDd1TDdTME95bw?oc=5",
+  "title": "'아뿔싸' 노시환 꿈 이렇게 끝나나, 307억 포기→292억 받는다더니 아쉬운 소식…\"KBO리그로 복귀한다\"",
+  "published_at": "2026-12-01T00:11:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 73,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

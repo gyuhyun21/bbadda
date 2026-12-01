@@ -1,0 +1,27 @@
+{
+  "id": "youtube-4bc3d144",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "키움히어로즈",
+  "url": "https://www.youtube.com/watch?v=6Kmg36M1oNs",
+  "title": "다시 돌아온 히어로✨ Welcome 고종욱",
+  "published_at": "2026-12-01T07:00:38Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1555,
+    "likes": 153,
+    "comments": 39
+  },
+  "scores": {
+    "hot": 83,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

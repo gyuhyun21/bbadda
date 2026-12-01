@@ -1,0 +1,26 @@
+{
+  "id": "youtube-15dd1171",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "youtube",
+  "source_name": "크보쌍둥이",
+  "url": "https://www.youtube.com/watch?v=dQTEvAfN8Ik",
+  "title": "이정도 레벨이 왜? 두산 초대박 1루수 영입! 타일러 록클리어 완벽분석! #두산베어스 #록클리어 #곽빈",
+  "published_at": "2026-12-01T04:04:44Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 16950,
+    "likes": 176,
+    "comments": 51
+  },
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

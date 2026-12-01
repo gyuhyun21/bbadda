@@ -1,0 +1,24 @@
+{
+  "id": "news-ab8bb8cf",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "조선일보",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHRFcGFYVTFCZFdyU2Z1OTFoaGRrLVRLbWVJdS0tLThlY2g2V0RVY09URm4wMkxxWmJpUnZ1ZmRoUDNWR1BMN19yd0p6ZUVNZEpIR3RYbFAxZFZJaFphclJzeThOQ1BDb0RKMmZjYVhfaHpsUDBITlhLY0dzVEFkUFE2dw?oc=5",
+  "title": "[오피셜]'왕옌청만 성공한거 아니다' 연봉 13만 → 21만 달러 대폭 상승 재계약 완료",
+  "published_at": "2026-12-01T03:50:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

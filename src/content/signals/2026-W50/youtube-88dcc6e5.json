@@ -1,0 +1,26 @@
+{
+  "id": "youtube-88dcc6e5",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "youtube",
+  "source_name": "야구, 노래, 음식 BSF",
+  "url": "https://www.youtube.com/watch?v=Du0cwvhdj48",
+  "title": "NC 다이노스 로이대전 가수 펀치 say yes 세이 예스 야구 ⚾️",
+  "published_at": "2026-12-01T04:00:02Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 503,
+    "likes": 3,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 41,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

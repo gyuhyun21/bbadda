@@ -1,0 +1,40 @@
+{
+  "id": "youtube-9faabd0c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "youtube",
+  "source_name": "김알 - 김팀장이 알아봤다!",
+  "url": "https://www.youtube.com/watch?v=hUBRqqlbn4o",
+  "title": "평균자책점 5.03인데 몸값 61.5% 인상?! NC 토다 재계약 확정! #NC다이노스 #토다나츠키 #Shorts",
+  "published_at": "2026-12-01T04:52:09Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 640,
+    "likes": 6,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 46,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRbTVZcXFaUHB6c1dmaXNoQzBMbWpJbFRLWjlTNGFDLS1xLUI0dGpXcFYyUlUwODhrVzh3dDBiak5rUUxSekFWQk5mRzBtMmxIYW8zYQ?oc=5"
+    },
+    {
+      "source_name": "부산일보",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GMk8xWTRwZFdldXotcmZvWUxFRk9CM1lPenVWRmNyc3c1Q1FqellROHlYbFUwaFI1M3RnOGptNk0zNHMycU9Md0xfNmlxUmNTbjNnUUQwQ1dGa2ExeG51cW8tbnVFOWVXUmtxa0ZiYWdCQkdl?oc=5"
+    },
+    {
+      "source_name": "bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0QzVNS3kyMTV4Q0JYb09fTmVTQl8yVFFXVTg0Y1h5aE9hbC1CLUxYSWRVU1J0UVcyOXhwSDhNSXM5cmdtN0VZOXpzcHRPVGthaU5icnM5eDBwYTFKclRDSHdDX2o?oc=5"
+    }
+  ]
+}

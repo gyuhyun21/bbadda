@@ -1,0 +1,27 @@
+{
+  "id": "youtube-0db4c86d",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "이영우의 라이브 TV",
+  "url": "https://www.youtube.com/watch?v=quQlEA1t-dY",
+  "title": "[MLB 결국 무산] 노시환 MLB 진출 결국 무산!? 노시환에게 무슨일이? 충격적 뒷이야기! #한화이글스#lg트윈스#기아타이거즈#삼성라이온즈#kt위즈#kbo리그#이글스tv",
+  "published_at": "2026-12-01T05:59:08Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 2422,
+    "likes": 146,
+    "comments": 74
+  },
+  "scores": {
+    "hot": 86,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

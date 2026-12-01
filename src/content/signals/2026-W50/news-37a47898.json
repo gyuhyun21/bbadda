@@ -1,0 +1,29 @@
+{
+  "id": "news-37a47898",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "뉴시스",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4VHVwNHBQVTl4dWRDdUNOWDJGdUZ1eEZmT3NTWEU0UWh0RzZQeVpxZXpYTzZXRTVFQUl0YlhvSU1PWFFvQWtNTkR3TFdDejI4NXA1MnBmX3ZVNFZqX1lrV9IBeEFVX3lxTE8xNGpyLVBfM01JaV80VU9TSUNFblRwZ2IxVWVCdE5YaHNTQTktVUVwQnpHZDRaalYtS19pZHhzcXhocGo4SmRyV0czWjRHVE9qdEZ6WEtoaVJFdnFpRDJmM3lYOW1XWkJJUTdSeERaSElnS0M4SW5Rag?oc=5",
+  "title": "울산 웨일즈, 오선진·신재웅 코치 영입…코칭스태프 구성 완료",
+  "published_at": "2026-12-01T05:11:06.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRmRYWkhLVlNzR1E5OE9PTjV3V2hTRnVKWmIza3JmQWJmOU9INnl1MWs0bDF4SDBWWVpCXzVZd2ZMZ0xnR05hcGFmTUlwaW1NUG5pWkdSU1hCNUNDU1liaHJBSjl6aDhqNW9xZy0yTkxOeS1rNks5ZXVWdTU5X3BabHk1MUJ2Z0lVbFNFakdUTQ?oc=5"
+    }
+  ]
+}

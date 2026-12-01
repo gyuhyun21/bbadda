@@ -1,0 +1,23 @@
+{
+  "id": "news-9a54e1d7",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiMGZSZVlCamI0LVE3QkZWNzJVeVlsSzAwTW41VmlONGhKTmNrOHFtQ0U0ajVtQXhSY0NrSHNhUXBFRUU3ak1qckUwZ0lDMGlxWUJtZS14UzEyODA?oc=5",
+  "title": "\"노시환 KBO리그 돌아갈 예정\"...美 매체 기자, 포스팅 실패 '확인'",
+  "published_at": "2026-11-30T23:30:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 73,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

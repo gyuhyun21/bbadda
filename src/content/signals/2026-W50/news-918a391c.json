@@ -1,0 +1,24 @@
+{
+  "id": "news-918a391c",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "doosan",
+  "teams": [
+    "doosan",
+    "ssg"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "조선일보",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX3MtZGFqUlV5V0JWQUpMSldLeGF3Q01DVVRsQ0FaQ0JEcVhxS2xKX1RybHJKalRNbDdRelR1Ym9xUVNpZ0g2cWFJX1d0Q05SVlRkejBnRkx5OU5Hai11Y0RFcnFJdldmUU5UTWNmdF9qYkpyVEc3NkRmRWNpMloyMGlzSQ?oc=5",
+  "title": "[공식 발표]두산 방출 통보 → SSG에서 새 출발한다…육성 선수도 8명 대거 영입",
+  "published_at": "2026-12-01T03:31:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

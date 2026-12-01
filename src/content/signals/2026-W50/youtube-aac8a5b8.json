@@ -1,0 +1,32 @@
+{
+  "id": "youtube-aac8a5b8",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "youtube",
+  "source_name": "MNK BASEBALL(MLB,NPB,KBO)",
+  "url": "https://www.youtube.com/watch?v=j52o3dMijFg",
+  "title": "아시아쿼터 탈삼진왕 토다 나츠키 NC다이노스와 재계약",
+  "published_at": "2026-12-01T06:05:03Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 710,
+    "likes": 3,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 42,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "뉴스엔",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41cVVaWnJDSTBzeVlIdlBqbzJwb2o4VmlodnhOZ2lVUWdmVndubjlmQ0gwMk5veUlQaHNvV2hldHVaNndsZVpTQ3RTRmhYcTMzV0FWbTE2bVNwX0JUV3FhS0RUY2lOcUJO?oc=5"
+    }
+  ]
+}

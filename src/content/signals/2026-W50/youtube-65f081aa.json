@@ -1,0 +1,24 @@
+{
+  "id": "youtube-65f081aa",
+  "issue": "2026-W50",
+  "module": "league",
+  "teams": [],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "KBO",
+  "url": "https://www.youtube.com/watch?v=dEEJ_sXbGEw",
+  "title": "야구가 던지는 모든 질문에, Google | 2027 KBO 리그 디지털 검색 파트너십",
+  "published_at": "2026-12-01T04:00:35Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 3027,
+    "likes": 60,
+    "comments": 8
+  },
+  "scores": {
+    "hot": 65,
+    "relevance": 30
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "news-afdd7b66",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "메디포뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02dXg4ZzFCR05HUXlxalA1ejJqNV9kV3NuMS1zVEthcGoxRUhkVXBZNTFxV3FJdkxLcXhTQldwYWZfcmNJcnNxYVpfNXVTSVIwdEo1TlJmTlFISllnZF9RZ0Eyb2U?oc=5",
+  "title": "KMI한국의학연구소·두산베어스, 과천서 연탄 배달 봉사",
+  "published_at": "2026-12-01T02:58:47.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "news-dc90bf0e",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "www.mlbkor.com",
+  "url": "https://www.mlbkor.com/news/articleView.html?idxno=35601",
+  "title": "[오피셜] 'KBO 2년 합산 탈삼진 1위' NC산 우완 라일리 톰슨...뉴욕 메츠와 2년 700만 달러 계약 보도",
+  "published_at": "2026-12-01T00:31:25.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "NC 에이스 라일리 톰슨이 뉴욕 메츠와 2년 700만 달러에 계약했다. KBO 2년 합산 탈삼진 1위 투수다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 80
+  },
+  "sentiment": "positive",
+  "brief_ko": "라일리, 메츠와 2년 700만 달러"
+}

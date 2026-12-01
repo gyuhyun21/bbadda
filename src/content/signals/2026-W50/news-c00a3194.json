@@ -1,0 +1,22 @@
+{
+  "id": "news-c00a3194",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "제민일보",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16WFh0YnJXOEZGMkpzbC1xcnFXai1HMnE0d1Blc3BpbUkzcHV4RHR2ZkxTVDQ1YVM4dnJ6cHZaaXZBUGRyZUF0REN6OFM3bEt3SWpLeFVZcHFDbFdIYWgwSFpwYVZpQQ?oc=5",
+  "title": "SSG, 베테랑 김명신 수혈로 불펜 보강…인천서 야구 인생 새 출발",
+  "published_at": "2026-12-01T02:09:50.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

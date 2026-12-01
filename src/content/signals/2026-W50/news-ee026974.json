@@ -1,0 +1,23 @@
+{
+  "id": "news-ee026974",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "https://www.asportstv.kr/",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fWWxwcTl6dnlyQUZUS1ZfanV1WDc1R1dFbmdSNG9rMVBCZUMtd3drdEdKY1A5Rm1FUWZtTG03dF9ZalRDYUVNRXZaME1scndpRks3YnE1aE9DYVh5VFcyZkNRb04wQlp0?oc=5",
+  "title": "[A-포커스] 美 ESPN \"노시환, 마감 시한까지 MLB 계약 없다…KBO리그 복귀 예정\"",
+  "published_at": "2026-12-01T02:52:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

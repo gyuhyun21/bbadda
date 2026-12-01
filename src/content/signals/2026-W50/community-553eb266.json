@@ -1,0 +1,33 @@
+{
+  "id": "community-553eb266",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 깡깡 소통창구",
+  "url": "https://blog.naver.com/thisandthat_91/224499779395",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/BgaJhAhyWZx",
+  "title": "⚾ 노시환 MLB 도전 결국 무산…한화 남는다, 11년 307억 계약 그대로",
+  "published_at": "2026-12-01T15:03:00.000+09:00",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 91,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스포탈코리아",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOenJwVjBqTmZXeENSTDBZeGV3UWlRdDdLQU5TMGZJcUR4cGxDU2FlTzRoRjQ2TXFoenhseVdfRXE0Y3E1d3pNNDl4QjUzYmpDa0U3RzE1MGQycGJhN1ExQ1hQSnh1WnJ4cFp4VVJlV0NDZ19mc1h6SHNSVVZ5cXJMVE9n?oc=5"
+    },
+    {
+      "source_name": "스포츠경향",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWY20xcDlvb1EzTzdVRjQ0Zm1lS0g3TVByUjRQTUN4b3o5SjFONXBtQUFKcFBwOEljY2FBekF4dDhPZjk2T3hrRWJkUVQwazUtazRQcXRTc1h3Q1Ribkh3aG5VQdIBY0FVX3lxTFBWY20xcDlvb1EzTzdVRjQ0Zm1lS0g3TVByUjRQTUN4b3o5SjFONXBtQUFKcFBwOEljY2FBekF4dDhPZjk2T3hrRWJkUVQwazUtazRQcXRTc1h3Q1Ribkh3aG5VQQ?oc=5"
+    }
+  ]
+}

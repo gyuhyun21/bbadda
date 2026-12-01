@@ -1,0 +1,23 @@
+{
+  "id": "news-7d6430b5",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xR0NuN1o4SVBqMlJGZk9xSk9ZQ01BbkRrcWNTWU5OU1d5Y1A4U1lnMUxrdHU3eHZ4OTNxeFB6UnhpVEV6S280MkxHTDd1UjNWX0dlVGlERVhoYnM?oc=5",
+  "title": "'김도영·구자욱' 치열한 최고타자상 경쟁, 최고투수상 곽빈 수상도 관심 [마르디 메크르디 프로야구대상]",
+  "published_at": "2026-12-01T04:41:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

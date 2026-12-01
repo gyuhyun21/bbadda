@@ -1,0 +1,28 @@
+{
+  "id": "youtube-c7bd2b05",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg",
+    "lg",
+    "doosan"
+  ],
+  "source_type": "youtube",
+  "source_name": "그깟공놀이가뭐라고",
+  "url": "https://www.youtube.com/watch?v=uZwla-qhR7Q",
+  "title": "김명신 SSG, 함덕주 LG와 결별, 두산 복귀 가능성? #두산베어스 #kbo #야구 #fa #ssg랜더스 #lg트윈스 #김명신 #함덕주",
+  "published_at": "2026-12-01T05:30:17Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 694,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 40,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

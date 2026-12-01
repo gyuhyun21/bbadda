@@ -1,0 +1,23 @@
+{
+  "id": "news-837fb114",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠동아",
+  "url": "https://sports.donga.com/sports/article/all/20261201/135121851/1",
+  "title": "키움, 연봉 1억원에 외야수 고종욱 영입…“다시 돌아오게 돼 기쁘다”",
+  "published_at": "2026-12-01T05:25:31.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "키움이 외야수 고종욱을 연봉 1억 원에 영입했다. 고종욱은 \"다시 돌아오게 돼 기쁘다\"고 말했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "고종욱, 8년 만에 친정 복귀"
+}

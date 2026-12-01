@@ -1,0 +1,24 @@
+{
+  "id": "community-e18ef003",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 덕이매거진 | 스포츠에 진심인 덕후 오리",
+  "url": "https://blog.naver.com/schinmagazine/224499842405",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/LiU3SQHBXH4",
+  "title": "양현종 바통 이어받은 박해민, 선수협 첫 과제는 ABS와 아시아 쿼터 문제",
+  "published_at": "2026-12-01T15:45:00.000+09:00",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

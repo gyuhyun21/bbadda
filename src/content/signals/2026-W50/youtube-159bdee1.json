@@ -1,0 +1,33 @@
+{
+  "id": "youtube-159bdee1",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "SSG랜더스",
+  "url": "https://www.youtube.com/watch?v=eLuVp3EsYXE",
+  "title": "🗣️ : 모범이 되는 선수가 되겠습니다, Welcome 김명신!",
+  "published_at": "2026-12-01T04:00:01Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 13967,
+    "likes": 564,
+    "comments": 97
+  },
+  "scores": {
+    "hot": 94,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zcWxXLUhDLUJVS3RIWjdCNzZqdGhiZkVIU3pkWTdzQXB0d3JuOUNQX1hDVllEVUtOazEtV0dYSzhjYVd3dUlGckhDUUM1eFZnZm1wQ1paVC1RMXhVSnV4MEVabEpXdlppd3doUjBSONIBb0FVX3lxTE9zcWxXLUhDLUJVS3RIWjdCNzZqdGhiZkVIU3pkWTdzQXB0d3JuOUNQX1hDVllEVUtOazEtV0dYSzhjYVd3dUlGckhDUUM1eFZnZm1wQ1paVC1RMXhVSnV4MEVabEpXdlppd3doUjBSOA?oc=5"
+    }
+  ]
+}

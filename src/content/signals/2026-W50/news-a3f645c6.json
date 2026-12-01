@@ -1,0 +1,25 @@
+{
+  "id": "news-a3f645c6",
+  "issue": "2026-W50",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "source_name": "스포츠월드",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84VTZubFNUenQ1bGQxUFdIUzJCbnZTdWgwYWNDX05XQ1dQeEM1MFBBZUdEQmdPRXhWZy05SXUtcHRPcFh2YzBkT0pnQjRMU3pHSmMwWEhMNEd4b2poYTFoTTdB?oc=5",
+  "title": "노시환, 빅리그 진출 불발되나… ESPN “KBO리그로 돌아갈 것”",
+  "published_at": "2026-11-30T23:30:33.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 81,
+    "relevance": 30
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10MU9LVWUwdk1EeTk4Rk9mT1Y3a3RTRVJUSHNXR3BQT1R0cW9PTTYwYmwtQUl6Nkt4cngzOFRQalhWb0NIU1BWTHNGc0RJVDVQSmMxb1ZGckJNNWhN?oc=5"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "youtube-c07a4615",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "youtube",
+  "source_name": "신시아 타이거즈",
+  "url": "https://www.youtube.com/watch?v=nmUHw4LyDF4",
+  "title": "🔴 야구 / 배구 🔵 #기아타이거즈 #soop #배구",
+  "published_at": "2026-12-01T06:17:07Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 18,
+    "likes": 4,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 57,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

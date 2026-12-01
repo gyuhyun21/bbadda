@@ -1,0 +1,23 @@
+{
+  "id": "news-50f4676a",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "MHN스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwbFBsaTFoZGZtZ0VPRGdULWZYRWxzT0FvYXVZMmtNdVlLSHRadURlN0JsMFgzM1hHd0REU3R1V0JwUlU0V1FUZDBzelVSRm8zT0FpMWd4YjgyNWQ5WnF2RTZOQQ?oc=5",
+  "title": "[오피셜]SSG, 이로운 떠난 불펜 메우기에 진심이다…이와시타 이어 45홀드 김명신까지 품었다",
+  "published_at": "2026-12-01T02:31:24.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "news-a43f50b6",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9McEJWdENmbmsyNmRtSW9YSGp4dGthRmV0QkZRbEVIY29abW5Oc1RwZnE2Umt1N3ptWWw0c09xekZ4TmsxOVZjM2RPNWtISF9xMFVoSUgxX3hpNDdsd3JaNGpBY0VldXBjdXZ4d044WdIBb0FVX3lxTE9McEJWdENmbmsyNmRtSW9YSGp4dGthRmV0QkZRbEVIY29abW5Oc1RwZnE2Umt1N3ptWWw0c09xekZ4TmsxOVZjM2RPNWtISF9xMFVoSUgxX3hpNDdsd3JaNGpBY0VldXBjdXZ4d044WQ?oc=5",
+  "title": "日 국가대표 선발도 실패한 SSG, 왜 독립리그 MVP를 선택했나 “꾸준히 관찰한 확실한 투수”",
+  "published_at": "2026-11-30T21:40:00.000Z",
+  "collected_at": "2026-12-01T07:37:55.066Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 72,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMa2RRRGp6MFV5RDBFM1RRU3JBT19va2tCU1E2dTgtc282aFlZaDJxZ0VmZjQ4UEhIdTJMdldLUWxXMVJVaDFfTVBSRHhZbFNPTVk3Sw?oc=5"
+    }
+  ]
+}
