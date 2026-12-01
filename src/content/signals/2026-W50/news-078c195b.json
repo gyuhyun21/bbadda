@@ -1,0 +1,30 @@
+{
+  "id": "news-078c195b",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스타뉴스",
+  "url": "https://www.starnewskorea.com/sports/2026/12/01/2026120113305611348",
+  "title": "'원태인·구자욱 협상 어떻게 되나요?' 이종열 단장이 답했다! \"저희도 잡고 싶습니다\"",
+  "published_at": "2026-12-01T07:44:00.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "삼성 이종열 단장이 FA 구자욱·원태인 협상을 두고 \"저희도 잡고 싶습니다\"라고 답했다고 스타뉴스가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fT3IwbVdvejFlWkN4X2JjcUo1dkVsQzBLWmFVYTA2YlA4TGl2ZnRwTDMtSXBlQWVzR295Z3BYUzBReVVUT2c2dXo5UVZBRDR1dkxsMlR1RjhtYmtOY25ndHhjbnZUMmVVY2NHRUp3TdIBb0FVX3lxTE1fT3IwbVdvejFlWkN4X2JjcUo1dkVsQzBLWmFVYTA2YlA4TGl2ZnRwTDMtSXBlQWVzR295Z3BYUzBReVVUT2c2dXo5UVZBRDR1dkxsMlR1RjhtYmtOY25ndHhjbnZUMmVVY2NHRUp3TQ?oc=5"
+    }
+  ],
+  "brief_ko": "이종열 단장 \"저희도 잡고 싶다\""
+}

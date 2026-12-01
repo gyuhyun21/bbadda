@@ -1,0 +1,23 @@
+{
+  "id": "community-a4f01f91",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 그냥이뉴스",
+  "url": "https://blog.naver.com/uks717/224499576664",
+  "title": "김도영 야구로 전기차 3대, EV3·EV9·EV5가 언급된 배경",
+  "published_at": "2026-12-01T18:34:00.000+09:00",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

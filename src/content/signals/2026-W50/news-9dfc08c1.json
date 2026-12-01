@@ -1,0 +1,24 @@
+{
+  "id": "news-9dfc08c1",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "hanwha",
+  "teams": [
+    "hanwha",
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lU0x4dmxwcWwwb2VwTmk5MHhHemNabVQ0NmE3aWtYV3QxWnpWajhySGRhZGhtTUdHNENrVUxHX2t2Vm9xSlB5WTRjNm1telZPdk9rSWlCeV9lTy0yTmM3dkpwajYwdw?oc=5",
+  "title": "“피츠버그가 노시환 영입할 것이라고 생각했는데…” 美기자도 아쉬움, 307억원 계약서 찢을 명분을 못 찾았다",
+  "published_at": "2026-12-01T10:00:00.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

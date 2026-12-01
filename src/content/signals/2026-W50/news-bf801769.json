@@ -1,0 +1,23 @@
+{
+  "id": "news-bf801769",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "서울경제",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZzU0d0kxQXVtZll6Yk1lVmltX3NvM1ZOUlNrTGljOTNQMWxmRU84Rjd4TThjRmc5UXUyT2RZV3NTSkVud1JvVWtZRGFmMnhDcEHSAVNBVV95cUxPdGJqdklqX3Zod1d0alZvejZYdHl2VXU5TFVWLW9EQ0xlVm5rdF9XV3djaVZ4RGdkanRSLWtPQkVpanV3NUkyYkpJS0lOX1ZBa3YwMA?oc=5",
+  "title": "KBO 현역 선수들이 뽑은 최고 선수는?",
+  "published_at": "2026-12-01T07:03:57.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

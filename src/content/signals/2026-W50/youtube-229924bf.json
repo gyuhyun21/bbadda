@@ -1,0 +1,27 @@
+{
+  "id": "youtube-229924bf",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "이영우의 라이브 TV",
+  "url": "https://www.youtube.com/watch?v=pOUs_aavHRg",
+  "title": "[12/1 스토브리그 라이브] 문현빈 2루 가능성? 박상원 4년계약? 주요소식! #한화이글스#lg트윈스#기아타이거즈#삼성라이온즈#kt위즈#kbo리그#이글스tv",
+  "published_at": "2026-12-01T11:52:35Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 2727,
+    "likes": 345,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 81,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "youtube-c307d5dc",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "던지고치고차기",
+  "url": "https://www.youtube.com/watch?v=15KTcvMIGQE",
+  "title": "40살 강민호가 이 타구에 홈까지 온다고요? ㅋㅋㅋㅋㅋ",
+  "published_at": "2026-12-01T12:45:11Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 151,
+    "likes": 0,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 26,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

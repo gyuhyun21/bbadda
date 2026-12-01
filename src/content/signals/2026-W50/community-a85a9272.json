@@ -1,0 +1,24 @@
+{
+  "id": "community-a85a9272",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 TripleL",
+  "url": "https://triple.tistory.com/142",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/F7Hr1S9XceF",
+  "title": "노시환 포스팅 무산, 307억 계약과 재도전은 언제부터?",
+  "published_at": "2026-12-01T18:45:37.000+09:00",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

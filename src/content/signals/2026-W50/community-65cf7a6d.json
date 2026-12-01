@@ -1,0 +1,23 @@
+{
+  "id": "community-65cf7a6d",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 정보를 모아랏",
+  "url": "https://the-moa.tistory.com/146",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/6JxsUxg8l86",
+  "title": "KIA 김호령의 계약을 언제쯤??",
+  "published_at": "2026-12-01T21:26:57.000+09:00",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

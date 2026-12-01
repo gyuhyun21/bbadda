@@ -1,0 +1,24 @@
+{
+  "id": "community-1e62605a",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "엠엘비파크",
+  "url": "https://mlbpark.donga.com/mp/b.php?id=202612010120379131&p=1&b=mlbtown&m=view&select=spf&query=MLB&site=naver.com&pos=reply",
+  "title": "아라에즈, 치좀, 모레혼 계약에 대한 생각 (키스 로)",
+  "published_at": "2026-11-30T20:37:46.325Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "excerpt": "... ​물론 아라에즈는 커리어 초반 2루 수비가 너무 나빠서 1루수로 옮겼던 선수고, 자이언츠 ... MLB…",
+  "metrics": {},
+  "scores": {
+    "hot": 62,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

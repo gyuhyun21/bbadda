@@ -1,0 +1,26 @@
+{
+  "id": "youtube-08ba5741",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "source_name": "스코어TV",
+  "url": "https://www.youtube.com/watch?v=rFVVGpOimSM",
+  "title": "SSG 일본인 투수 영입, 15만 달러는 우리 돈으로 얼마?",
+  "published_at": "2026-12-01T11:30:09Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 40,
+    "likes": 0,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 19,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

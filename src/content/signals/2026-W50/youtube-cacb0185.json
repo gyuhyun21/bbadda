@@ -1,0 +1,27 @@
+{
+  "id": "youtube-cacb0185",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "LGTWINSTV",
+  "url": "https://www.youtube.com/watch?v=ueviruc_eUo",
+  "title": "LG트윈스의 깜짝 선물🎁 팬들과 함께한 다큐멘터리 시사회 [엘코더]",
+  "published_at": "2026-12-01T08:30:27Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 25750,
+    "likes": 755,
+    "comments": 44
+  },
+  "scores": {
+    "hot": 78,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "news-264bdb00",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "네이트",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aSzNET2V5Z3lRNUlPZzlpSm1QVmpxb2s4VWlGRnVzZXNSUjNCMndqRTU5b2NBWXRUbzZCekR3QkJkTEN4cktsWTJWSUVILUFYcjM5eDh3?oc=5",
+  "title": "'충격' 노시환, MLB 진출 실패…美 기자 \"한화로 돌아간다\", 日 선수들 잇단 대형 계약 속 씁쓸한 현실",
+  "published_at": "2026-12-01T00:48:00.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 80
+  },
+  "sentiment": "negative"
+}

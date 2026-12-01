@@ -1,0 +1,22 @@
+{
+  "id": "news-c6cc19bd",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "Howl.Link",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1kTkFvMlFZTnZmN3RiU0RROHJfQ3BHY1hKaGlXbHJiWXFOclJ4aUV0TWVtWThoeUd2LUY0?oc=5",
+  "title": "햇이 기아타이거즈 영상 진짜 안보는거 확인 | SpinSpin 리퀘박스",
+  "published_at": "2026-12-01T12:32:42.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

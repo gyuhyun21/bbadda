@@ -1,0 +1,26 @@
+{
+  "id": "youtube-02e2f869",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "youtube",
+  "source_name": "급상승NOW",
+  "url": "https://www.youtube.com/watch?v=bvNwycWH0L4",
+  "title": "허경민 4회말 동점 적시타! KT 1:1 | 2026 한국시리즈 2차전 #Shorts",
+  "published_at": "2026-12-01T12:07:59Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 584,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 35,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

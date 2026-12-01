@@ -1,0 +1,27 @@
+{
+  "id": "youtube-f7921591",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "ゆうきchannel",
+  "url": "https://www.youtube.com/watch?v=cguHmBhLVXU",
+  "title": "홍창기 응원가｜양효주&김태희｜ホン・チャンギ応援歌",
+  "published_at": "2026-12-01T11:05:52Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 339,
+    "likes": 4,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 40,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

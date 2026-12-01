@@ -1,0 +1,26 @@
+{
+  "id": "youtube-829237f3",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "youtube",
+  "source_name": "야구 사운드",
+  "url": "https://www.youtube.com/watch?v=R9uxPw9MDfM",
+  "title": "키움 히어로즈 고종욱 응원가",
+  "published_at": "2026-12-01T11:39:14Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 27,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 47,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

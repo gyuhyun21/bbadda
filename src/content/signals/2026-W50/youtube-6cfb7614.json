@@ -1,0 +1,26 @@
+{
+  "id": "youtube-6cfb7614",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "youtube",
+  "source_name": "actv",
+  "url": "https://www.youtube.com/watch?v=3QLAwylDSpM",
+  "title": "[두산베어스 박찬호] 내년부터 곰모 abs 도입하라",
+  "published_at": "2026-12-01T13:14:39Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 6,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

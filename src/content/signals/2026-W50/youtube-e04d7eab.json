@@ -1,0 +1,26 @@
+{
+  "id": "youtube-e04d7eab",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "youtube",
+  "source_name": "꿀반장TV",
+  "url": "https://www.youtube.com/watch?v=g9wAitmqanw",
+  "title": "박재현 수상에 김도영 반응ㅋㅋ #김도영 #박재현 #기아타이거즈",
+  "published_at": "2026-12-01T12:59:03Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 3519,
+    "likes": 112,
+    "comments": 2
+  },
+  "scores": {
+    "hot": 69,
+    "relevance": 50
+  },
+  "sentiment": "positive"
+}

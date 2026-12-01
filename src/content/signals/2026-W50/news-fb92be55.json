@@ -1,0 +1,24 @@
+{
+  "id": "news-fb92be55",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "www.xportsnews.com",
+  "url": "https://www.xportsnews.com/article/2224780",
+  "title": "'한화 307억 계약 유지' 노시환 끝내 ML 무산, 피츠버그 왜 안 움직였나→\"PIT ROH 영입 생각했는데…3루수 필요해\" 美 탄식",
+  "published_at": "2026-12-01T08:22:52.000Z",
+  "collected_at": "2026-12-01T13:37:46.325Z",
+  "summary_ko": "노시환의 MLB 도전이 끝내 무산됐다. 한화와 맺은 307억 원 계약은 그대로 유지된다고 엑스포츠뉴스가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "노시환 MLB 무산, 307억 유지",
+  "hook_ko": "MLB 무산 노시환,\n307억은 그대로"
+}
