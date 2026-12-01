@@ -1,0 +1,71 @@
+{
+  "music": "bgm-breaking",
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 6,
+      "credit": "KBO",
+      "yt": "ze-0dZIRkCo",
+      "kick": "MLB 포스팅 마감 하루 전",
+      "head": "11년 307억,<br>노시환 <b>한화 남는다</b>",
+      "sub": "美 ESPN: MLB 계약 없이 KBO 복귀",
+      "note": "출처: 한겨레·뉴시스·이데일리(2026-12-01) · 영상: KBO(2025-10-27)",
+      "say": "a1.mp3",
+      "text": "미국 이에스피엔 보도로는, 노시환이 메이저리그 계약 없이 한화로 돌아와."
+    },
+    {
+      "src": "motion1.mp4",
+      "kind": "motion",
+      "template": "stat",
+      "props": {
+        "value": "27.9",
+        "unit": "억",
+        "label": "307억 ÷ 11년",
+        "prefix": "1년에"
+      },
+      "kick": "11년 307억 계산기",
+      "head": "1년에<br><b>약 28억</b>",
+      "sub": "307억 ÷ 11년 = 약 27.9억",
+      "note": "출처: 뉴시스·OSEN(2026-02-23) · 계산: 307억÷11년",
+      "say": "a2.mp3",
+      "text": "삼백칠억을 십일 년으로 나누면, 한 해 이십칠억 구천만 원 꼴이야."
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 6,
+      "credit": "Eagles TV",
+      "yt": "iI8kKLKIpxo",
+      "kick": "2026년 2월 계약 때부터",
+      "head": "미국 가도<br>돌아오면 <b>한화</b>",
+      "sub": "MLB 도전 조항 + 돌아오면 한화",
+      "note": "출처: 뉴시스(2026-02-23) · 영상: Eagles TV(2026-02-22)",
+      "say": "a3.mp3",
+      "text": "계약서에 메이저리그 도전 조항을 넣고, 돌아오면 한화로 오기로 했거든."
+    },
+    {
+      "src": "motion2.mp4",
+      "kind": "motion",
+      "template": "stat",
+      "props": {
+        "value": "307",
+        "unit": "억 보장",
+        "label": "넘는 MLB 제안 없었다",
+        "prefix": "이미 손에 쥔 돈"
+      },
+      "kick": "미국 매체 분석",
+      "head": "307억 넘는<br><b>제안</b>이 없었다",
+      "sub": "美 매체 '포기할 만한 오퍼 없어'",
+      "note": "출처: SPOTV NEWS·마이데일리·OSEN(2026-12-01)",
+      "say": "a4.mp3",
+      "text": "미국 매체들은 삼백칠억을 버릴 만한 제안이 없었다고 봤어."
+    }
+  ],
+  "end": {
+    "kick": "노시환 11년 307억",
+    "head": "노시환 잔류,<br>한화엔 <b>잘된 일?</b>",
+    "cta": "너라면? 댓글로",
+    "say": "a5.mp3"
+  }
+}
