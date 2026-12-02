@@ -1,0 +1,24 @@
+{
+  "id": "community-c901cf54",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 쉬운 경제이야기",
+  "url": "https://blog.naver.com/dreamfact21/224501326538",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/GAoni9BorWR",
+  "title": "미국 계약은 불발인데 307억 원? 오늘 아침 갈린 노시환의 11시즌",
+  "published_at": "2026-12-02T15:29:00.000+09:00",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

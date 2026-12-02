@@ -1,0 +1,24 @@
+{
+  "id": "community-09bbc10a",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 똑카의 정보 바구니",
+  "url": "https://blog.naver.com/birdrosy_work/224501150484",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/6YSwysUfnCg",
+  "title": "2027 KBO 보류선수 명단 총정리: 보류선수 뜻, 구단별 568명, 제외 선수 44명",
+  "published_at": "2026-12-02T13:30:00.000+09:00",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-3bdb22c6",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "이데일리",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFctV0pSVkhLOGk2TjRJMTA5bEx2WE9yQU9GMVVlYVQ4RFBzV29wd3hsWV9uV0JzQ29qWUhfMkRiYjR5cnN6V1BTMlJuZTdxemNENjlDWm5wVTQ5YTdZOHdfbExTZ2N2bElfOVJjS1FqQ1RycFo5WERudVdxWHI0dA?oc=5",
+  "title": "“감독님, 개막전 선발 하고 싶습니다”…진짜 에이스 꿈꾸는 '최고투수' 곽빈",
+  "published_at": "2026-12-02T05:57:45.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

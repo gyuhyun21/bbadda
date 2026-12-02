@@ -1,0 +1,23 @@
+{
+  "id": "news-cdecde1d",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBndGd4bTY1QkdoUzJqazhENEg5YjM0MzNmT2JKeXdPSjVjVEcyaXJ3bTZ6Y1I4b1JzRzFYMUVmOGFDajFKM3JPSkdPYjdUVjBBTjdkRTZhSkpYS0xZSzBPNjVMODFVNWJXSmdmclVoSVJLSWc0NFFGYnlNMmZlQQ?oc=5",
+  "title": "노시환이 돌아와버렸다, FA 김호령에겐 초대형 악재인가, 왜?",
+  "published_at": "2026-12-02T04:27:58.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "youtube-889b09c2",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "source_name": "MLBIEW",
+  "url": "https://www.youtube.com/watch?v=pCYYeCq2hTM",
+  "title": "SSG 랜더스 리스 하인즈 영입",
+  "published_at": "2026-12-02T07:00:01Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 468,
+    "likes": 4,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 45,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XMWNmQmdtTnBnaEh0MWYxU3hPblhzczZ4ZVRGVkpoSGoyVTRnVlpDaXp6a1Y0LWtzLXNERFBvUGhtcXY3Mm5zMFZyUnZzQVNiWTVv?oc=5"
+    },
+    {
+      "source_name": "쿠키뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MMzhBUTJTUXZ4MVRYQUdvQ280Sm5QVmJsR0t0NHJjZ3RkVVd4Y3o1V0x5Qm5PeWMyZmlsRWNJcV82R2IyTncwSW5KZmxzSmhXS1dWLXN5T211czZBYzUwUFZrVQ?oc=5"
+    }
+  ]
+}

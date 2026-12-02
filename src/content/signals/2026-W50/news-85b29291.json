@@ -1,0 +1,23 @@
+{
+  "id": "news-85b29291",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wRXBmajByWlVtX1VEOU9UUEZXeTF1amdHRmVYWE1BeFoxS0ptMGVJM0pEZ195RkVuSUFMdWdaQWFycmxmaUVxYlNMNjZzZ2x3RkFOVzE4cXE0cVE?oc=5",
+  "title": "[마르디 메크르디 프로야구대상] 김도영 독주냐, 곽빈 반격이냐…레이예스·구자욱까지 ‘별들의 전쟁’",
+  "published_at": "2026-12-01T15:01:00.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 70,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

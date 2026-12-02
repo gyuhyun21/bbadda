@@ -1,0 +1,26 @@
+{
+  "id": "youtube-9adfdf72",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "라인업 떴다",
+  "url": "https://www.youtube.com/watch?v=HaQdkXxL3Go",
+  "title": "삼성을 6이닝 막은 벤자민, 삼성 선발 후보로 어떨까?",
+  "published_at": "2026-12-02T02:50:03Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1243,
+    "likes": 7,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 49,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

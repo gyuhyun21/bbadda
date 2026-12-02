@@ -1,0 +1,27 @@
+{
+  "id": "youtube-db88ccd7",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "애드리브",
+  "url": "https://www.youtube.com/watch?v=rR2DNqNikHo",
+  "title": "고영표에게 돌아오는 공의 궤적 #KBO",
+  "published_at": "2026-12-02T03:31:19Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 5604,
+    "likes": 46,
+    "comments": 2
+  },
+  "scores": {
+    "hot": 60,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

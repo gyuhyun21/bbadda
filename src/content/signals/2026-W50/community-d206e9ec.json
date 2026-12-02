@@ -1,0 +1,24 @@
+{
+  "id": "community-d206e9ec",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 3분 이슈 정리",
+  "url": "https://3min-issue.tistory.com/50",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/GzKVciDBUm7",
+  "title": "김도영 프로야구대상 수상, 45홈런 홈런왕·다음은 12월 8일 골든글러브",
+  "published_at": "2026-12-02T14:08:00.000+09:00",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-9fd035a1",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "파이낸셜뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51X2swbjhib01Ubzc0ZGUtQ2s4Y3NSWEFWTW50YVVnVnl5a0pmX25XVWpYZVlLV2I1WG5MVFQ4M3FwU2pnQUV4TE1VMzBWLTI5aUl1aGtOWnFiQQ?oc=5",
+  "title": "노시환, 30일간의 미국행 도전 마침표... 2027년부터 11년 307억 계약 발동",
+  "published_at": "2026-12-02T07:05:05.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

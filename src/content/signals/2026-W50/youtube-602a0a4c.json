@@ -1,0 +1,26 @@
+{
+  "id": "youtube-602a0a4c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "세상 모든 이슈",
+  "url": "https://www.youtube.com/watch?v=EHD2-Wl3RGA",
+  "title": "타격왕 MVP 구자욱에 '최저가'…삼성, 200억 놓치나",
+  "published_at": "2026-12-02T03:00:07Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 948,
+    "likes": 6,
+    "comments": 5
+  },
+  "scores": {
+    "hot": 52,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

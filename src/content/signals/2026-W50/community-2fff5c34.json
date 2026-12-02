@@ -1,0 +1,29 @@
+{
+  "id": "community-2fff5c34",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 만두뉴스",
+  "url": "https://blog.naver.com/gustpark1/224500967374",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/8RnoLSm1skn",
+  "title": "\"삼성에 실망감 느껴\" 구자욱 FA 협상, 심상치 않은 분위기",
+  "published_at": "2026-12-02T12:09:00.000+09:00",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 82,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05LTJ3R3IzdDN1eWJvRnRhUjcwOF9yVjZpcm1GNW1ZdlpUc1Y5TEV4d0lyT0FkVEtXZDZ3Qk5MTW1NZ2FDb3RlWlNQREczRGFURnQwS0NR?oc=5"
+    }
+  ]
+}

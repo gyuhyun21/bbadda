@@ -1,0 +1,24 @@
+{
+  "id": "community-d0e8a53a",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 스트라이크투데이",
+  "url": "https://blog.naver.com/yobro5004/224501158394",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/5OGHBzClH22",
+  "title": "불꽃야구 시빌 워, 흥행은 제작진이 하고 부담은 선수가?",
+  "published_at": "2026-12-02T13:29:00.000+09:00",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

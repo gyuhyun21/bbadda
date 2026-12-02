@@ -1,0 +1,23 @@
+{
+  "id": "news-9d98caa8",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "m.mksports.co.kr",
+  "url": "https://m.mksports.co.kr/amp/12223253",
+  "title": "“내년엔 KS 마지막까지 뒷문 지켜 우승 발판 되겠다”…‘삼성 클로저’ 김재윤의 굳은 다짐",
+  "published_at": "2026-12-01T22:40:00.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "삼성 마무리 김재윤이 \"내년엔 KS 마지막까지 뒷문을 지켜 우승 발판이 되겠다\"고 다짐했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 73,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "김재윤 \"뒷문 지켜 우승 발판\""
+}

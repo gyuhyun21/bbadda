@@ -1,0 +1,23 @@
+{
+  "id": "news-34e35f1c",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "위키트리",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YQjdlTHNwaVJJdWVQVFJxODR0N1BndmhGb2NmZ25QOXZ4QnJDUmFmb3IzRVptZTZ4bXlkc0JHMi1vVW9xT2U0MjF5RjZNNEZKMnNsWWJB?oc=5",
+  "title": "노시환 포스팅 불발로 KBO발 빅리거 계보 위기…올해 미국행 선수 한 명도 없을 수도",
+  "published_at": "2026-12-02T02:32:00.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

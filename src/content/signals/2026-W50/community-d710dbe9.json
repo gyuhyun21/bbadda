@@ -1,0 +1,24 @@
+{
+  "id": "community-d710dbe9",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "에펨코리아",
+  "url": "https://www.fmkorea.com/index.php?mid=baseball&page=3&document_srl=10617020687",
+  "title": "내가 생각한 엔씨 20인 ㅇㅇ - 야구",
+  "published_at": "2026-12-02T05:37:45.622Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "excerpt": "... [오피셜] SSG 랜더스, 새 외국인 타자 리스 하인즈 총액 100만 달러에 영입 [21]. 3…",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-cb95a14b",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "연합뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NbllQRXV6am5uX2QzaGZ0NGNiWGFvLXIxaG1iNU5qckswTzlMNjNEYXVTeUJHZkFyeThuaWdwMENFcWRPYmtIb0NtSjh0TmZVN3dNU2YxSEhRc3lvNnI4YtIBYEFVX3lxTE1NbllQRXV6am5uX2QzaGZ0NGNiWGFvLXIxaG1iNU5qckswTzlMNjNEYXVTeUJHZkFyeThuaWdwMENFcWRPYmtIb0NtSjh0TmZVN3dNU2YxSEhRc3lvNnI4Yg?oc=5",
+  "title": "겸손한 '최고 투수' 곽빈…\"MLB에 한참 부족…매년 발전할 것\"",
+  "published_at": "2026-12-02T06:01:33.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

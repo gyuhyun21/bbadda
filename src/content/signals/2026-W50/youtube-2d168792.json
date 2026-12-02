@@ -1,0 +1,26 @@
+{
+  "id": "youtube-2d168792",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "순수한 순철씨",
+  "url": "https://www.youtube.com/watch?v=PikQxkNxFPY",
+  "title": "삼성라이온스 박승규선수/남자가르마머리 #삼성라이온즈 #박승규 #삼성박승규선수 #순수청담본점",
+  "published_at": "2026-12-02T05:46:45Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 566,
+    "likes": 15,
+    "comments": 3
+  },
+  "scores": {
+    "hot": 65,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

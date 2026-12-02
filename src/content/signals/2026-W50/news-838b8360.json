@@ -1,0 +1,34 @@
+{
+  "id": "news-838b8360",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/amp/sports/2026/12/02/2026120205562396226",
+  "title": "[오피셜] '이럴수가' 노시환 결국 MLB 협상 기한 공식 종료... \"한화와 계약 포기하려 했다면...\"",
+  "published_at": "2026-12-01T22:57:52.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "노시환의 MLB 협상 기한이 공식 종료됐다. 한화와 맺은 11년 307억 원 계약이 2027년부터 이어진다고 머니투데이가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 89,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyTFp6amw5SDFFRjFEd0xHVURVSExSMFpjNnZPeHR5RTBXY19RdzJJdEwyTVNVNndpdTV3bVZUYjZ4SW9WcmdCTTF1dXFqRFV6UFlTOGFVTHNyeTBxTTBDSVViMlI1WGE3S0NnTjcyakhHQUdUUmc?oc=5"
+    },
+    {
+      "source_name": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wcFRodEdZaUdudGJyS3Z6Y0k1NzlRTEFnMFI5X25IMFMwaF9TV0g0aUZZYk12bmtnV0RLSDdtVXhJUTI1SG1vYkRIcHZuT0FCY3BuYlZn?oc=5"
+    }
+  ],
+  "brief_ko": "노시환 MLB 협상 기한 종료"
+}

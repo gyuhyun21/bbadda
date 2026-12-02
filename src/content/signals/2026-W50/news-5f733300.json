@@ -1,0 +1,24 @@
+{
+  "id": "news-5f733300",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EUUFiMkhMaWtaN25HUHl1SFk0dWNnOUNPNTV3MEVES1dDd2pSUENNRC1pMTIzVXVmWlkxOHBwMk1JeDBsaUZVbU5YZGkzaHctc1p1R2o4NmJJb3FnNFFNUw?oc=5",
+  "title": "`FA 관련 언급 無` 말 아낀 구자욱, 박진만 감독·동료 향해 예우 다했다. [MD이태원]",
+  "published_at": "2026-12-02T05:48:10.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "news-8c2fc4fe",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "대구MBC",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUN2d1ODluY0xwcHh1WXNiQkdtWWJ0S1F1MW5rZ1FlMHo5M1VxeWtJd0Vxb3M1aV92cnRWcGU2TGZ4cXN2STNtMVJzVC0?oc=5",
+  "title": "어쩌면 FA보다 더 고민, 외국인 계약···삼성라이온즈 가용액 최대 460만 달러",
+  "published_at": "2026-12-01T22:40:00.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

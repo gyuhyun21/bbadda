@@ -1,0 +1,29 @@
+{
+  "id": "news-d25ab5a0",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "미주중앙일보",
+  "url": "https://www.koreadaily.com/article/20261201191310591",
+  "title": "마음 먹으면 초대형 계약 터뜨렸다…NC, 이번엔 원태인, 역대 FA 최고액 계약 영입할까",
+  "published_at": "2026-12-02T03:12:00.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "미주중앙일보는 NC가 이번엔 원태인을 영입해 역대 FA 최고액 계약을 터뜨릴지 짚었다.",
+  "metrics": {},
+  "scores": {
+    "hot": 82,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NVG1BNzJIREpJYWpXaGVOS2lMNzlKUmRWTGN2T0g4MUhDNS1lRmFGN0ZacjNMcGx4UlNBX3kzdEJBOWRiUUdxWTdSN3RUaFg3YWV2UA?oc=5"
+    }
+  ],
+  "brief_ko": "NC, 원태인에 역대 최고액?"
+}

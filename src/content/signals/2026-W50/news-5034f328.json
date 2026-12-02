@@ -1,0 +1,23 @@
+{
+  "id": "news-5034f328",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "이투데이",
+  "url": "https://www.etoday.co.kr/news/view/2655985?trc=right_categori_news",
+  "title": "'20홈런ㆍ20도루' 하인즈, SSG 입단⋯옛 룸메이트와 인천서 재회",
+  "published_at": "2026-12-02T07:23:00.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "SSG에 입단한 하인즈는 20홈런·20도루를 기록한 타자다. 옛 룸메이트와 인천에서 재회하게 됐다고 이투데이가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "'20-20' 하인즈, SSG 입단"
+}

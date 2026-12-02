@@ -1,0 +1,41 @@
+{
+  "id": "community-5f4002a9",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "다음카페 쭉빵카페",
+  "url": "https://cafe.daum.net/ok1221/8mNz/1229468",
+  "title": "2026 마르디 메크르디 프로야구대상 수상자 명단",
+  "published_at": "2026-12-02T12:46:11.000+09:00",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 99,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "마이데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTWDQxb1RWTE5Nb254SmZNYjY2OWxtdnBWOG1zN3VNc2pBN2xQcG1TYlNldjZad1BsYnBiUHdDa1FHbVctN1BiZmJ2UWJqUHdqdTlVRWF5dUdLd21Zd1UydA?oc=5"
+    },
+    {
+      "source_name": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53VlA4SnFhSEpVdUFfVkNHWHZhSTJWVlhYaC11elR5Q3R3aEJjOXJhVHRnMjJqdjcxTE9KbFBxbXhpM2VRSEd3RXNqMWVXZnFBNUU3dFlTTGZrT0YtTTBFQ9IBYEFVX3lxTE53VlA4SnFhSEpVdUFfVkNHWHZhSTJWVlhYaC11elR5Q3R3aEJjOXJhVHRnMjJqdjcxTE9KbFBxbXhpM2VRSEd3RXNqMWVXZnFBNUU3dFlTTGZrT0YtTTBFQw?oc=5"
+    },
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02Qi15WVdyS0QxLUxiRWpLVTBBdEtaYjcyWVpBMG10d3o2dl9HN1lTVXdSdEFvN2VOMW9uejh1WklBVW5aZXNDWnZlcS05eVJhUmtvQlRabzJtWTFVMWNjMEtQUy1ZUnVlMjB3X2pQb9IBb0FVX3lxTE02Qi15WVdyS0QxLUxiRWpLVTBBdEtaYjcyWVpBMG10d3o2dl9HN1lTVXdSdEFvN2VOMW9uejh1WklBVW5aZXNDWnZlcS05eVJhUmtvQlRabzJtWTFVMWNjMEtQUy1ZUnVlMjB3X2pQbw?oc=5"
+    },
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsUGZmQ1ZoUGhFd3BTUi1vdWlBN3AtTlBuTTJaX0RkZEhMeUZEQWx2MUdfbkVYaXRhQTRia2VkVWNQa3gzdC1NTWJ6SUhhSy1yc3pDV2Y3bUw3UkxvR1pfRDd4dldPSks4Z3BwY1FEN1FYNVZva3c?oc=5"
+    }
+  ]
+}

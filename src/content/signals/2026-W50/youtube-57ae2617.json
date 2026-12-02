@@ -1,0 +1,26 @@
+{
+  "id": "youtube-57ae2617",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "야찌배",
+  "url": "https://www.youtube.com/watch?v=rMGroX9dBac",
+  "title": "롯데자이언츠 출루의 신 홍창기 영입 검토 중!",
+  "published_at": "2026-12-02T03:46:01Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 746,
+    "likes": 9,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 52,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}
