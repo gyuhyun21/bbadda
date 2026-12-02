@@ -1,0 +1,23 @@
+{
+  "id": "news-629779cb",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "연합뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtX0MyVndrcDNLWHl5NlVvTGYxTlYyRW5BaFE2SWtGTFNxaXpWRE84REJHQVJFUGFEWEhjZjhEOHZLTk0tWER2ZDNiTXc3eWdSVUllVjVjdk0yNzFQLU9Oc9IBYEFVX3lxTFAtX0MyVndrcDNLWHl5NlVvTGYxTlYyRW5BaFE2SWtGTFNxaXpWRE84REJHQVJFUGFEWEhjZjhEOHZLTk0tWER2ZDNiTXc3eWdSVUllVjVjdk0yNzFQLU9Ocw?oc=5",
+  "title": "김도영, '컴투스프로야구' 게임 이용자 투표서 1위…64.6% 득표",
+  "published_at": "2026-12-02T01:35:50.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

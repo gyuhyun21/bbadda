@@ -1,0 +1,52 @@
+{
+  "id": "youtube-cf86763e",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "source_name": "allsport",
+  "url": "https://www.youtube.com/watch?v=_QmFZC8PvGc",
+  "title": "SSG 랜더스, 새 외국인 타자 리스 하인즈 영입!",
+  "published_at": "2026-12-02T06:42:54Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 31,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 47,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "싱글리스트",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HYzdGd3lUV2dNamJ4YUVmYnRPcWhDM21xYkFvb244bHU3MG5RVm5DOFlNa0djXzdsOGpITHc3YW95Y0pkSTM3cWhkSkhuVU9pWGdiclk4akQ2UW1QY2tEWjFiWUluQQ?oc=5"
+    },
+    {
+      "source_name": "기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fUVROcGoySXN4NGdScl80ZGprczZTMEhGNk5Bd3U1M0FSUlhkSjJhZVpxUGV4YzhBZDQ1bGhXTmdITXhabEpJWERRUE9ZUHVZY0Z2Qk82aFlrblJENFp6QUhic0g5NWd1VDdESmtjTQ?oc=5"
+    },
+    {
+      "source_name": "스포츠동아",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sZkN2clAySUQxa3JSTEQ1T0tYVXZtYjB0N1d3aVdGbUJOMEZ6dW9xYzhhMEgwNTBCTjljaEF1RkI5dXRjdDViTHMzb1VfRnBWc25XLXBCVU53TmtkMl8xWXZ4UlJXM002ZDVmQmlhck01dw?oc=5"
+    },
+    {
+      "source_name": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sZWRUQU9hZkFaMEZFdGEyekkzZElfdDBIWDZ3UG9KMFdCZ0RoWUhlanZXc0o4bzRsRzU2SVBSRDVtWmVSNUhIY1kwMUZyT0Zjb01KRE1ySWFyQW_SAWBBVV95cUxQTlE0QXp1bEJ2M3pWQlVqWmloSlFRUW03VjE3a2lTYWtSRjlvUkxTYWppQ1NNelFwN0g5ZVRLWHZfMmxWUFlvMUtmSmpLS3VVY19fZnlORFltNHFIOWNpUm0?oc=5"
+    },
+    {
+      "source_name": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01c3M0TEFEMXFfeTFpcXVJelRreW9IZEZGYTliemU5OEhqYnU3NWIxZnY0aXFhcVpnQmxhSl91dHBwWDFsQjFxTl93SUU2QThJMDZJ?oc=5"
+    },
+    {
+      "source_name": "SBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04dEtaVUx3MVJjQ3JIem91bWh5c1ZmNk5VZy04TlduQ3N5WWR1NFluM1YtZ2x5SDBGSFJsTHBHRDV4WjJxMWZHbklxNks4MFhZOG82ejFDbUV1eUxzQjhrVms0RlpvNDlVYUE?oc=5"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "news-0626f138",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "미주중앙일보",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIWXZmY0NaQ25zX2lCRW04R2QyYkJQN3JyNUVGTTBjM3l3RGFnSjV6TGYxVFpxeDVlMEpwN3dNQkhPeTBWdHotQWVTQlFITENBTWU2UDZCU21fT3gwdEdxdkJB?oc=5",
+  "title": "‘ML 직장폐쇄→이적시장 마감’ FA 최대어 구자욱·원태인, 한국 잔류 확정…이제는 KBO의 시간이다",
+  "published_at": "2026-12-02T05:40:00.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05empFN0NjalB0SVR5dzJCY1l4ZEJUblZOTGZ5ZjJkcGpSZXFQTU85Ym1pMmJaSGRTSDh3Y1YyYWlxRnAzTzFYUFpsdzRXcjctSEI5cnRSU2R0bWI0aEdKN09rOG0wNktJbmt5bTNuTdIBb0FVX3lxTE05empFN0NjalB0SVR5dzJCY1l4ZEJUblZOTGZ5ZjJkcGpSZXFQTU85Ym1pMmJaSGRTSDh3Y1YyYWlxRnAzTzFYUFpsdzRXcjctSEI5cnRSU2R0bWI0aEdKN09rOG0wNktJbmt5bTNuTQ?oc=5"
+    }
+  ]
+}

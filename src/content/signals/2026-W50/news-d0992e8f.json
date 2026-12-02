@@ -1,0 +1,23 @@
+{
+  "id": "news-d0992e8f",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "뉴시스",
+  "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261202_0003892181",
+  "title": "KIA 김도영, 마르디 메크르디 프로야구 대상…\"내년에도 이 자리 오겠다\"",
+  "published_at": "2026-12-02T04:21:32.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "김도영이 마르디 메크르디 프로야구대상을 받고 \"내년에도 이 자리 오겠다\"고 말했다고 뉴시스가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "김도영 프로야구대상 \"내년에도\""
+}

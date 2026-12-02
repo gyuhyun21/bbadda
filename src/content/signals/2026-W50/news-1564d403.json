@@ -1,0 +1,22 @@
+{
+  "id": "news-1564d403",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "노컷뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81LWtWa1kyLXo2a09pR0FVRTQtNTlid042UUdibXk4QlNTY19lOUJOMldrYXRtRHEyTUJ5TkwwcU5WX1FkeG5UdnJvNzdGcWVxNlE?oc=5",
+  "title": "SSG, 외인 퍼즐 완성…MLB 'OPS 1.050' 찍은 거포 영입",
+  "published_at": "2026-12-02T07:07:47.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

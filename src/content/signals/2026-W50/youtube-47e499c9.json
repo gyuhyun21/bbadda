@@ -1,0 +1,26 @@
+{
+  "id": "youtube-47e499c9",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "youtube",
+  "source_name": "남도일보",
+  "url": "https://www.youtube.com/watch?v=kW3aBD-ShLA",
+  "title": "[KIA 타이거즈] 신인 김선빈 \"태군 선배가 해주셨던 조언은....\"",
+  "published_at": "2026-12-02T07:10:04Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 161,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 37,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

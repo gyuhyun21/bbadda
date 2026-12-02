@@ -1,0 +1,27 @@
+{
+  "id": "youtube-7e21a5df",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "LGTWINSTV",
+  "url": "https://www.youtube.com/watch?v=K4oVVyXjgBI",
+  "title": "함께해서 더욱 행복했던 2026 Love Giving Day💗",
+  "published_at": "2026-12-02T03:00:13Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 4767,
+    "likes": 447,
+    "comments": 12
+  },
+  "scores": {
+    "hot": 93,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

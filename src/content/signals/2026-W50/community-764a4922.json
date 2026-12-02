@@ -1,0 +1,23 @@
+{
+  "id": "community-764a4922",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 ヽ(✿ﾟ▽ﾟ)ノ또비",
+  "url": "https://blog.naver.com/870228j/224500850897",
+  "title": "마산 야구선수 맛집으로 유명한 전복국수",
+  "published_at": "2026-12-02T09:57:00.000+09:00",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

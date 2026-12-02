@@ -1,0 +1,29 @@
+{
+  "id": "community-de1487e3",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 덕이매거진 | 스포츠에 진심인 덕후 오리",
+  "url": "https://blog.naver.com/schinmagazine/224501135592",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/Hg35FwN8q9k",
+  "title": "한화 떠난 브루스 짐머맨, 콜로라도 로키스와 마이너리그 계약 체결",
+  "published_at": "2026-12-02T13:58:00.000+09:00",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "뉴스엔",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GcGdaamVuSmRLUU1vXzRMejVmd2dfc09YY240TkRzUXFLekdYLU9rRjNTN0h1MXJPRlBZeE1BZUNuMkg0dkc4MUphd0c5UmxRS3dpdUQ0bnJFSDNidHVpU0V1YnlwaGFT?oc=5"
+    }
+  ]
+}

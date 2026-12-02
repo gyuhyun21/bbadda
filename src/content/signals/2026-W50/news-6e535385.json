@@ -1,0 +1,26 @@
+{
+  "id": "news-6e535385",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "hanwha",
+  "teams": [
+    "hanwha",
+    "samsung",
+    "kt",
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RVnEzZEd0WURpZzNuemQxcGtRMmdoaVkwSE5nMWFTWWdrMDdiUFNEX0N0aG5fM3JXUFBaTHVOZm9JWEZXX3NNdXFtODNTVUN5ejVpalFBM1lnRmJSa2pKUkJjT3dnRkxlX01hOTR2QdIBb0FVX3lxTE9RVnEzZEd0WURpZzNuemQxcGtRMmdoaVkwSE5nMWFTWWdrMDdiUFNEX0N0aG5fM3JXUFBaTHVOZm9JWEZXX3NNdXFtODNTVUN5ejVpalFBM1lnRmJSa2pKUkJjT3dnRkxlX01hOTR2QQ?oc=5",
+  "title": "'또 대상' 김도영 시상식 싹쓸이 이제 시작이다…2026 프로야구대상도 최고 영예 \"매 순간 최선을 다하는 선수 되겠다\" (종합)",
+  "published_at": "2026-12-02T04:12:00.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 91,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

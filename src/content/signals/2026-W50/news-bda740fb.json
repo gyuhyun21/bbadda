@@ -1,0 +1,23 @@
+{
+  "id": "news-bda740fb",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sNFdPYXhBZzJ5Qmx0SGwwb2ZwS3RPeDQxX2h6SEZNV3NOR1dYV2FaR0VDWHJSRElKU2N0SFZsNnB4Y3FhM1BxbEU5NFBVSXVoZUwxbGxPT3VJaGRXU3hTeQ?oc=5",
+  "title": "노시환이 307억원 계약을 안 하고 구자욱처럼 ML에 도전했다면, 직장폐쇄도 없다면…어떤 결과가 나왔을까",
+  "published_at": "2026-12-02T04:00:00.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

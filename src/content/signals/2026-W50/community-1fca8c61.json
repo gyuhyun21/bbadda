@@ -1,0 +1,30 @@
+{
+  "id": "community-1fca8c61",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte",
+    "samsung"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 SPOTLIGHT",
+  "url": "https://blog.naver.com/agentwannabe/224500465289",
+  "image": "https://search1.kakaocdn.net/argon/130x130_85_c/2XPPa7dHhwu",
+  "title": "‘롯데 입단 계약금만 3억이 넘는’ 왕조 삼성의 주전 2루수이기도 했던, 삼성 신명철 근황(KBO)",
+  "published_at": "2026-12-02T06:20:00.000+09:00",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 80,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmtsSmpGdUUxRi1KbUtYdmRKeU5tbHRRajZCcktDNTZEZ1loWE9DeVJ2LTNpT1lvSDFSTjZ6Y3Q2Ml9ibVpGdjhybDFNdi1yTFIyNHR2eU9QNnl5OTNUNnVLMHRsZEI0Wk04bTVpUy1qeXhac3hqc0M4N0lERFI3MVRYWllFT25SSzl0d3BUZTBORmpE?oc=5"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "news-703db3ea",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "뉴스1",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OVWVDSnNrSGliYll6YkZkT2NpUFZrUEtIVzBHclgwYThBNU8zZWtGaGFkekNKSDVGSEdpalZ2TWR2Nkg5VW81em9hRWtDX0EzOHI4d0paRQ?oc=5",
+  "title": "프로야구 NC 송명기, 5일 결혼…\"네 식구 행복하게 살겠다\"",
+  "published_at": "2026-12-02T06:34:37.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

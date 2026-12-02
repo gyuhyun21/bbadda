@@ -1,0 +1,24 @@
+{
+  "id": "news-ab739852",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/02/2026120214413148646",
+  "title": "[공식발표] 'LG행 무산' 오카다도 남았다! 울산 웨일즈 외인 5명 전원 재계약, 총 5억 원 공격적 투자 이어간다",
+  "published_at": "2026-12-02T06:06:09.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "LG행이 무산된 오카다를 포함해 울산 웨일즈 외국인 5명이 모두 재계약했다고 머니투데이가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "울산 외인 5명 전원 재계약"
+}

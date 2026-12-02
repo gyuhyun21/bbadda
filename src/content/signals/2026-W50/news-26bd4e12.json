@@ -1,0 +1,25 @@
+{
+  "id": "news-26bd4e12",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": false,
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "조선일보",
+  "url": "https://www.chosun.com/sports/baseball/2026/12/02/GQZTGMRWMUZGGOBVGBSTIYTEMU/",
+  "title": "[오피셜]'하인즈 전격 영입' 에레디아 보류권 풀렸다! 타팀 이적 가능성 있나",
+  "published_at": "2026-12-02T07:06:00.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "SSG가 하인즈를 영입하면서 에레디아의 보류권이 풀렸다. 다른 팀으로 이적할 가능성이 열렸다고 조선일보가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "에레디아 보류권 풀렸다"
+}

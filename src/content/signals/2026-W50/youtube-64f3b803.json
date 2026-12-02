@@ -1,0 +1,26 @@
+{
+  "id": "youtube-64f3b803",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "youtube",
+  "source_name": "Baseball Karaoke",
+  "url": "https://www.youtube.com/watch?v=X3wROi7kLy8",
+  "title": "타선 무게감 실화냐... MLB 직장폐쇄로 완전체 된 키움 히어로즈 라인업송 (※ 행복회로 100% 가상)",
+  "published_at": "2026-12-02T04:51:47Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 7,
+    "likes": 3,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 53,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

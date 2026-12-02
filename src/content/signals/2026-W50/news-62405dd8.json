@@ -1,0 +1,24 @@
+{
+  "id": "news-62405dd8",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "위키트리",
+  "url": "https://www.wikitree.co.kr/articles/1179592",
+  "title": "NC “라일리, 재계약 거절한 적 없다”…메츠 합의 보도에도 신체검사·공식 발표 남았다",
+  "published_at": "2026-12-01T23:34:00.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "NC는 \"라일리가 재계약을 거절한 적 없다\"고 밝혔다. 메츠 합의 보도에도 신체검사와 공식 발표가 남았다고 위키트리가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "NC \"라일리 거절한 적 없다\""
+}

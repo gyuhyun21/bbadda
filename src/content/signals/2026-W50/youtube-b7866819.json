@@ -1,0 +1,61 @@
+{
+  "id": "youtube-b7866819",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "announcement": true,
+  "source_name": "사이드라인매거진",
+  "url": "https://www.youtube.com/watch?v=plboIp1J-pM",
+  "title": "[오피셜]SSG 새 외인타자 리스 하인즈",
+  "published_at": "2026-12-02T06:17:03Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 569,
+    "likes": 6,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 48,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "SPOTV NEWS",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SdmN0SlFoWDEyYkVwcWR6bm1YOVFHUWVUYU8zZXhNQThZTlhva0NSemI5VnV1M19uZnlrcFBJMGtuMnc4OWlDTzBURUFxdFl2QVJCOVY0cmc1NGF5Z0dPNWU5QXRsdnVWNVVyLWtFVkI?oc=5"
+    },
+    {
+      "source_name": "마이데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16OGJoODVQb1l1RXBtQlpTb3pWazBWcDhBUXAxY2ZTOUFJUzN6alc5M3MtcnZ5Vms5SnlhYWZzbU5QR2JCeTRWbjBMVmZVZnhMVWZaVldoYkZFVVBoTzVmbGZWU1ZUQQ?oc=5"
+    },
+    {
+      "source_name": "스포츠경향",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mUTlCTnlPUHdBUkJUX3hXSjhqQWVweVhpNUdWRXZGR3NlUWw3RUVsS1M5NDVCbi1GUEVEXzJOTmpaTHZFbGtYQ3hxNEc2RnNUVUh6STIyZHRZWjZnck1WTC1aMNIBY0FVX3lxTE1mUTlCTnlPUHdBUkJUX3hXSjhqQWVweVhpNUdWRXZGR3NlUWw3RUVsS1M5NDVCbi1GUEVEXzJOTmpaTHZFbGtYQ3hxNEc2RnNUVUh6STIyZHRZWjZnck1WTC1aMA?oc=5"
+    },
+    {
+      "source_name": "https://www.2news.co.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CUF9leDhLajJ6Q3c1LTRhaDZVNUxTZlAxVlFNRzJrb2wweUlOZWNhUzV6eGVpR0Y4ZkRCWnhpTkRPVl9NblMzUzdBV1VtdlRKcnpPcXlwWjk4c2NhbVg3MmNYWEhFbENM?oc=5"
+    },
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vUDdlcDh1NnJmc1VJejU1cklwRDUzNlJUMmFmS0ZURVVOVnJGZDJ5REl2TFJxS0RaWEdyM0EwQ1dObWZSd2hET2NDSTFIRGJfTkJmcTlTWWNhVjNxSkVwX29QQjk4UXdYbUHSAW9BVV95cUxOcTlaXzBvZkpzQ0lNSkE1aXBhc2RRem85U0lfbXFvblJNOFFmRGhSb1hMTFNXVnlyNmZJdE8tRlJyMmw3LXdjTzJTaFk3dzdpajVSRF8yTnpaOHV5ZlVnaDRwTkFTV3p0THlia2ljZEU?oc=5"
+    },
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MYmdYYVFKNUpYYkFVTnA1ZHc0SG9VN0ZIczRIZmg1RmQ3Y2M4TEFiY0U4WG50RkROdzZuS3lTcmVXZ0xKanNzSllNZ2ZkZnFMb2dzbUszaWJSUUdJNXp2NzJ3OVRPSUxOempTTEVQMXktbFlHUVE?oc=5"
+    },
+    {
+      "source_name": "서울신문",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51OHQxbVo4dXo4S2hfUmROeVVlQ1lxOFh2aW5xbkRRU0NNVUdhM2pza0diQ1UzbGRsSUQ1MUNTdlpPcFN1ME5HM1ZrazBvaXlwa0tSTnZzS0wtR29MWTRYVGI2MUlnYzI2dHN5RnNpNnVJYm10VTI4dw?oc=5"
+    },
+    {
+      "source_name": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBTlM0aWtEYkpUb3hQZHFZRndzME1kZ1A3c3JEa2VQd09ydXNCM0xSRm1jV2FlRmRjX3JHck9iaks0MUtlamlSYmk4d0ZlQTdOOUpRTElEcGROazQ4X0ZSSnRYeVVsOXM?oc=5"
+    }
+  ]
+}

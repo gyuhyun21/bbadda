@@ -1,0 +1,23 @@
+{
+  "id": "news-a1a9135b",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XT0VHQ3phZy1fM0luMkEyRl9kRGhEakZhZllTQ0RhYmh2Q0V4SFRvRHVQVEFhVGl6VGl4RjMyZkl1WFJEeGU2V1M5OUFmdlpFRXdnRUZ6RFVsUXFoVEFXenlVdUVMcGJJanFZYzVPRm0?oc=5",
+  "title": "구자욱은 인터뷰 고사, 이종열은 \"같이 해보자!\" 시원하게 외쳤다…FA 최대어 향후 행보는",
+  "published_at": "2026-12-02T06:22:00.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

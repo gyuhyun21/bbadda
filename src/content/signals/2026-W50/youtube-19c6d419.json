@@ -1,0 +1,26 @@
+{
+  "id": "youtube-19c6d419",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "MNK BASEBALL(MLB,NPB,KBO)",
+  "url": "https://www.youtube.com/watch?v=JThjeG_ZEDs",
+  "title": "롯데자이언츠 선후배 맞대결 레이예스 vs 린드블럼",
+  "published_at": "2026-12-02T05:17:14Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 897,
+    "likes": 6,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 48,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "news-2744c132",
+  "issue": "2026-W50",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "MHN스포츠",
+  "url": "https://mhnse.com/news/articleView.html?idxno=1719834",
+  "title": "[오피셜]바이오메카닉스에서 구장 관리까지…KBO, 윈터미팅 통해 선진 야구 흡수한다",
+  "published_at": "2026-12-02T02:30:42.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "KBO가 윈터미팅을 열어 바이오메카닉스와 구장 관리 같은 선진 야구를 배운다고 MHN스포츠가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 30
+  },
+  "sentiment": "neutral",
+  "brief_ko": "KBO 윈터미팅, 선진 야구 흡수"
+}

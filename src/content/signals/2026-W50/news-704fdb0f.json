@@ -1,0 +1,23 @@
+{
+  "id": "news-704fdb0f",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "https://www.asportstv.kr/",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43enllX2tnbThjN0xBNHdvb1BIYUU1OURBc1dIT0FsQW1aNm1ZVnZVUC1jaXgwU3VueG9SUFB4VnE1UnE4QmdEZEN4eTNJRWdyNElhOUVmVzM4em5JVDNrbGdWRy0yOHBY?oc=5",
+  "title": "[A-포커스] \"KBO 투수 수준, NPB에 한참 못 미쳐\" 美 매체가 짚은 노시환 불발의 냉정한 현실",
+  "published_at": "2026-12-02T02:58:00.000Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

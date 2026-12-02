@@ -1,0 +1,52 @@
+{
+  "id": "youtube-e7961d3e",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "어제못본숏",
+  "url": "https://www.youtube.com/watch?v=6RreKPYcxVo",
+  "title": "김원중 근황 롯데 마무리 깜짝 결혼 발표…인생의 다음 이닝",
+  "published_at": "2026-12-02T03:20:33Z",
+  "collected_at": "2026-12-02T07:37:45.622Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1049,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 44,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KYUI2UkZKMW15Uk0zSTFVbFh5dGhFcDhlZEhWOWJzQ2VOdWc3ZGRvNXl4czZQLXI4OWNGdmE5TlZ0dVJRUnlobEVLX3d4eUpmNWZSQ2t3?oc=5"
+    },
+    {
+      "source_name": "스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSVk5eFJ1SzAxVDJLakJaTjhFSVFzSG5uOVkxbDcxdFFCcVVfM0s1QVZkR2Z1U0VPX3N4eHB2ZWRPSlRjbzlGZDEyc3hTQ09oZnBOcjJYUDlybGd0ZnhYNS13R2ZxZjdWWEREcmJ1UXNIS0pScGFrNVRWc05mMXMzSTlsUGM?oc=5"
+    },
+    {
+      "source_name": "셀럽미디어",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95MW02WWtrYVc1Q0tkVWxHdDUzR0hBOGZyZm1wci1PRDUzOTdBd0o3aE5ULVoxM1pPd2ZVbktuQU5weGUwb0hTMlhsQk5nVlo1YmMyUDZjY0NJNVVVZExlMTMwT0RKVnZfTHZF?oc=5"
+    },
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pUDlJeTlEUmE3RnpjY1JOcTk0am9iRWZabzdxRm1RYndXTnhWVFlUdkJPdHdiZ1Z4NWVNaC1faEMyeDJnWnZVSVVCWjNTd0JaS3BsdWxXV1ZMX3Zoakl0eW91UWtUNHVmWG91ZXFUZ9IBb0FVX3lxTE1pUDlJeTlEUmE3RnpjY1JOcTk0am9iRWZabzdxRm1RYndXTnhWVFlUdkJPdHdiZ1Z4NWVNaC1faEMyeDJnWnZVSVVCWjNTd0JaS3BsdWxXV1ZMX3Zoakl0eW91UWtUNHVmWG91ZXFUZw?oc=5"
+    },
+    {
+      "source_name": "www.insight.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rRlktTkppSjlOUzlCNHEtdFRseUJJRFVNUmp3N0VibHlOYldnUWx0bnNzSldXdUV2cW1oWWYxQlAzeFZ5eEp4SktGWDNJQ0d5VWJR?oc=5"
+    },
+    {
+      "source_name": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PeFJ3UDRvYXVURzV1RGNCVXhqNl9MSm55U1ZYWG4ydmt5bHd0TGlwN3NCSVUxODVFV2xHZjJ0eUFueUlVams3eFp2X2JjaXFBQm5VU2VXaw?oc=5"
+    }
+  ]
+}
