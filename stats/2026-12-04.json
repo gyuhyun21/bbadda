@@ -1,0 +1,792 @@
+{
+  "date": "2026-12-04",
+  "account": {
+    "username": "bbadda_officials",
+    "followers": 31,
+    "media": 183
+  },
+  "posts": [
+    {
+      "id": "17901523107610847",
+      "ts": "2026-12-02T22:32:18+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgdokSRI4LB/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 외국인 5명 합쳐 39만5천 달러, KBO 새 외국인 1명 상한은 1",
+      "m": {
+        "views": 139,
+        "reach": 126,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 5455,
+        "ig_reels_video_view_total_time": 687435
+      },
+      "err": null
+    },
+    {
+      "id": "18503560456097607",
+      "ts": "2026-12-02T13:58:02+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dgctt39zUc-/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 타율 0.094로 방출된 타자에게, 키움은 1억을 줬어요",
+      "m": {
+        "views": 151,
+        "reach": 123,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 8374,
+        "ig_reels_video_view_total_time": 1030121
+      },
+      "err": null
+    },
+    {
+      "id": "18116167787134255",
+      "ts": "2026-12-01T23:04:49+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgbHfcJsH5s/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 아시아쿼터 상한은 20만 달러, NC 토다는 21만 달러예요",
+      "m": {
+        "views": 144,
+        "reach": 120,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 7836,
+        "ig_reels_video_view_total_time": 956079
+      },
+      "err": null
+    },
+    {
+      "id": "18100267853691038",
+      "ts": "2026-12-01T14:02:30+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgaJb7WAr2H/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 11년 307억, 노시환은 결국 한화에 남아요",
+      "m": {
+        "views": 124,
+        "reach": 111,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 4080,
+        "ig_reels_video_view_total_time": 456973
+      },
+      "err": null
+    },
+    {
+      "id": "18115409935891746",
+      "ts": "2026-12-01T13:51:28+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DgaIN9kl7JW/",
+      "likes": 1,
+      "comments": 0,
+      "first": "🌙 307억 포기한 노시환, 하루 남았다",
+      "m": {
+        "views": 16,
+        "reach": 5,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1
+      },
+      "err": null
+    },
+    {
+      "id": "17958586467324502",
+      "ts": "2026-11-30T22:29:02+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgYemokBK1p/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 170억 FA 셋, 계약이 끝났는데 FA가 다시 못 됐어요",
+      "m": {
+        "views": 162,
+        "reach": 144,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 7457,
+        "ig_reels_video_view_total_time": 1073852
+      },
+      "err": null
+    },
+    {
+      "id": "18114544736171600",
+      "ts": "2026-11-30T16:09:35+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgXzMMJhzWN/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🎬 요약 | 🌙 보류권 풀린 외인들, 어디로 갈까",
+      "m": {
+        "views": 120,
+        "reach": 108,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 1050,
+        "ig_reels_video_view_total_time": 114479
+      },
+      "err": null
+    },
+    {
+      "id": "17981054096932590",
+      "ts": "2026-11-30T13:57:36+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgXkFKBKJIe/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 568명 묶였는데, 두산은 외국인 3명을 전부 풀었어요",
+      "m": {
+        "views": 201,
+        "reach": 187,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 6627,
+        "ig_reels_video_view_total_time": 1239375
+      },
+      "err": null
+    },
+    {
+      "id": "17972256390077607",
+      "ts": "2026-11-30T13:49:58+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DgXjQT0ANZy/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🌙 보류권 풀린 외인들, 어디로 갈까",
+      "m": {
+        "views": 11,
+        "reach": 4,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      },
+      "err": null
+    },
+    {
+      "id": "18133207468889936",
+      "ts": "2026-11-30T03:40:40+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgWdeWhRn3L/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ NPB 25승 투수가 15만 달러, 아시아쿼터 상한보다 5만 달러 싸",
+      "m": {
+        "views": 148,
+        "reach": 132,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 4812,
+        "ig_reels_video_view_total_time": 644808
+      },
+      "err": null
+    },
+    {
+      "id": "18435024370150267",
+      "ts": "2026-11-29T22:28:43+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgV5w5sBqSI/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🎬 요약 | 🌙 9번째 우승에 9배 나눔, 20억",
+      "m": {
+        "views": 117,
+        "reach": 112,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 1591,
+        "ig_reels_video_view_total_time": 176675
+      },
+      "err": null
+    },
+    {
+      "id": "18123512561057340",
+      "ts": "2026-11-29T13:56:20+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgU_I4ZhBOY/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 선수들이 2억을 모으자, 구단이 18억을 얹었어요",
+      "m": {
+        "views": 152,
+        "reach": 141,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 8547,
+        "ig_reels_video_view_total_time": 1213787
+      },
+      "err": null
+    },
+    {
+      "id": "18038700053667018",
+      "ts": "2026-11-29T09:49:03+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DgUi4O9jjx0/",
+      "likes": 1,
+      "comments": 0,
+      "first": "🌙 9번째 우승에 9배 나눔, 20억",
+      "m": {
+        "views": 18,
+        "reach": 5,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1
+      },
+      "err": null
+    },
+    {
+      "id": "17929094253201424",
+      "ts": "2026-11-28T22:29:33+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgTVEZUB9i-/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 김태군을 데려가려면 12억, 그 포수가 계약 없이 KIA 팬 행사에 ",
+      "m": {
+        "views": 160,
+        "reach": 141,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 8256,
+        "ig_reels_video_view_total_time": 1172448
+      },
+      "err": null
+    },
+    {
+      "id": "18084982232423795",
+      "ts": "2026-11-28T14:06:50+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgSbjV4zaYc/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 2루수 박민우가 공을 던지고, 투수 이재학이 방망이를 들었어요",
+      "m": {
+        "views": 169,
+        "reach": 144,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 6300,
+        "ig_reels_video_view_total_time": 932455
+      },
+      "err": null
+    },
+    {
+      "id": "17917280346282689",
+      "ts": "2026-11-28T09:48:35+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DgR-CkbHDvS/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🌙 투수 박민우, 타자 이재학?",
+      "m": {
+        "views": 14,
+        "reach": 5,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      },
+      "err": null
+    },
+    {
+      "id": "18085289927399199",
+      "ts": "2026-11-27T22:28:46+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgQwNSHsNfv/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ KIA도 NC도 안 잡은 타자가 올해 208안타를 쳤어요",
+      "m": {
+        "views": 147,
+        "reach": 124,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 7531,
+        "ig_reels_video_view_total_time": 933859
+      },
+      "err": null
+    },
+    {
+      "id": "18457199464120625",
+      "ts": "2026-11-27T13:56:54+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgP1nHXhYoQ/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ KIA 외국인 셋 다 붙잡을 돈, 남은 건 40만 달러예요",
+      "m": {
+        "views": 139,
+        "reach": 125,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 6572,
+        "ig_reels_video_view_total_time": 828106
+      },
+      "err": null
+    },
+    {
+      "id": "18205073047386083",
+      "ts": "2026-11-27T13:47:53+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DgP0oWqDR6i/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🌙 구자욱 와도 거뜬, 샐러리캡 여유 팀은?",
+      "m": {
+        "views": 12,
+        "reach": 4,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      },
+      "err": null
+    },
+    {
+      "id": "18116853098117256",
+      "ts": "2026-11-27T08:23:52+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgPPgShz7US/",
+      "likes": 3,
+      "comments": 0,
+      "first": "⚾ 월드시리즈까지 아웃 5개, 컵스를 무너뜨린 건 관중이 아니었어요",
+      "m": {
+        "views": 128,
+        "reach": 115,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 6088,
+        "ig_reels_video_view_total_time": 712327
+      },
+      "err": null
+    },
+    {
+      "id": "18108079439018383",
+      "ts": "2026-11-26T22:39:24+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgOMnBYBzDS/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 12홈런 3루수를 데려가는 값, 보상선수 0명에 1억3500만 원이에",
+      "m": {
+        "views": 244,
+        "reach": 213,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 7289,
+        "ig_reels_video_view_total_time": 1567336
+      },
+      "err": null
+    },
+    {
+      "id": "17919063663520569",
+      "ts": "2026-11-26T22:28:34+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgOLX6uPvJ6/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 외국인 몸값 상한은 100만 달러인데, 레이예스는 180만 달러예요",
+      "m": {
+        "views": 152,
+        "reach": 132,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 9851,
+        "ig_reels_video_view_total_time": 1329903
+      },
+      "err": null
+    },
+    {
+      "id": "18064290578537693",
+      "ts": "2026-11-26T13:55:00+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DgNQpnxjplA/",
+      "likes": 1,
+      "comments": 0,
+      "first": "🌙 2년 만의 MVP, 김도영은 \"70점\"",
+      "m": {
+        "views": 13,
+        "reach": 5,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1
+      },
+      "err": null
+    },
+    {
+      "id": "17888951235505378",
+      "ts": "2026-11-25T22:31:09+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgLm376osIO/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 우승 반지가 7개인 선수, 한때는 공사장에서 일당을 받았어요",
+      "m": {
+        "views": 209,
+        "reach": 195,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 8808,
+        "ig_reels_video_view_total_time": 1682455
+      },
+      "err": null
+    },
+    {
+      "id": "17992668009108911",
+      "ts": "2026-11-25T13:57:05+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgKsAm0JPx9/",
+      "likes": 3,
+      "comments": 0,
+      "first": "⚾ 307억 계약서를 두고 미국 문을 두드린 선수, 남은 시간은 7일이에",
+      "m": {
+        "views": 184,
+        "reach": 166,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 9678,
+        "ig_reels_video_view_total_time": 1635744
+      },
+      "err": null
+    },
+    {
+      "id": "18101103983419371",
+      "ts": "2026-11-25T13:52:04+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DgKrgufF6VN/",
+      "likes": 1,
+      "comments": 0,
+      "first": "🌙 307억 포기한 노시환, 마감까지 7일",
+      "m": {
+        "views": 13,
+        "reach": 4,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1
+      },
+      "err": null
+    },
+    {
+      "id": "18111302393261208",
+      "ts": "2026-11-25T13:23:53+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgKoPo9ID2c/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 홈에서 태그됐는데 끝내기 득점, 어떻게 된 걸까요?",
+      "m": {
+        "views": 173,
+        "reach": 163,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 8332,
+        "ig_reels_video_view_total_time": 1391580
+      },
+      "err": null
+    },
+    {
+      "id": "18086618825709979",
+      "ts": "2026-11-25T08:24:17+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgKF9cPpmpD/",
+      "likes": 66,
+      "comments": 0,
+      "first": "⚾ 역사상 가장 유명한 빠던, 그 전에 53분짜리 이닝이 있었어요",
+      "m": {
+        "views": 83322,
+        "reach": 75483,
+        "saved": 13,
+        "shares": 2,
+        "total_interactions": 87,
+        "ig_reels_avg_watch_time": 14165,
+        "ig_reels_video_view_total_time": 1054053306
+      },
+      "err": null
+    },
+    {
+      "id": "17915849262588991",
+      "ts": "2026-11-24T22:32:32+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgJCPRKEUpD/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 시상식은 내일인데, 이 신인 포수는 벌써 상을 3개 받았어요",
+      "m": {
+        "views": 161,
+        "reach": 144,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 9359,
+        "ig_reels_video_view_total_time": 1375911
+      },
+      "err": null
+    },
+    {
+      "id": "18129878221922272",
+      "ts": "2026-11-24T14:12:11+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgII8JbjrQ7/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 공을 숨겼다가 태그, 반칙일까요?",
+      "m": {
+        "views": 133,
+        "reach": 125,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 8688,
+        "ig_reels_video_view_total_time": 1086034
+      },
+      "err": null
+    },
+    {
+      "id": "18127517170923428",
+      "ts": "2026-11-23T22:36:45+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgGd4rdjz8s/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 가을야구 동안 하루 3,814건씩 들어온 신고, 뭐였을까요?",
+      "m": {
+        "views": 134,
+        "reach": 129,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 7050,
+        "ig_reels_video_view_total_time": 923597
+      },
+      "err": null
+    },
+    {
+      "id": "18000270447021090",
+      "ts": "2026-11-23T15:16:50+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgFrk8Dma5P/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🎬 요약 | 🌙 12년 기다린 우승, 대구 도심은 20년 만",
+      "m": {
+        "views": 120,
+        "reach": 110,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 1673,
+        "ig_reels_video_view_total_time": 184098
+      },
+      "err": null
+    },
+    {
+      "id": "17852260932697259",
+      "ts": "2026-11-23T14:07:43+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgFjrIjkwVd/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 우승은 12년 만인데, 대구 이 길은 20년 만에 열려요",
+      "m": {
+        "views": 126,
+        "reach": 116,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 5539,
+        "ig_reels_video_view_total_time": 642581
+      },
+      "err": null
+    },
+    {
+      "id": "17965972977253409",
+      "ts": "2026-11-23T14:03:54+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgFjMn7kpMw/",
+      "likes": 3,
+      "comments": 0,
+      "first": "⚾ 수비수 혼자 아웃 3개를 잡고 경기를 끝냈어요",
+      "m": {
+        "views": 140,
+        "reach": 132,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 8615,
+        "ig_reels_video_view_total_time": 1137283
+      },
+      "err": null
+    },
+    {
+      "id": "18015309333005435",
+      "ts": "2026-11-23T13:52:21+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DgFh9usF-4v/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🌙 12년 기다린 우승, 대구 도심은 20년 만",
+      "m": {
+        "views": 7,
+        "reach": 6,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      },
+      "err": null
+    },
+    {
+      "id": "18116734136173135",
+      "ts": "2026-11-23T08:24:12+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgE8XOYkvAJ/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 두 다리를 다친 대타가 월드시리즈 끝내기 홈런을 쳤어요",
+      "m": {
+        "views": 169,
+        "reach": 154,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 8499,
+        "ig_reels_video_view_total_time": 1308947
+      },
+      "err": null
+    },
+    {
+      "id": "18021795674972298",
+      "ts": "2026-11-22T22:28:01+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgD4JhXDD0E/",
+      "likes": 3,
+      "comments": 0,
+      "first": "⚾ '대전 예수'를 놓친 한화가 대신 고른 투수는 월드시리즈 준우승팀에서",
+      "m": {
+        "views": 161,
+        "reach": 144,
+        "saved": 1,
+        "shares": 0,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 8508,
+        "ig_reels_video_view_total_time": 1233668
+      },
+      "err": null
+    },
+    {
+      "id": "17967905091239184",
+      "ts": "2026-11-22T15:04:36+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DgDFb1-Ixtp/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🌙 와이스 대신 154km, 한화가 고른 빅리거",
+      "m": {
+        "views": 16,
+        "reach": 4,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      },
+      "err": null
+    },
+    {
+      "id": "17904929502606698",
+      "ts": "2026-11-22T13:57:49+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgC9vzTldEV/",
+      "likes": 3,
+      "comments": 0,
+      "first": "⚾ FA 시장 열린 지 6일 만에, 이 팀은 벌써 장을 다 봤어요",
+      "m": {
+        "views": 146,
+        "reach": 128,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 8415,
+        "ig_reels_video_view_total_time": 1085550
+      },
+      "err": null
+    },
+    {
+      "id": "17980948782160311",
+      "ts": "2026-11-22T11:52:58+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgCvdBlgYYt/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 친 공에 맞은 주자가 아웃이 되는 이유가 있어요",
+      "m": {
+        "views": 157,
+        "reach": 147,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 6352,
+        "ig_reels_video_view_total_time": 946455
+      },
+      "err": null
+    }
+  ]
+}
