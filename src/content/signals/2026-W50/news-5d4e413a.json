@@ -1,0 +1,23 @@
+{
+  "id": "news-5d4e413a",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://mydaily.co.kr/page/view/2026120309414261312",
+  "title": "\"원태인과 계속 논의하고 있다\"...NC의 총력전, 2019년 양의지 '125억' 넘어 FA 최고액 경신 가능성→'운명의 일주일' 다가온다",
+  "published_at": "2026-12-03T03:02:00.000Z",
+  "collected_at": "2026-12-03T14:49:45.023Z",
+  "summary_ko": "NC가 원태인 영입에 적극적이고 양의지의 125억 원을 넘는 FA 최고액 가능성도 거론된다고 마이데일리가 보도했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 80,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "원태인 영입전, 최고액 가능성"
+}

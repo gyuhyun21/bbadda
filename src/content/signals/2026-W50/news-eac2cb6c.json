@@ -1,0 +1,26 @@
+{
+  "id": "news-eac2cb6c",
+  "issue": "2026-W50",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MZWx5TjhsYTNQYXBJbEtGVk05R0JEVDY4S1duUXdHR0JWN3hxWERDM21jbm9YNlZOTmNCbzdrYVVBNk9OaXYyMHkxUDNScVY4YVhlN3ZIY083QVE4RGpMdA?oc=5",
+  "title": "각 포지션 최고의 선수와 만난다…2026 KBO 골든글러브 시상식 8일 열려",
+  "published_at": "2026-12-03T08:05:34.000Z",
+  "collected_at": "2026-12-03T14:49:45.023Z",
+  "summary_ko": "KBO 골든글러브 시상식이 8일 열린다고 마이데일리가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 30
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "경인투데이뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqYW5aYU5HcDZWbm1ZdDRwSmxydm9uNU1pVVhxeFRtQVU4Nm1nMnN6T1lyZC1DRXkxd0ZxZzJENTU5VVRQQlFRUzM5TzdiMFRrSFFkSF9LVWhKU1Exc2130gFfQVVfeXFMUGphblphTkdwNlZubVl0NHBKbHJ2b241TWlVWHF4VG1BVTg2bWcyc3pPWXJkLUNFeTF3RnFnMkQ1NTlVVFBCUVFTMzlPN2IwVGtIUWRIX0tVaEpTUTFzbXc?oc=5"
+    }
+  ],
+  "brief_ko": "골든글러브 8일 시상"
+}

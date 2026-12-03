@@ -1,0 +1,23 @@
+{
+  "id": "news-d1cd5fe2",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "뉴시스",
+  "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISI20261203_0021554544",
+  "title": "기아 김도영, 프로야구 은퇴선수가 선정한 '최고의 선수상' 수상",
+  "published_at": "2026-12-03T04:19:00.000Z",
+  "collected_at": "2026-12-03T14:49:45.023Z",
+  "summary_ko": "KIA 김도영이 은퇴선수들이 뽑은 올해 최고의 선수상을 받았다고 뉴시스가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "김도영, 은퇴선수가 뽑은 최고 선수"
+}

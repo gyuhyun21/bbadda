@@ -1,0 +1,29 @@
+{
+  "id": "news-3e180e72",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://www.sportschosun.com/baseball/2026-12-03/202612030100022730001413",
+  "title": "'308억에 캡틴 떠났다' 삼성 씁쓸한 탄식…\"쉬운 게 없다, 원태인 계약에 최선 다하겠다\"",
+  "published_at": "2026-12-03T05:45:42.000Z",
+  "collected_at": "2026-12-03T14:49:45.023Z",
+  "summary_ko": "삼성이 구자욱을 떠나보내고 FA 원태인과 계약에 최선을 다하겠다고 밝혔다고 스포츠조선이 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 81,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYWdiVTB4VVE0OWZuQXJVOTI2ZWxZZEdhcDI4ZXpfZ2JQR3VxNENMVFY2Y3IxSm1kTVlZc2NsZnF6cUZWYklPYm55VjVjSGVXdkhQNFhUWnE5aEZYUl84YktsTmxWM3ptZHZ4V2VXV1VEejZXYzZoSVFsMFdOSWR1cDNHTQ?oc=5"
+    }
+  ],
+  "brief_ko": "구자욱 떠난 삼성, 원태인에 집중"
+}

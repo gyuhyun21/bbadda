@@ -1,0 +1,24 @@
+{
+  "id": "news-236ea34b",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "스포츠조선",
+  "url": "https://www.sportschosun.com/baseball/2026-12-03/202612030100022680001412",
+  "title": "[오피셜] 키움 김동욱, 5일 웨딩마치…\"야구장에서도 더 좋은 모습 보여드리겠다\"",
+  "published_at": "2026-12-03T05:43:49.000Z",
+  "collected_at": "2026-12-03T14:49:45.023Z",
+  "summary_ko": "키움 김동욱이 5일 결혼한다고 스포츠조선이 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "김동욱, 5일 웨딩마치"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-cbcc71ea",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261203_0003894549",
+  "title": "최고 투수로 우뚝 선 두산 곽빈 \"MVP도 한번 받고 싶다\"",
+  "published_at": "2026-12-03T06:28:02.000Z",
+  "collected_at": "2026-12-03T14:49:45.023Z",
+  "summary_ko": "두산 곽빈이 은퇴선수들이 뽑은 최고의 투수상을 받았다. 뉴시스는 곽빈이 MVP도 받고 싶다고 말했다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "곽빈, 은퇴선수가 뽑은 최고 투수"
+}

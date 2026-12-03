@@ -1,0 +1,26 @@
+{
+  "id": "news-8f0d7112",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "lg",
+  "teams": [
+    "lg",
+    "ssg",
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/amp/sports/2026/12/03/2026120315150676815",
+  "title": "구자욱 소식 접한 이종열 단장 \"원태인 열심히 잡으려고 노력\" 외부 FA 보강은 \"현재로선 없다\"",
+  "published_at": "2026-12-03T06:22:28.000Z",
+  "collected_at": "2026-12-03T14:49:45.023Z",
+  "summary_ko": "LG 이종열 단장이 원태인 영입을 위해 열심히 노력하겠다고 밝혔다. 외부 FA 보강은 현재로선 없다고 했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 81,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "단장 \"원태인 열심히 잡겠다\""
+}

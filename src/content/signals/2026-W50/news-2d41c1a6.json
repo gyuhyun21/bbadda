@@ -1,0 +1,23 @@
+{
+  "id": "news-2d41c1a6",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "MHN스포츠",
+  "url": "https://mhnse.com/news/articleView.html?idxno=1721389",
+  "title": "같은 값이면 투수 잡는 게 상식…롯데는 왜 끝까지 아이토를 고민할까, 도대체 얼마나 잘하길래",
+  "published_at": "2026-12-03T02:21:38.000Z",
+  "collected_at": "2026-12-03T14:49:45.023Z",
+  "summary_ko": "롯데가 외국인 투수 아이토 영입을 끝까지 고민하고 있다고 MHN스포츠가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "투수 아이토 놓고 계속 고민"
+}
