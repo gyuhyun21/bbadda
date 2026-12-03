@@ -1,0 +1,23 @@
+{
+  "id": "community-a01b0cf0",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 오늘의 스포츠",
+  "url": "https://today-sport.tistory.com/107",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/BUEpQ8YLsVy",
+  "title": "박성한 골든글러브 | 144경기 전 경기 출전 타율 0.330, 12월 8일 SSG 첫 유격수 수상에 도전한다",
+  "published_at": "2026-12-02T17:55:35.000+09:00",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 62,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

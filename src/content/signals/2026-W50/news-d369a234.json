@@ -1,0 +1,23 @@
+{
+  "id": "news-d369a234",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "서울경제TV",
+  "url": "https://www.sentv.co.kr/article/view/sentv202612030014",
+  "title": "NC다이노스, 사이버 침해로 개인정보 유출…“2차 피해 주의”",
+  "published_at": "2026-12-02T23:33:47.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "NC 다이노스가 사이버 침해로 개인정보가 유출됐다고 공지했다. 서울경제TV는 2차 피해를 조심하라고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "brief_ko": "NC, 개인정보 유출 공지"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "news-4e5ca11f",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "source_name": "연합뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkQkNRQUZwMnZ1VFZSLU9IcVI0YnZYdGIzRm1pdjM5cG5KMjV3b3g3LWxKcnJQRzlKeFpSZ2tVdm5YTGF5RXBMb2F6cG4xQmZSN2hhZVRwMmd3M2pVYnFzbtIBYEFVX3lxTFBkQkNRQUZwMnZ1VFZSLU9IcVI0YnZYdGIzRm1pdjM5cG5KMjV3b3g3LWxKcnJQRzlKeFpSZ2tVdm5YTGF5RXBMb2F6cG4xQmZSN2hhZVRwMmd3M2pVYnFzbg?oc=5",
+  "title": "키움 신인 하현승 \"투타 겸업 긍정적…타격 욕심도 있다\"",
+  "published_at": "2026-12-02T23:59:55.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 91,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3b1o3bVVTalJOa2lVWEJIdENiRGRYZFVjdWwxdTkzdDdUU2JlU0c0cTk0TnJJZ09QaEkwVnlvMDdvQTh2Z1kyUEthVGo2cnZlRm1zQUlaRmd5RERFVXdwLUpUeGdvZXF4QjVvZXFRV25YQQ?oc=5"
+    },
+    {
+      "source_name": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1acnVXU0hPZHl3YW50LUZjVlVsSVBUVkZuVVpLNHlmZWp3OUgwVHFCTHVZYVNxMlg4V2VnbFlXaDR3emlCTUdPNlZ6R3NqUkk3TmwzZFhVYlRKaUk?oc=5"
+    }
+  ]
+}

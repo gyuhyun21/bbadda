@@ -1,0 +1,26 @@
+{
+  "id": "youtube-8cb8d1e1",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "야구한컷",
+  "url": "https://www.youtube.com/watch?v=kCmShViJk2U",
+  "title": "송승준이 말하는 스토리가 있는 야구#롯데자이언츠 #김태균 #정근우 #퇴근길라이브",
+  "published_at": "2026-12-02T23:30:23Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1378,
+    "likes": 17,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 46,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "news-d27665b2",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "ssg",
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "위키트리",
+  "url": "https://www.wikitree.co.kr/articles/1179970",
+  "title": "삼성・SSG・두산 말고 더 있었다…FA 구자욱 ‘초대형’ 오퍼 제시한 ‘대반전’ 구단",
+  "published_at": "2026-12-03T00:48:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "보도에 따르면 삼성·SSG·두산 외에 구자욱에게 초대형 오퍼를 낸 구단이 더 있다고 위키트리가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 99,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "구자욱 영입전, 구단 하나 더?"
+}

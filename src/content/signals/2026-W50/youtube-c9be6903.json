@@ -1,0 +1,27 @@
+{
+  "id": "youtube-c9be6903",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "SSG랜더스",
+  "url": "https://www.youtube.com/watch?v=Np9WU633mgk",
+  "title": "기록으로 증명한 한 해! 박성한, 마르디 메크르디 프로야구대상 시상식 기록상 수상🏅",
+  "published_at": "2026-12-02T08:00:01Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 23835,
+    "likes": 1064,
+    "comments": 40
+  },
+  "scores": {
+    "hot": 87,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

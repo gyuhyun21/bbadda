@@ -1,0 +1,26 @@
+{
+  "id": "youtube-2e668572",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "youtube",
+  "source_name": "이영우의 라이브 TV",
+  "url": "https://www.youtube.com/watch?v=oBPVfnciKOA",
+  "title": "[12/3 스토브리그 라이브] 문현빈 외야수 확정! 두산 구자욱선수에게 올인 그리고 트레이드?#한화이글스#lg트윈스#기아타이거즈#삼성라이온즈#kt위즈#kbo리그#이글스tv",
+  "published_at": "2026-12-03T02:24:47Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 1155,
+    "likes": 123,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

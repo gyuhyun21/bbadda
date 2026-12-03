@@ -1,0 +1,26 @@
+{
+  "id": "youtube-ee91577f",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "럭키7 역전야구",
+  "url": "https://www.youtube.com/watch?v=6UggEi5AK-Y",
+  "title": "몸값 못한다는 소리, 그래도 마운드를 지킨 안경 에이스 | 롯데 박세웅 #shorts",
+  "published_at": "2026-12-02T22:00:04Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 457,
+    "likes": 2,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 34,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

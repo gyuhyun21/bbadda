@@ -1,0 +1,29 @@
+{
+  "id": "news-63ba7426",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/amp/sports/2026/12/03/2026120309010611351",
+  "title": "돈 싸움 상대 불가! '韓홀드왕' 스기모토, 日소뱅 입단합의→육성 계약인데 KT보다 4500만원↑",
+  "published_at": "2026-12-03T00:27:38.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "머니투데이는 홀드왕 스기모토가 일본 소프트뱅크와 입단에 합의했고, 육성 계약인데도 KT 제시액보다 4500만 원 많다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 99,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nUlZNZVJkdTRIZWtieHV0eFNaR0FYQWFTR3NHOGozeFBWV3BVU3JwZURES0lKQ3RDT1J5c3RYOGMzN0JiSWwwaWZJZG9IVHh0eldmdy1FQ1c3YVFPVTFVZzBWT1c2aVJEdTNvOE52TGptUWdnalE?oc=5"
+    }
+  ],
+  "brief_ko": "스기모토, 소프트뱅크행 합의"
+}

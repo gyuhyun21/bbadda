@@ -1,0 +1,23 @@
+{
+  "id": "news-090193fa",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "데일리안",
+  "url": "https://www.dailian.co.kr/news/view/1722162/%E2%80%98%EB%A7%9D%EA%B3%B0-%ED%9A%A8%EA%B3%BC-%ED%86%A1%ED%86%A1%E2%80%99-%EC%95%BC%EA%B5%AC%ED%8C%AC-%ED%99%80%EB%A6%B0-%EB%91%90%EC%82%B0-2026",
+  "title": "‘망곰 효과 톡톡’ 야구팬 홀린 두산, 실적도 흥행도 대박",
+  "published_at": "2026-12-03T00:38:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "데일리안은 망곰 효과로 두산이 실적과 흥행 모두 좋았다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "두산, 망곰 효과에 흥행 대박"
+}

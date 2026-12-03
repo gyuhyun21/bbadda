@@ -1,0 +1,20 @@
+{
+  "id": "news-ad8ec270",
+  "issue": "2026-W50",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "source_name": "이투데이",
+  "url": "https://www.etoday.co.kr/news/view/2656314",
+  "title": "KBO 골든글러브 8일 개최⋯청하ㆍ10CM 축하 무대",
+  "published_at": "2026-12-03T01:24:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "KBO 골든글러브 시상식이 8일 열리고, 청하와 10CM가 축하 무대를 꾸민다고 이투데이가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 30
+  },
+  "sentiment": "neutral",
+  "brief_ko": "골든글러브 8일 개최"
+}

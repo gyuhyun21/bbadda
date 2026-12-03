@@ -1,0 +1,22 @@
+{
+  "id": "news-85a2ebb7",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "전남인터넷신문",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VZEw1ZDI0SlRsQjYyZ3RGaWppZ2VUS29MbnJlSzFGaTVNZjNDSFpJaXNXbE91bHhBT1ZBN2ZBd1p2LVlsUkliRDJJRGJmd240RXAzaFlkS1ZRQjNw?oc=5",
+  "title": "KIA 타이거즈 나성범, 안타 하나에 5만 원씩",
+  "published_at": "2026-12-03T00:23:20.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-468598e7",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "여성동아",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMVm1rWTV2Z3c1ckR6ZnczM0ZaVjFRTC1Ya0IzN0FUUG1zemFfa2dqQVJZQXdIMDVZeG1tcDNpRHVGSXFLWFpubDdZeVl1NnNGaURWZU9MRTJIQ1Z3anUtYXFsWGQ2UQ?oc=5",
+  "title": "“투수라는 직업에 가장 필요한 역량은 부지런함과 끈기”",
+  "published_at": "2026-12-02T22:00:01.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

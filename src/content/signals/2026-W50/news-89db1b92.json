@@ -1,0 +1,23 @@
+{
+  "id": "news-89db1b92",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠경향",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aWEpFSlVsck9UT0QxUGloQ2JNc0loWXp0TWJvX21GRFlrN3VmUy0xREZqZktMenVSOXdHVUtEc0N2RHEyRVl3dTVCWHM0bFhTVlhPZ3dCMGJIRkV3VFHSAWNBVV95cUxPWkc2SEplYkVVT2ltSGtWaDBSdFgtTmdDQ3lBSDJRODhJMUxVQ0NaYnQwa3NMcFVtMzVLNzN2YmF3OXJaMjY5UG1LUEZtTkxfZnk4dDRNelEzQ0oxY25BalExQ0U?oc=5",
+  "title": "한 시즌 마무리하는 골든글러브 시상식 개최…황금장갑 주인공이 8일 가려진다",
+  "published_at": "2026-12-03T02:26:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

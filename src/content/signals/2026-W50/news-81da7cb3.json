@@ -1,0 +1,23 @@
+{
+  "id": "news-81da7cb3",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "국제뉴스",
+  "url": "https://www.gukjenews.com/news/articleView.html?idxno=3770846",
+  "title": "구자욱 '서울 거처' 보도에 술렁…삼성 잔류냐 이적이냐, FA 시장 최대 관심사",
+  "published_at": "2026-12-03T00:30:53.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "구자욱이 서울에 거처를 구했다는 보도가 나오면서 삼성 잔류와 이적을 두고 말이 많다고 국제뉴스가 전했다. 구단 발표는 아니다.",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "구자욱 '서울 거처' 보도에 술렁"
+}

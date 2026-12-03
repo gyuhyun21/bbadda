@@ -1,0 +1,23 @@
+{
+  "id": "news-3b514380",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "KBC광주방송",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsTVRfZUVmeTlKaDVHLUt6Ny1TY1pUOW9XckQtOENSam1DVldOMnBNVWtzN19ONmNUaTVlX0kzTmxIZzFKcmdRMG0xZ3FxOGRYV0FOVlZtSFRkTWpudVVReQ?oc=5",
+  "title": "'MVP' 김도영, 황금장갑까지 품을까...8일 골든글러브 시상식",
+  "published_at": "2026-12-03T01:59:45.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

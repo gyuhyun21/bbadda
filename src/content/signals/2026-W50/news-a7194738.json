@@ -1,0 +1,23 @@
+{
+  "id": "news-a7194738",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kZjBBX0dNanpfd0FvSmJvM2xkdHBFaWFZR0pFX3FfUk03eER3bVBsVHBmamRIRlhoS1l6STU2SURKRlJ6QnMxQ0tUNXF1dlF5WjhrY2tBbno1TXM?oc=5",
+  "title": "'최고투수상' 곽빈, 김원형 감독 향한 공개 어필 \"개막전 선발하고 싶습니다\" [마르디 메크르디 프로야구대상]",
+  "published_at": "2026-12-02T08:52:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 62,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "youtube-7f1a1795",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "youtube",
+  "source_name": "spotube_kbo",
+  "url": "https://www.youtube.com/watch?v=Fq-W99SMIUM",
+  "title": "문현빈 2루 복귀 없다! 2027년도 외야수, 타순 변화? #한화이글스 #문현빈 #류지현 #한화 #외야수 #KBO #프로야구 #야구 #2루수 #타순 #shorts",
+  "published_at": "2026-12-02T23:46:50Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 452,
+    "likes": 1,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 32,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Hd2FSZ3cyMGd6dGVxandZZEYwSVNvZzRnNjl1LWpYYmxsblYwX04zbkVKakc4NmZvMllyRnpKRWlFbjlpeG5vVXVrQnJVa2RWU1A0STdUeWptNUh2bTZDTXpCd0FEQ2E4NU92ek0tWdIBb0FVX3lxTE5Hd2FSZ3cyMGd6dGVxandZZEYwSVNvZzRnNjl1LWpYYmxsblYwX04zbkVKakc4NmZvMllyRnpKRWlFbjlpeG5vVXVrQnJVa2RWU1A0STdUeWptNUh2bTZDTXpCd0FEQ2E4NU92ek0tWQ?oc=5"
+    },
+    {
+      "source_name": "국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1INV9vbFRrR1pPcUlSNnRlZWgtOU16bWwwdUV0a0NjUXZSclFySHB4ZHV6Zy0yY1pJYmh2dE5jaUQ4ZmdyOEJYYlZvMmd0WlJfZXJ1MlJGR2NTMVB5Zzl5ZVFpanJrUVZ3blNUQ0Fn?oc=5"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-ca24e1ef",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠동아",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9faDZOYm9RRTVpaVlBWXExZXhPNERKbnJPY0F1YUROc3c4SGIwVXU4WWQ4dVdUWkNfd0JJN0FoYl9TeThKV1V5dnc2LU51b3NnUVFTXzhaYUhXODYwN3JWdmlGWXlEelI3M25UQVF0M29kUQ?oc=5",
+  "title": "한국 야구, 포스팅 통한 계약 실패는 11번째…MLB 냉정한 평가 딛고 재도전한 사례는 6번",
+  "published_at": "2026-12-02T13:38:51.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "news-a1b6d495",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "nc"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mazYwT3Y2dkZlcXUzbGp6QXhlTk9ZV1cwUTBxVDE3cnQ5MWNkczlxRVhfcGRvR01QX1FRNGIxSXROd3gzYWltQlN0aGctSkVodXBmSkVHNFRiVGQ3cmdFOHh3ODkwZUJTMVlGM01XV2pnaWdaVV9aTVltNlBMQQ?oc=5",
+  "title": "라일리 메츠行 '나비효과' 일으키나…10개팀中 5팀 1선발 못정했다→원태인FA·벤자민 보류권無·ML록아웃까지 '변수 너무 많아'",
+  "published_at": "2026-12-02T21:22:02.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 82,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

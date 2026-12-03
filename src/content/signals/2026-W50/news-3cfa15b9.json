@@ -1,0 +1,23 @@
+{
+  "id": "news-3cfa15b9",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "m.maniareport.com",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yWElmYmh0S0thWlNWVjNjakpGbTVMbHB4UVNyMEhFVDRmZm9RTGFaUG5mYlZHZWh1dTNVbm9ZZ1ltLTRyMjRzSE1FUDExSFoweGtsRkxyRmJNOGp1WUtqVlJna0MyazlPQVRTMVBQOTRPLVpEWTNrbjJiTQ?oc=5",
+  "title": "'왕조?' 샐러리캡 깨지 않으면 2연패도 힘들어…벌금을 내더라도 깨야, 외국인은 더욱 심각",
+  "published_at": "2026-12-02T20:38:54.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "negative"
+}

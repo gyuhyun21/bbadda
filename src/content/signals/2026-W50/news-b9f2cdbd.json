@@ -1,0 +1,23 @@
+{
+  "id": "news-b9f2cdbd",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일요신문",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUOExRRGVudkJTNlpzbEw4dUpWakM5cS1WM1dTTDEyYnJWRkJybWlrMUJfVllxSE5NX1ZJbFV4RGNUYTdiYllYazZDX2FSMnhfVnBHVWJmWHBkVHRTZEsyR3JXMEhNZw?oc=5",
+  "title": "[인터뷰] KS 우승 주역 김지찬 “2년 전 아픔 다시 겪지 말자고 다짐했다”",
+  "published_at": "2026-12-03T02:25:32.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "instagram-d9cc52f4",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @ktwiz.pr",
+  "url": "https://www.instagram.com/p/Dgd7vkXvab2/",
+  "title": "KT 위즈 공식 인스타그램: [아시아쿼터 선수 계약]",
+  "published_at": "2026-12-03T01:19:39+0000",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "likes": 3640,
+    "comments": 43
+  },
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

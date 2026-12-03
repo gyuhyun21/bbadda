@@ -1,0 +1,22 @@
+{
+  "id": "news-221d640e",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "조선일보",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQXlVV2JiWW4xNnNIRTdjVGFMVzZBcENGeEN6d0Z5bkU4OWdlOHJoemsxbDBKLS1fYjJTWEdEejdiVHc2Y2IzUnZZM3lTV2dUM0hsaS1VcXhKeDFlZk8zbEp5ZFJGQlNOYWpDUV9JU3hEX1RTOUY4ZkhFQWlFanVLYkNn?oc=5",
+  "title": "[뉴스탐험대 중계 코너] 용오름, 삼성 우승, AI 커닝",
+  "published_at": "2026-12-02T08:35:10.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 69,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

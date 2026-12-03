@@ -1,0 +1,23 @@
+{
+  "id": "news-0cbf4639",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "미주중앙일보",
+  "url": "https://www.koreadaily.com/article/20261202183931490",
+  "title": "'마캠 초청' 외야수 모험 포기, 불펜 안정 선택…롯데 이이무라와 동행 임박, 외인 구성 고민 끝나간다",
+  "published_at": "2026-12-03T02:39:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "미주중앙일보에 따르면 롯데가 외야수 대신 불펜 보강을 택해 이이무라와 동행하는 쪽으로 기울었다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "롯데, 이이무라와 동행 유력"
+}

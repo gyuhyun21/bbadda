@@ -1,0 +1,27 @@
+{
+  "id": "youtube-d7d7c857",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "기아타이거즈 KIA TIGERS",
+  "url": "https://www.youtube.com/watch?v=CXN7uUZTS1c",
+  "title": "우리 재승이 입대 전에 든든히 먹여야지",
+  "published_at": "2026-12-02T11:22:36Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 202030,
+    "likes": 7261,
+    "comments": 1121
+  },
+  "scores": {
+    "hot": 93,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

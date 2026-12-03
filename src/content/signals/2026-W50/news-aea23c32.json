@@ -1,0 +1,23 @@
+{
+  "id": "news-aea23c32",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "MHN스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81LVkwVFBhWmNrVmEtSWFBbk1KOU45UTN1QUhOQzhzZ0YweG5sSjV1VzJJaTEyVGdQOGVDZmU1ZnJhZlgtXzBqbC1WWUwwcE9LajltOXJzSWhDZlQ3QnJFanZrRQ?oc=5",
+  "title": "노시환 포스팅, 완벽한 '노쇼'는 아니었다…STL, 거포 3루수 필요했는데도 영입전 참전하지 않은 세 가지 이유",
+  "published_at": "2026-12-02T08:46:52.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 62,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

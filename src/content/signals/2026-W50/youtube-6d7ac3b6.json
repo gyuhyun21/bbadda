@@ -1,0 +1,37 @@
+{
+  "id": "youtube-6d7ac3b6",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "youtube",
+  "announcement": true,
+  "source_name": "위즈 기록실",
+  "url": "https://www.youtube.com/watch?v=x_yzMBSbYQw",
+  "title": "[오피셜] KT, 루이스 소프 영입! 2027 아시아쿼터 #KT위즈 #루이스소프 #오피셜 #shorts #kbo #야구",
+  "published_at": "2026-12-03T01:36:51Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 644,
+    "likes": 2,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 36,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwZzB6czhWNzFDSl9IbS1zRUpDSDBVQkZCRDZIRVNxcTcxSm5QZFV3Z0Q0M1I0WDhNOE05SHBNdzQ2Z0prT1BKbHBhSlZEbnBvd3hwaEk0LVRTU29PalFJZWFfSlpyemM?oc=5"
+    },
+    {
+      "source_name": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfWVdoYTF3cEh3R1hkZnlKam1NS3hpSmZobk1keF91T0U5RmFINXBxR25YWWVMOTk0T1FfanY5QUI1ZjRXalhPSFRreERwU2g1STYxa20tLUNQOVk?oc=5"
+    }
+  ]
+}

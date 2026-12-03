@@ -1,0 +1,23 @@
+{
+  "id": "news-8822d3ca",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "OSEN",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aVm8zU1FaSXVSamJCQ2h0c184NjFWeXRXZHpiYnRZYlZVYzFERVhpQUY1dUJMWnp2MTVmVk5weEhmOTcxVUdwZ0RNSW5EUWFCOTVB?oc=5",
+  "title": "‘한국시리즈 MVP’ 구자욱, FA 대박 앞두고 상복까지 터졌다…스포츠서울 올해의 선수상 수상 (종합)",
+  "published_at": "2026-12-03T02:47:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}
