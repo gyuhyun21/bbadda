@@ -638,6 +638,82 @@
           "instagram": 4
         }
       }
+    },
+    {
+      "week": "2026-W50",
+      "collected_at": "2026-12-03T14:49:45.023Z",
+      "sources": {
+        "news_rss": {
+          "total": 626,
+          "feeds": 18
+        },
+        "youtube": {
+          "total": 105,
+          "units": 1020,
+          "searches": 10,
+          "filtered_by_title": 10
+        },
+        "kakao": {
+          "total": 420,
+          "requests": 20,
+          "filtered_ads": 24
+        },
+        "instagram": {
+          "total": 72
+        },
+        "vertex": {
+          "total": 362,
+          "requests": 50,
+          "dropped_undated": 0,
+          "dropped_suspect_date": 56
+        }
+      },
+      "failures": [
+        {
+          "source": "news_rss",
+          "error": {
+            "feed": "gnews-league-KBO FA",
+            "error": "HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+          }
+        }
+      ],
+      "skipped": [],
+      "out_of_window": 285,
+      "dropped_no_team": 332,
+      "team_inferred": 226,
+      "dedupe": {
+        "dropped_existing": 360,
+        "merged_in_batch": 183
+      },
+      "dropped_cap": 95,
+      "new_signals": {
+        "total": 330,
+        "by_module": {
+          "fans": 209,
+          "team": 91,
+          "rivalry": 17,
+          "league": 13
+        },
+        "by_team": {
+          "ssg": 41,
+          "doosan": 33,
+          "samsung": 42,
+          "hanwha": 29,
+          "nc": 33,
+          "lg": 34,
+          "kt": 27,
+          "kia": 36,
+          "kiwoom": 18,
+          "lotte": 24,
+          "-": 13
+        },
+        "by_source": {
+          "community": 141,
+          "news": 110,
+          "youtube": 72,
+          "instagram": 7
+        }
+      }
     }
   ]
 }

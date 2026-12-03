@@ -1,0 +1,23 @@
+{
+  "id": "news-3fa35837",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "이투데이",
+  "url": "https://www.etoday.co.kr/news/view/2656406",
+  "title": "두산 정수빈, 생애 첫 KBO 페어플레이상⋯구단 역대 세 번째",
+  "published_at": "2026-12-03T04:12:00.000Z",
+  "collected_at": "2026-12-03T14:49:45.023Z",
+  "summary_ko": "두산 정수빈이 생애 첫 KBO 페어플레이상을 받았다고 이투데이가 전했다. 구단 역대 세 번째 수상이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "정수빈, 생애 첫 페어플레이상"
+}

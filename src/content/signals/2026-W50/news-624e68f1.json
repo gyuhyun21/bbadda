@@ -1,0 +1,23 @@
+{
+  "id": "news-624e68f1",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "진일보 | 전남일보",
+  "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089728",
+  "title": "구자욱 놓친 KIA, 시선은 원태인에게…마운드 보강 승부수 띄울까",
+  "published_at": "2026-12-03T07:57:05.000Z",
+  "collected_at": "2026-12-03T14:49:45.023Z",
+  "summary_ko": "구자욱을 놓친 KIA의 시선이 원태인으로 향하고 있다고 진일보가 전했다. 마운드 보강 가능성이 거론된다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "구자욱 놓치고 원태인 주목"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "news-81f56be2",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261203_0003894664",
+  "title": "'308억원 사나이' SSG 구자욱, 노시환 넘어 KBO 최고액 새 역사 썼다",
+  "published_at": "2026-12-03T07:59:06.000Z",
+  "collected_at": "2026-12-03T14:49:45.023Z",
+  "summary_ko": "구자욱이 SSG와 8년 308억 원에 FA 계약을 맺어 KBO 역대 최고액을 새로 썼다고 뉴시스가 전했다. 종전 최고액은 노시환의 307억 원이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 82,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "구자욱 SSG행, 8년 308억",
+  "hook_ko": "308억에 인천행,\n구자욱 SSG 간다"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-95030f3f",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "source_name": "알파경제",
+  "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=201480",
+  "title": "‘16억 신인’ 키움 하현승, 프로 데뷔 전부터 빛났다…마르디 커리지 어워드 수상",
+  "published_at": "2026-12-03T00:50:24.000Z",
+  "collected_at": "2026-12-03T14:49:45.023Z",
+  "summary_ko": "키움 신인 하현승이 마르디 커리지 어워드를 받았다고 알파경제가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 80
+  },
+  "sentiment": "positive",
+  "brief_ko": "신인 하현승, 커리지 어워드 수상"
+}

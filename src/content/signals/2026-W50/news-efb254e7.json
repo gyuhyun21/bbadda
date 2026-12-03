@@ -1,0 +1,24 @@
+{
+  "id": "news-efb254e7",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://www.sportschosun.com/baseball/2026-12-03/202612030100021210001313",
+  "title": "허인서 \"올해 네번째 신인상, 대선배들이 주시는 상이라 뜻깊어…골글, 받으면 꿈만 같을 것\" [최고의 신인]",
+  "published_at": "2026-12-03T03:54:30.000Z",
+  "collected_at": "2026-12-03T14:49:45.023Z",
+  "summary_ko": "한화 허인서가 올해 네 번째 신인상을 받았다고 스포츠조선이 전했다. 골든글러브를 받으면 꿈만 같겠다는 소감도 밝혔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "허인서, 올해 네 번째 신인상"
+}
