@@ -1,0 +1,29 @@
+{
+  "id": "news-6b5a825e",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "진일보 | 전남일보",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13MEtDalhKRnZ6S1hvWTR5aDMtRnJWQTVrclBUZ1Rwem12VDYya1Vtd1djZDQwZFRkVUlnNkJCZFktTk9VNkhjay1uU2Ywdy1LV0RNNXl6emp0NmJGS3pZTTkwLXFLVWVXU19GQnY3WQ?oc=5",
+  "title": "나성범, 안타 1개당 5만원 적립…지역 야구 꿈나무에 1360만원 기부",
+  "published_at": "2026-12-03T00:24:08.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41cTU5YTVRQ1EyMVRoSEFRLXQ5b1dLYkNXY0M1c3ZPc29IZExfY0xVQ1NjSVN1NmE3NVM1Y0R2dF8zZzhFdjRDR0MtSzRGOUJ4cGlaMw?oc=5"
+    }
+  ]
+}

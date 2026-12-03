@@ -1,0 +1,24 @@
+{
+  "id": "news-91d8ac17",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612030943122372",
+  "title": "\"27홈런 거포도 삼진 때문에 버렸는데\"… 세인트루이스가 노시환을 끝내 품지 못한 결정적 속사정",
+  "published_at": "2026-12-03T00:45:07.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "파이낸셜뉴스가 세인트루이스가 노시환을 끝내 영입하지 못한 속사정을 다뤘다. 한화 잔류가 확정된 뒤 나온 기사다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "세인트루이스가 노시환 못 품은 속사정"
+}

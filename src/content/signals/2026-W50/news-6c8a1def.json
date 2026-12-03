@@ -1,0 +1,23 @@
+{
+  "id": "news-6c8a1def",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "lg",
+  "teams": [
+    "lg",
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "Naver Blog",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUldMZnBOY3FCT0pfNFhkRXFTX2ZjanBsRVNIS3lnUW5OVTNJemVWSjEySWlUQ0N3aFlfNnhZb3dqVjd5eF9ZZFdRSk0wazE2WjRPdVN0RjNRNjRyUkZZd3ZFV3hDY3ZLMEpHaTNhd0doUW1XbE9LMGlCc2ptS0liVV9fQlRkVE5NUjNiOXJ2cFA2ek1B?oc=5",
+  "title": "‘김기태 감독이 끝까지 기대를 걸었던 거포 유망주’ LG에 이어 기아에서도 기회를 받은, LG 문선재(KBO)",
+  "published_at": "2026-12-02T21:40:01.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

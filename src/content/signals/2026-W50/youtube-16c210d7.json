@@ -1,0 +1,27 @@
+{
+  "id": "youtube-16c210d7",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "youtube",
+  "source_name": "던지고치고차기",
+  "url": "https://www.youtube.com/watch?v=OBBBtP51F_w",
+  "title": "다리에 타구 맞고도 삼진 두 개로 끝내버린 류현진 ㄷㄷㄷㄷ",
+  "published_at": "2026-12-02T23:22:03Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 41,
+    "likes": 0,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 38,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

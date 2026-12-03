@@ -1,0 +1,24 @@
+{
+  "id": "news-0536e711",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "ssg",
+  "teams": [
+    "ssg",
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "조선일보",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVXNPLUhwYlJONHJaNzRqaHNUMHBtZjJycVhHTWJ1cWZXbXQ1SmN6UDZmeG0wT1Nwcko1enlyTmY1VXZ2a3Y5NWcxdnJFNFphMFhrdnF1cTl5ZENCZEtVWmh1Z0IzbzE4SWE3R29xZHhxVXZieUZmdkQ5dktnbFNYUS1JRQ?oc=5",
+  "title": "\"선수 앞길 어떻게 막겠나\" 보류권 풀렸다! 타격왕 출신에 수비상 싹쓸이, 이적 가능할까",
+  "published_at": "2026-12-02T16:46:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 72,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

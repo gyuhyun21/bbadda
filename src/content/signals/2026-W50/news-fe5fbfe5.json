@@ -1,0 +1,24 @@
+{
+  "id": "news-fe5fbfe5",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yS05namhOcXppN01XbTJkNkZtQ0tad0lmZTRGTGN5elpCc0xKRTgtTDM3ZndDelYyMzduMkd5bkdfU1ZVSkhqbU0wd2lUNFRHYm5NanVrZXZ3Zk82aUxlN0pSQ05VUmszOXJtNUw1ckRWcWp5X0VjT1pqbldmZw?oc=5",
+  "title": "'와 4조316억' 광란의 러시도 외면, 구자욱 美 도전 사실상 끝났다…FA 시장, 드디어 움직이나",
+  "published_at": "2026-12-02T20:11:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 82,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

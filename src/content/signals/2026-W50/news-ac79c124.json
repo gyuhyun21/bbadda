@@ -1,0 +1,23 @@
+{
+  "id": "news-ac79c124",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "kt",
+  "teams": [
+    "kt",
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "중부일보",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYZm1JRTdUdXZzT3docU1wWDZCODhhRjN5V3BhN2oxS1RfRERXOHZpRHA2cjdCOHBwTV9fLWwwNFVHa2tyU2FtWURvRHRGSlJMQzVIZl8tVGF5SDlnR0RScVJGWXRqWE0wNHB1N2x4RQ?oc=5",
+  "title": "신중한 KT·거침없는 SSG, 상반된 스토브리그 속도",
+  "published_at": "2026-12-02T07:49:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 69,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

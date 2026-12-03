@@ -1,0 +1,24 @@
+{
+  "id": "news-c00da3e1",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "lg",
+  "teams": [
+    "lg",
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12TGowLXAyeVVLY1RiejhBT0dZUHAzU0s1SUlhMVFZTWR3UllQT3oydjl4Mjl2aEk0M2ZscXVyc0RldTJ2ZmRzRzcyQjFHUUpTanFPWWpjcGYtaW8?oc=5",
+  "title": "'최고투수' 된 '다승왕 듀오' 고영표-임찬규, \"절대 혼자 해낼 수 없는 상, 이보다 더 값진 상 없다\" [마르디 메크르디 프로야구대상]",
+  "published_at": "2026-12-02T09:14:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 70,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

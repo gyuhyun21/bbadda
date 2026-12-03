@@ -1,0 +1,32 @@
+{
+  "id": "news-cfa9c72c",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "뉴스1",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80cG1QanhVNkx2Z0lzRTB3Q0JDbndPYkFXc2lsMElkRXFZMVpRVTN6WDduSktTM25XNFhLMmhYV2VRc1BFa2MtanRQZ0lvaXFCb2xEZzd0dw?oc=5",
+  "title": "KIA 나성범, 야구 꿈나무 위해 1360만 원 기부…팬들과 함께한 나눔",
+  "published_at": "2026-12-03T01:02:09.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 83,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "MHN스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSFFVUk9NVndCLXpOc1RXTzFaVzQ3UXVVaDh4bFhlRXBGWldyUWZXSXhoZmdtdURfLWlZS1ZBSVpQall1MzFsN3Z6Y0QtYmhteWt4dWFQc0J3eW5sLUk2Zk40cw?oc=5"
+    },
+    {
+      "source_name": "굿모닝경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jb1hld1NiNnFhenRTbVNhaU5fa0tDLUFCVWZEd0NJMEdQNTFBSWxnS0pUV3duNXYwN2REZ1BBWWpVQTB5MC1ReWc3S3Jsd0tacnkxY0hCWHVhYzFDTnljZ3U0VGwyQUZnSVUxZw?oc=5"
+    }
+  ]
+}

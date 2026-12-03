@@ -1,0 +1,23 @@
+{
+  "id": "news-fd11c956",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "뉴시안",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XNmdFc2hBOTBCM2hCN2RXZW52YVBKdEVNX2lyZVl5UGtZNlIzWHNuSDlWRmE2alljOVVqRDNkcHFoM25FbDJ3TzMwWkpSTnQ0TEdEUnBJMTY3NFEtbDZabFRYNm5DcWpsNG90YQ?oc=5",
+  "title": "‘덤’ 취급받던 보상선수의 반란…KBO 역사 바꾼 이적생들",
+  "published_at": "2026-12-02T22:28:08.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

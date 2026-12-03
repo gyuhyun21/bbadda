@@ -1,0 +1,28 @@
+{
+  "id": "news-c876399a",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "매일경제",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9sYVJ3VnF3LUZpaXQyZjFiM2pzbWZmMERzZ0VMTHBEMkZfc19CRWt6bG1GOWJpZFBHdTRLRXFrajN1Tks0UGc?oc=5",
+  "title": "“가정+야구장에서 더 좋은 모습 보여드리겠다”…NC 송명기, 5일 결혼",
+  "published_at": "2026-12-02T07:41:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 69,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "일간스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xSXV1MXlGSjZxRzNvSzdQaHpzTzFudV9nd0FFUklSVEVHaEFLbmRuY3FkYmFTOUFnWS0tRTlQbFF1cEFDNTZ1RWMxLWRnN1paUjVNcXNjQWJjek0?oc=5"
+    }
+  ]
+}

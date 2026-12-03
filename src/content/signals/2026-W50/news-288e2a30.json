@@ -1,0 +1,34 @@
+{
+  "id": "news-288e2a30",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "hanwha",
+  "teams": [
+    "hanwha",
+    "ssg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "미주중앙일보",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaQjExSC10LUNkWTdFR0hIWmRsb2gwS3pCU0laRENfVlJCVnVuZHRJamZIM09oNVEwX2FtcEtSLUJXc0hNOGdxRzFGZnRDOFdObW13S0pCQU9PamktWHlKVWp3?oc=5",
+  "title": "\"노시환 빼고 계획한 적 한 번도 없다\" ML 불발은 아쉽지만…류지현 감독, 간판타자 잔류에 안도 \"내년에 더 큰 역할 해야\"",
+  "published_at": "2026-12-02T15:10:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 88,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XNFFBMUExUHNXNW45bkdmTmRGZU5zQlpDYkJBNUstdHFGYW1QZHh4S3JfbTMyVjU4SnV2Q3B6OS1rLVBqcUI1UjhPVmlEMGE4Wm5obm1RZEY5ZFJJNm1HSXUxbmpxZV9HSkZFaDRmQdIBb0FVX3lxTE5XNFFBMUExUHNXNW45bkdmTmRGZU5zQlpDYkJBNUstdHFGYW1QZHh4S3JfbTMyVjU4SnV2Q3B6OS1rLVBqcUI1UjhPVmlEMGE4Wm5obm1RZEY5ZFJJNm1HSXUxbmpxZV9HSkZFaDRmQQ?oc=5"
+    },
+    {
+      "source_name": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3hBSDM4SnJHekRGekVOc3NvQk9ZZExDbU9aQUVYR2NJblVhSVdpaXFEMm1XWXpCLThyR2s5OW9tTURwN19YR1J5UjVGSEYtQ0J3Umo1ZTE3cjMtVFl5SEkyN19PdFVIay1GSXRsSE5hMW5vS1VQN0U5a05yRTIzOE5GOGtyMy1ab1M0bldDVzNuSU52YUV30gGXAUFVX3lxTE1PeEFIMzhKckd6REZ6RU5zc29CT1lkTENtT1pBRVhHY0luVWFJV2lpcUQybVdZekItOHJHazk5b21NRHA3X1hHUnlSNUZIRi1DQndSajVlMTdyMy1UWXlISTI3X090VUhrLUZJdGxITmExbm9LVVA3RTlrTnJFMjM4TkY4a3IzLVpvUzRuV0NXM25JTnZhRXc?oc=5"
+    }
+  ]
+}

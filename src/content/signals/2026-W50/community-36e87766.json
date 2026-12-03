@@ -1,0 +1,24 @@
+{
+  "id": "community-36e87766",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 무브릿",
+  "url": "https://good.richforyou.com/914",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/4kmPUl5OAgD",
+  "title": "고우석 야구선수 슈돌 출연",
+  "published_at": "2026-12-02T21:37:05.000+09:00",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

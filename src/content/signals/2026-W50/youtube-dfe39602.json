@@ -1,0 +1,26 @@
+{
+  "id": "youtube-dfe39602",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "youtube",
+  "source_name": "야축 줍줍",
+  "url": "https://www.youtube.com/watch?v=ZIjOl031Svk",
+  "title": "근거없는 자신감 폭발 #야구 #두산베어스",
+  "published_at": "2026-12-02T15:52:37Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 5,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

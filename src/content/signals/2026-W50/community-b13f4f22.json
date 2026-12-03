@@ -1,0 +1,24 @@
+{
+  "id": "community-b13f4f22",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "community",
+  "source_name": "블로그 콩쑤니의 문화이야기",
+  "url": "https://beansooni.com/570",
+  "image": "https://search4.kakaocdn.net/argon/130x130_85_c/KINRknzBH8a",
+  "title": "[야구 정보] 프로야구 보류선수 명단 발표! 보류선수의 의미, 외국인 선수 보류 기준 등 보기",
+  "published_at": "2026-12-02T21:41:09.000+09:00",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

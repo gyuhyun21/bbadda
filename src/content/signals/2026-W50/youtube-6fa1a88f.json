@@ -1,0 +1,26 @@
+{
+  "id": "youtube-6fa1a88f",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "youtube",
+  "source_name": "꿀반장TV",
+  "url": "https://www.youtube.com/watch?v=83WIQolAGIk",
+  "title": "보류명단 남은 시라카와 진심ㄷㄷ #시라카와 #기아타이거즈 #아시아쿼터",
+  "published_at": "2026-12-03T00:40:03Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 2612,
+    "likes": 70,
+    "comments": 3
+  },
+  "scores": {
+    "hot": 61,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

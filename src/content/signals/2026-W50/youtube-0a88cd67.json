@@ -1,0 +1,27 @@
+{
+  "id": "youtube-0a88cd67",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "SSG랜더스",
+  "url": "https://www.youtube.com/watch?v=605hqTFAfhQ",
+  "title": "Boom🧨 랜더스의 새로운 파워 히터 WELCOME 리스 하인즈",
+  "published_at": "2026-12-02T09:00:06Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 56692,
+    "likes": 1087,
+    "comments": 166
+  },
+  "scores": {
+    "hot": 71,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

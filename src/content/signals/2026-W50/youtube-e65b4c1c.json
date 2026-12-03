@@ -1,0 +1,44 @@
+{
+  "id": "youtube-e65b4c1c",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "youtube",
+  "source_name": "spotube_kbo",
+  "url": "https://www.youtube.com/watch?v=WTVToEm3xZE",
+  "title": "호주 국대 좌완 KT 왔다! 루이스 소프 총액 20만 달러 #루이스소프 #KT위즈 #아시아쿼터 #KBO #프로야구 #야구 #shorts",
+  "published_at": "2026-12-03T02:06:02Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 18,
+    "likes": 0,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 14,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JQTV2c2ZLM05FM2Z6Si0zTUx4dzVLSjVzTklRXzl4TVBBTXpGLVh6bklFVzBfdFJWTnlESFMtQjFTZlFMbEpnVi1ZU3RoTWx5LWZ6ZjV2alVpcjdRUnlJX9IBYEFVX3lxTE5JQTV2c2ZLM05FM2Z6Si0zTUx4dzVLSjVzTklRXzl4TVBBTXpGLVh6bklFVzBfdFJWTnlESFMtQjFTZlFMbEpnVi1ZU3RoTWx5LWZ6ZjV2alVpcjdRUnlJXw?oc=5"
+    },
+    {
+      "source_name": "기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvUXlCQzd4N01LSWVsY3JjTTVRWW02TGk4aU5Bc2lWNU1Hdm5EMGVuemtSc0Z1Sy1scUk2SUNrdlVncmc2Qm04Q0tscEtvOTVNejBtdldCMWR6X1R1dU0zOEdPbXFtaDVtSUxFcmtIbw?oc=5"
+    },
+    {
+      "source_name": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIdHkwMXQ1cVhISDNMRjJLbVZYWGkwYmliVVA5eUlLTU9UZWU2SG9LamFCWm5QdEM3Ym1yN0xFclB1RGltenJDcDZJRjRPUTNrdzhveW1ic0wtQVJj?oc=5"
+    },
+    {
+      "source_name": "천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fTEwwVEJHV1BZaVNlSWJKZjB0T293ZVNzbEc2b2RhQmIyZFVEOVVlUmlWRHVJRjMtSDhVbUVxcERKNFFKMExHVjdSVXVJSVJHdDNKeEJ1SXY3SnpHaXptVWxScnNCM1lybHc?oc=5"
+    }
+  ]
+}

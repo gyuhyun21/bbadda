@@ -1,0 +1,23 @@
+{
+  "id": "community-1111bfe8",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 냉철한뉴스",
+  "url": "https://news.10tropicalplant.com/255",
+  "image": "https://search3.kakaocdn.net/argon/130x130_85_c/9Opvv6M0UH1",
+  "title": "[고우석 야구선수] '슈돌' 28세 최연소 아빠 등판…LG 마무리 복귀·미국 3년 14개 팀 총정리",
+  "published_at": "2026-12-02T22:04:41.000+09:00",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 70
+  },
+  "sentiment": "positive"
+}

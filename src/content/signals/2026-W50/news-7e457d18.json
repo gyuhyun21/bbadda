@@ -1,0 +1,22 @@
+{
+  "id": "news-7e457d18",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "매일신문",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GZGtTeHBzbzVNckVOcnBQY3JTSjREdFVoVkppTXFMdFotc0xNc3hNOE5iVDBBRm1tV2VQZ3J1MlBOM0RFUHNpMEJ5UVo3aEpnd3IwZm9OazJmNXBwRTVrX2Zn?oc=5",
+  "title": "구자욱 삼성에 남나, 떠나나…재계약 `협상 교착설` 파다",
+  "published_at": "2026-12-02T21:30:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

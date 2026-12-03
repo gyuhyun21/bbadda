@@ -1,0 +1,24 @@
+{
+  "id": "news-e005c987",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "kia",
+  "teams": [
+    "kia",
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "연합뉴스TV",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0U09nLTlabWoySGlUam9SSVZxZWcxckVZZ3dycUZhdHF6aWR2X2JHRkFYV3NlNGx2blpCVHZvSzBYNW54TXMxTGQyVnVpaWExNzNLWjZsdll1VGJvQ2FFUnJweUI0bk0?oc=5",
+  "title": "김도영 \"예능 대신 훈련\"·곽빈 \"새 구종 연마\"…뜨거운 남자들의 겨울나기",
+  "published_at": "2026-12-03T00:19:00.000Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

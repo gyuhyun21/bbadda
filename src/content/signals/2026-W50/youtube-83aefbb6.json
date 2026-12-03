@@ -1,0 +1,26 @@
+{
+  "id": "youtube-83aefbb6",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "source_name": "다태자(다시 태어나도 자이언츠)",
+  "url": "https://www.youtube.com/watch?v=mnhmlhe_03k",
+  "title": "전준우 영구결번, 다들 어떻게 생각하세요? / 롯데자이언츠 다태자",
+  "published_at": "2026-12-02T19:44:32Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 53,
+    "likes": 2,
+    "comments": 6
+  },
+  "scores": {
+    "hot": 60,
+    "relevance": 50
+  },
+  "sentiment": "neutral"
+}

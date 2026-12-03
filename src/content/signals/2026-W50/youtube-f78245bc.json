@@ -1,0 +1,26 @@
+{
+  "id": "youtube-f78245bc",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "TBC뉴스",
+  "url": "https://www.youtube.com/watch?v=4-zYGBi66mQ",
+  "title": "한국시리즈 삼성라이온즈 속옷 사건의 전말...🤔",
+  "published_at": "2026-12-03T02:00:33Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 963,
+    "likes": 9,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 41,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}

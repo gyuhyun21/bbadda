@@ -1,0 +1,26 @@
+{
+  "id": "youtube-9572b8f1",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "youtube",
+  "source_name": "이과장의 스포츠",
+  "url": "https://www.youtube.com/watch?v=bNpIxg-o1ns",
+  "title": "FA 구자욱 거처를 서울로 옮겨? 삼성라이온즈팬들 심란하다",
+  "published_at": "2026-12-03T00:59:39Z",
+  "collected_at": "2026-12-03T02:58:06.832Z",
+  "summary_ko": "",
+  "metrics": {
+    "views": 224,
+    "likes": 0,
+    "comments": 0
+  },
+  "scores": {
+    "hot": 27,
+    "relevance": 70
+  },
+  "sentiment": "neutral"
+}
