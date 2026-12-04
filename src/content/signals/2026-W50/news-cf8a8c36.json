@@ -1,0 +1,25 @@
+{
+  "id": "news-cf8a8c36",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/03/2026120315310394390",
+  "title": "구자욱 도장 쾅! 이제 '모두의 원태인' 영입전 '활활'→최소 4개 구단 참전",
+  "published_at": "2026-12-04T04:23:48.000Z",
+  "collected_at": "2026-12-04T14:49:53.761Z",
+  "summary_ko": "구자욱 계약이 끝나면서 FA 원태인 영입전이 달아오르고 있다고 머니투데이가 전했다. 최소 4개 구단이 뛰어든 것으로 알려졌다.",
+  "metrics": {},
+  "scores": {
+    "hot": 72,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "원태인 영입전, 4개 구단 참전",
+  "hook_ko": "구자욱 다음은 원태인,\n최소 4구단 참전"
+}

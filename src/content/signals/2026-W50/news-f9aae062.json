@@ -1,0 +1,23 @@
+{
+  "id": "news-f9aae062",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠동아",
+  "url": "https://sports.donga.com/sports/article/all/20261204/135147073/1",
+  "title": "‘4명에 401억 원 투자’ 2026년 겨울, KBO리그의 주인공은 SSG 랜더스",
+  "published_at": "2026-12-04T12:28:21.000Z",
+  "collected_at": "2026-12-04T14:49:53.761Z",
+  "summary_ko": "SSG가 이번 겨울 4명에게 401억 원을 투자했다고 스포츠동아가 정리했다. 구자욱 영입을 포함한 큰 지출이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 83,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "SSG, 겨울 4명에 401억 투자"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "news-e9254e82",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204081100007",
+  "title": "'우승 주장' 구자욱 떠나보낸 삼성…\"전력 구상에 없던 일\"",
+  "published_at": "2026-12-04T02:53:54.000Z",
+  "collected_at": "2026-12-04T14:49:53.761Z",
+  "summary_ko": "구자욱이 SSG로 떠난 데 대해 삼성은 전력 구상에 없던 일이라고 연합뉴스가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 88,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1idzNESEl0aGZ3Y0FibzBRcHZqckp3TFR4VzRHTU9LdlVfd3pRMkdxZDdMekJKamdwMGpDVURJZjNnNkZUVkp3NWVWTC1oZl9MVUQ2ODY5cld0bkVmMDBXOERxYnlydW1tVTRHNG42RDhNQQ?oc=5"
+    }
+  ],
+  "brief_ko": "삼성, 구자욱 이탈은 구상 밖"
+}

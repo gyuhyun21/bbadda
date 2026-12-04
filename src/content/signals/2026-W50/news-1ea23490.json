@@ -1,0 +1,23 @@
+{
+  "id": "news-1ea23490",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://mydaily.co.kr/page/view/2026120411074838953",
+  "title": "로드리게스·비슬리 '한 번 더?' 재계약 가능성 유력…레이예스 붙잡은 롯데, 결정의 시간은 언제쯤",
+  "published_at": "2026-12-04T02:09:33.000Z",
+  "collected_at": "2026-12-04T14:49:53.761Z",
+  "summary_ko": "롯데가 외국인 투수 로드리게스·비슬리와 재계약할 가능성이 크다고 마이데일리가 보도했다. 결정 시점은 아직 알려지지 않았다.",
+  "metrics": {},
+  "scores": {
+    "hot": 79,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "로드리게스·비슬리 재계약 유력"
+}
