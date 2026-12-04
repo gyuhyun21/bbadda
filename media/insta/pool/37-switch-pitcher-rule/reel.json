@@ -1,0 +1,106 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 37,
+    "series": "야구 고수",
+    "ep": 14,
+    "facts": "센세 확인 2026-12-05(기사 2곳 이상, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 12,
+      "credit": "MLB",
+      "yt": "ut0xK9gBSIw",
+      "say": "a1.mp3",
+      "text": "이천십육년 시범경기 구회, 양손으로 던지는 벤디트가 양쪽 타석에 서는 리처드슨을 만났어. 투수가 손을 바꾸니까 타자도 타석을 바꿨어.",
+      "kick": "야구 고수 #14",
+      "head": "손 바꾸면<br>타석도 <b>바꾼다</b>",
+      "sub": "스위치 투수 vs 스위치 타자",
+      "note": "출처: MLB.com · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "또?",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "YES Network",
+      "yt": "XE4arxMx_W8",
+      "say": "a2.mp3",
+      "text": "벤디트 글러브는 양손 모두에 맞게 만든 특수 글러브야. 던지는 손을 바꾸면 글러브도 반대손으로 옮겨 가.",
+      "kick": "특수 글러브",
+      "head": "글러브 하나로<br><b>양손</b>",
+      "sub": "양손잡이 투수 팻 벤디트",
+      "note": "출처: MLB.com·Wikipedia · 영상: YES Network",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "척",
+          "style": "sfx"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "LaHellya",
+      "yt": "kb_isuCEso8",
+      "say": "a3.mp3",
+      "text": "이천팔년 마이너리그에선 둘이 서로 따라 바꾸느라 몇 분이나 경기가 멈췄고, 결국 타자가 오른쪽에서 삼진으로 물러났어.",
+      "kick": "2008년 소동",
+      "head": "몇 분 동안<br><b>실랑이</b>",
+      "sub": "2008년 소동 · 영상은 양팔 투구",
+      "note": "출처: MiLB.com·Wikipedia · 영상: LaHellya",
+      "fx": [
+        {
+          "at": 1.5,
+          "text": "또 바꿔?",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "채널A 뉴스",
+      "yt": "YCeTiSWvcwM",
+      "say": "a4.mp3",
+      "text": "그래서 규칙이 생겼어. 투수가 먼저 던질 손을 정하면, 타자가 그다음에 서는 쪽을 골라. 케이비오도 이천십오년에 비슷한 규정을 만들었어.",
+      "kick": "새 규칙",
+      "head": "투수가<br><b>먼저</b>",
+      "sub": "투수가 먼저 정하고, 타자가 고른다",
+      "note": "출처: 노컷뉴스·Wikipedia · 영상: 채널A 뉴스",
+      "fx": [
+        {
+          "at": 2.5,
+          "text": "먼저",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "양손 투수<br><b>상대해 볼래</b>?",
+    "cta": "야구 규칙 좋아하는 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 규칙 좋아하는 친구한테 보내 줘."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 36,
+    "series": "그날의 야구",
+    "ep": 18,
+    "facts": "센세 확인 2026-12-05(기사 2곳 이상, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 12.5,
+      "credit": "MLB",
+      "yt": "UEEOZpdp9bo",
+      "say": "a1.mp3",
+      "text": "이천십일년 월드시리즈 육차전 구회 말, 텍사스가 칠 대 오로 이기던 투 아웃. 우승까지 스트라이크 하나 남았는데, 프리즈가 우익수 머리 위로 때려서 칠 대 칠 동점!",
+      "kick": "그날의 야구 #18",
+      "head": "우승까지<br><b>공 하나</b>",
+      "sub": "2011 WS 6차전 9회 말, 7:5",
+      "note": "출처: SABR·MLB.com · 영상: MLB",
+      "fx": [
+        {
+          "at": 6.0,
+          "text": "동점",
+          "style": "stamp"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "MLB Extras",
+      "yt": "0Fc_rlYBevA",
+      "say": "a2.mp3",
+      "text": "십회엔 해밀턴이 투런을 쳐서 텍사스가 또 앞서 갔어. 그런데 이번에도 마지막 스트라이크에서, 버크먼이 적시타로 구 대 구.",
+      "kick": "또 한 번",
+      "head": "마지막<br><b>스트라이크</b>",
+      "sub": "10회 말 버크먼 적시타, 9:9",
+      "note": "출처: SABR·MLB.com · 영상: MLB Extras",
+      "fx": [
+        {
+          "at": 0.8,
+          "text": "또?",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "MLB",
+      "yt": "PZVCrKcOl78",
+      "say": "a3.mp3",
+      "text": "십일회 말, 프리즈가 풀카운트에서 중앙 담장을 넘겼어. 십 대 구 끝내기.",
+      "kick": "풀카운트",
+      "head": "11회 말<br><b>끝내기</b>",
+      "sub": "프리즈 끝내기 홈런, 10:9",
+      "note": "출처: SABR·MLB.com · 영상: MLB",
+      "fx": [
+        {
+          "at": 2.0,
+          "text": "와!",
+          "style": "sfx"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "KMOV St. Louis",
+      "yt": "ng0lcJz18Ic",
+      "say": "a4.mp3",
+      "text": "프리즈는 세인트루이스에서 자라서 어릴 때부터 카디널스 팬이었어. 칠차전까지 이기고 월드시리즈 엠브이피를 탔지.",
+      "kick": "동네 소년",
+      "head": "고향 팀 팬이<br><b>MVP</b>",
+      "sub": "세인트루이스 출신, WS MVP",
+      "note": "출처: SABR·Fox Sports · 영상: KMOV St. Louis",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "MVP",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "이보다 <b>미친</b><br>경기 있어?",
+    "cta": "야구 역사 좋아하는 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 역사 좋아하는 친구한테 보내 줘."
+  }
+}
