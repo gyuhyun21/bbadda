@@ -2,10 +2,70 @@
   "date": "2026-12-04",
   "account": {
     "username": "bbadda_officials",
-    "followers": 31,
-    "media": 183
+    "followers": 32,
+    "media": 186
   },
   "posts": [
+    {
+      "id": "18198346198398257",
+      "ts": "2026-12-04T08:23:58+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DghREzvz5Va/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 공이 빠져 2루까지 갔는데 아웃, 월드시리즈를 뒤흔든 주자 레인",
+      "m": {
+        "views": 134,
+        "reach": 126,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 6215,
+        "ig_reels_video_view_total_time": 770763
+      },
+      "err": null
+    },
+    {
+      "id": "17926921962451033",
+      "ts": "2026-12-04T04:45:35+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dgg4GAxhTtS/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 지고 있던 9회말, 홈런 한 방으로 월드시리즈가 끝났어요",
+      "m": {
+        "views": 134,
+        "reach": 126,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 4029,
+        "ig_reels_video_view_total_time": 507764
+      },
+      "err": null
+    },
+    {
+      "id": "18233594119336728",
+      "ts": "2026-12-03T22:32:07+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DggNVa5hL6P/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 구자욱 308억, 하루로 나누면 약 1,055만 원이에요",
+      "m": {
+        "views": 239,
+        "reach": 187,
+        "saved": 0,
+        "shares": 2,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 10713,
+        "ig_reels_video_view_total_time": 2024884
+      },
+      "err": null
+    },
     {
       "id": "17901523107610847",
       "ts": "2026-12-02T22:32:18+0000",
@@ -16,13 +76,13 @@
       "comments": 0,
       "first": "⚾ 외국인 5명 합쳐 39만5천 달러, KBO 새 외국인 1명 상한은 1",
       "m": {
-        "views": 139,
-        "reach": 126,
+        "views": 140,
+        "reach": 127,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 5455,
-        "ig_reels_video_view_total_time": 687435
+        "ig_reels_avg_watch_time": 5453,
+        "ig_reels_video_view_total_time": 692568
       },
       "err": null
     },
@@ -76,13 +136,13 @@
       "comments": 0,
       "first": "⚾ 11년 307억, 노시환은 결국 한화에 남아요",
       "m": {
-        "views": 124,
-        "reach": 111,
+        "views": 125,
+        "reach": 112,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 4080,
-        "ig_reels_video_view_total_time": 456973
+        "ig_reels_avg_watch_time": 4186,
+        "ig_reels_video_view_total_time": 473022
       },
       "err": null
     },
@@ -192,13 +252,13 @@
       "comments": 0,
       "first": "⚾ NPB 25승 투수가 15만 달러, 아시아쿼터 상한보다 5만 달러 싸",
       "m": {
-        "views": 148,
-        "reach": 132,
+        "views": 149,
+        "reach": 133,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "ig_reels_avg_watch_time": 4812,
-        "ig_reels_video_view_total_time": 644808
+        "ig_reels_avg_watch_time": 4786,
+        "ig_reels_video_view_total_time": 646244
       },
       "err": null
     },
@@ -464,13 +524,13 @@
       "comments": 0,
       "first": "⚾ 우승 반지가 7개인 선수, 한때는 공사장에서 일당을 받았어요",
       "m": {
-        "views": 209,
-        "reach": 195,
+        "views": 210,
+        "reach": 196,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 8808,
-        "ig_reels_video_view_total_time": 1682455
+        "ig_reels_avg_watch_time": 8774,
+        "ig_reels_video_view_total_time": 1684793
       },
       "err": null
     },
@@ -542,13 +602,13 @@
       "comments": 0,
       "first": "⚾ 역사상 가장 유명한 빠던, 그 전에 53분짜리 이닝이 있었어요",
       "m": {
-        "views": 83322,
-        "reach": 75483,
+        "views": 83414,
+        "reach": 75562,
         "saved": 13,
         "shares": 2,
         "total_interactions": 87,
-        "ig_reels_avg_watch_time": 14165,
-        "ig_reels_video_view_total_time": 1054053306
+        "ig_reels_avg_watch_time": 14163,
+        "ig_reels_video_view_total_time": 1055023964
       },
       "err": null
     },
@@ -642,13 +702,13 @@
       "comments": 0,
       "first": "⚾ 우승은 12년 만인데, 대구 이 길은 20년 만에 열려요",
       "m": {
-        "views": 126,
-        "reach": 116,
+        "views": 127,
+        "reach": 117,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "ig_reels_avg_watch_time": 5539,
-        "ig_reels_video_view_total_time": 642581
+        "ig_reels_avg_watch_time": 5499,
+        "ig_reels_video_view_total_time": 643437
       },
       "err": null
     },
@@ -727,64 +787,6 @@
         "total_interactions": 4,
         "ig_reels_avg_watch_time": 8508,
         "ig_reels_video_view_total_time": 1233668
-      },
-      "err": null
-    },
-    {
-      "id": "17967905091239184",
-      "ts": "2026-11-22T15:04:36+0000",
-      "type": "CAROUSEL_ALBUM",
-      "product": "FEED",
-      "url": "https://www.instagram.com/p/DgDFb1-Ixtp/",
-      "likes": 0,
-      "comments": 0,
-      "first": "🌙 와이스 대신 154km, 한화가 고른 빅리거",
-      "m": {
-        "views": 16,
-        "reach": 4,
-        "saved": 0,
-        "shares": 0,
-        "total_interactions": 0
-      },
-      "err": null
-    },
-    {
-      "id": "17904929502606698",
-      "ts": "2026-11-22T13:57:49+0000",
-      "type": "VIDEO",
-      "product": "REELS",
-      "url": "https://www.instagram.com/reel/DgC9vzTldEV/",
-      "likes": 3,
-      "comments": 0,
-      "first": "⚾ FA 시장 열린 지 6일 만에, 이 팀은 벌써 장을 다 봤어요",
-      "m": {
-        "views": 146,
-        "reach": 128,
-        "saved": 0,
-        "shares": 0,
-        "total_interactions": 3,
-        "ig_reels_avg_watch_time": 8415,
-        "ig_reels_video_view_total_time": 1085550
-      },
-      "err": null
-    },
-    {
-      "id": "17980948782160311",
-      "ts": "2026-11-22T11:52:58+0000",
-      "type": "VIDEO",
-      "product": "REELS",
-      "url": "https://www.instagram.com/reel/DgCvdBlgYYt/",
-      "likes": 1,
-      "comments": 0,
-      "first": "⚾ 친 공에 맞은 주자가 아웃이 되는 이유가 있어요",
-      "m": {
-        "views": 157,
-        "reach": 147,
-        "saved": 0,
-        "shares": 0,
-        "total_interactions": 1,
-        "ig_reels_avg_watch_time": 6352,
-        "ig_reels_video_view_total_time": 946455
       },
       "err": null
     }
