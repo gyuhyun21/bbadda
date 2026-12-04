@@ -1,0 +1,29 @@
+{
+  "id": "news-99fa08ff",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "스타뉴스",
+  "url": "https://www.starnewskorea.com/sports/2026/12/04/2026120313290279686",
+  "title": "\"선수들 야구만 집중하도록, 리더십 있어 잘할 것\" 양현종이 '신임 선수협회장' 박해민에게 [청담동 현장]",
+  "published_at": "2026-12-03T22:17:00.000Z",
+  "collected_at": "2026-12-04T14:49:53.761Z",
+  "summary_ko": "신임 선수협회장 박해민에게 양현종이 리더십이 있어 잘할 것이라며 응원을 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 70,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lU203Nm0yUFB2Y1lkdmsxU1hjRzlsQlBuNTNubkZpMVVfcmdYRzdGSmVwR25XOXpVRjBVUTYtUDRhTlpiVnNVTnU5YzRVVzdfdmQzalJTZ21xbElXbGpWYS1qVUtGMThXbGh2N0wxTdIBb0FVX3lxTE5lU203Nm0yUFB2Y1lkdmsxU1hjRzlsQlBuNTNubkZpMVVfcmdYRzdGSmVwR25XOXpVRjBVUTYtUDRhTlpiVnNVTnU5YzRVVzdfdmQzalJTZ21xbElXbGpWYS1qVUtGMThXbGh2N0wxTQ?oc=5"
+    }
+  ],
+  "brief_ko": "양현종, 신임 박해민 회장 응원"
+}

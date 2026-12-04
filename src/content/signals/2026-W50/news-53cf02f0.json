@@ -1,0 +1,23 @@
+{
+  "id": "news-53cf02f0",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "www.xportsnews.com",
+  "url": "https://www.xportsnews.com/article/2226126",
+  "title": "구자욱 떠났는데 페덱까지? NPB 구단이 33억 제안 → 삼성과 이별 점점 현실로",
+  "published_at": "2026-12-04T10:01:58.000Z",
+  "collected_at": "2026-12-04T14:49:53.761Z",
+  "summary_ko": "삼성 외국인 투수 페덱에게 일본 구단이 33억 원을 제안했다는 보도가 나왔다. 구자욱 이적에 이어 삼성과 이별할 가능성이 거론된다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "삼성 페덱, NPB 33억 제안설"
+}

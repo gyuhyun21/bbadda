@@ -1,0 +1,30 @@
+{
+  "id": "news-a9ac2b66",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "스포츠경향",
+  "url": "https://sports.khan.co.kr/article/202612041035003/amp",
+  "title": "[오피셜] 힐리어드-대니엘, 내년에도 KT에서 뛴다···각각 150만달러, 120만달러 재계약",
+  "published_at": "2026-12-04T01:35:00.000Z",
+  "collected_at": "2026-12-04T14:49:53.761Z",
+  "summary_ko": "KT가 외국인 타자 힐리어드(150만 달러)와 투수 대니엘(120만 달러)의 재계약을 공식 발표했다. 두 선수 모두 내년에도 KT에서 뛴다.",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "미디어펜",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iTWhtTmFhYlVxX1E5ek15cWFSMFBiWmVWZUJqSGpiazBsTF9pSG55RlBvdlZNRmp5Tnl0Yno5NzRNa1drbkNEOWtUNzBUUm9EcFNvTNIBWEFVX3lxTE9rNGREd0hzNm51ZF9MbDNtcmRGY2RxNXR4ZkFCTTNwclVXLXlDeU1NVmxFSk9kYzhJeW9EV0Y1V3RzR2hkTjBiNGhkNFp6MjJLZm50ZGdqSDY?oc=5"
+    }
+  ],
+  "brief_ko": "힐리어드·대니엘 KT 재계약"
+}

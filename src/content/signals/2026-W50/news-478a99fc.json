@@ -1,0 +1,23 @@
+{
+  "id": "news-478a99fc",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/amp/sports/2026/12/04/2026120413114861203",
+  "title": "'송진우 210승' 도전 선언! 대투수의 자신감 \"내년 달성 가능, 다만...\"",
+  "published_at": "2026-12-04T04:25:49.000Z",
+  "collected_at": "2026-12-04T14:49:53.761Z",
+  "summary_ko": "KIA 양현종이 내년에 송진우의 210승 기록에 도전하겠다고 밝혔다. 달성할 수 있다고 자신했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 72,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "양현종, 210승 도전 선언"
+}

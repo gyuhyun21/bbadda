@@ -1,0 +1,23 @@
+{
+  "id": "news-2bb50dbc",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "뉴스1",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBZFRkeVFBSGlYTlhkMDRTZmg3dG00SVFKZnZZZGx3dUVDN3ZPUTY1S1JJUkR2N3JUVlNJYnNqRG5TVWw5cXdhQkV5ZGNYUXhyYVhYMVEyLWVSNTAwWU5V?oc=5",
+  "title": "롯데온, 자이언츠샵서 '역대 최다 안타' 레이예스 기념품 출시",
+  "published_at": "2026-12-03T21:00:00.000Z",
+  "collected_at": "2026-12-04T14:49:53.761Z",
+  "summary_ko": "롯데온이 자이언츠샵에서 KBO 역대 최다 안타 기록을 세운 레이예스 기념 상품을 내놓았다.",
+  "metrics": {},
+  "scores": {
+    "hot": 62,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "레이예스 안타 기록 기념 상품"
+}

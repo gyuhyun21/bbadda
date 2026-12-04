@@ -1,0 +1,24 @@
+{
+  "id": "news-298496b1",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/03/202612031301779020O",
+  "title": "FA 계약은 아직인데...정수빈,KBO 페어플레이상 수상 \"모범적 태도로 귀감, 리그 긍정적 이미지 제고\" [공식발표]",
+  "published_at": "2026-12-04T05:24:57.000Z",
+  "collected_at": "2026-12-04T14:49:53.761Z",
+  "summary_ko": "두산 정수빈이 KBO 페어플레이상을 받았다. 아직 FA 계약은 하지 않은 상태에서 받은 상이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 73,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "정수빈, KBO 페어플레이상"
+}

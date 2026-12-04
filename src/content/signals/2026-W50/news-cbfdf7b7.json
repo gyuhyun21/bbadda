@@ -1,0 +1,29 @@
+{
+  "id": "news-cbfdf7b7",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "미주중앙일보",
+  "url": "https://www.koreadaily.com/article/20261203164044570",
+  "title": "‘환상적인 샐러리캡 관리’ SSG, 구자욱 308억 계약에도 박성한 재계약 자신있다 “재정적 여력 사전 반영”",
+  "published_at": "2026-12-04T00:40:00.000Z",
+  "collected_at": "2026-12-04T14:49:53.761Z",
+  "summary_ko": "SSG가 구자욱을 영입하고도 박성한 재계약에 자신감을 보였다고 미주중앙일보가 전했다. 재정 여력을 미리 반영했다는 설명이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XVnZKNDFrRGZ4dFpfbVVqaGxMV0ZhUWNlRGtQVFAwQkVHbjVranBHeG1MY2NrcHFWbmpmQ2p6NHZRN2xNV2lLQWlSOWFqbXlmRzRyb2QzR0hCY1JiaGpReFc0NVhoNC05OFHSAW9BVV95cUxPMHMxQi1EeDFCTGR0MGc5MFZvRlY1OUo4T1dqRUNTRDhadHFhYi0xU1RiWmk5d2pSRTJjMXhya3pnMVlfUldzX0F5WG82OGI4ejh4SGFTNmdPMjNyckg3dUMwUWhNNkVkTXV2a05zZ2s?oc=5"
+    }
+  ],
+  "brief_ko": "SSG, 박성한 재계약 자신"
+}

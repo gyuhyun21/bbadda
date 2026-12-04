@@ -1,0 +1,27 @@
+{
+  "id": "instagram-d2f8a0c9",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @hanwhaeagles_soori",
+  "url": "https://www.instagram.com/p/DghdPmoIFld/",
+  "title": "한화 이글스 공식 인스타그램: 독수리한마당 최대 충격🚨",
+  "published_at": "2026-12-04T10:09:47+0000",
+  "collected_at": "2026-12-04T14:49:53.761Z",
+  "summary_ko": "한화 이글스가 공식 인스타그램에 독수리한마당 소식을 올렸다.",
+  "metrics": {
+    "likes": 9487,
+    "comments": 65
+  },
+  "scores": {
+    "hot": 66,
+    "relevance": 50
+  },
+  "sentiment": "negative",
+  "brief_ko": "한화, 독수리한마당 소식"
+}

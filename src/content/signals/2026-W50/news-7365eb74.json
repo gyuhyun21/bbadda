@@ -1,0 +1,30 @@
+{
+  "id": "news-7365eb74",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "doosan",
+  "teams": [
+    "doosan",
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/amp/sports/2026/12/04/202612040047772687O",
+  "title": "‘구자욱 놓쳤는데’ 두산 왜 FA 시장 잔류 선언했나, 플랜B 전격 가동→LG 출루머신 노린다 “줄곧 관심 가졌던 선수”",
+  "published_at": "2026-12-03T21:42:00.000Z",
+  "collected_at": "2026-12-04T14:49:53.761Z",
+  "summary_ko": "구자욱을 놓친 두산이 FA 시장에서 계속 움직인다는 보도가 나왔다. LG 홍창기를 오래 눈여겨본 것으로 알려졌다.",
+  "metrics": {},
+  "scores": {
+    "hot": 94,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DVUo0LXVVb0dBR3ludGs2Y0ZoMHdnWHlHVHJVMmRmb3VvQmZxT29DNDlWYnFVc2tjcXk1cGFjTDBpTXQ2Vkg5ZG1hRTRPUWZNbVpLMFJR?oc=5"
+    }
+  ],
+  "brief_ko": "두산, 홍창기에 관심 보도"
+}
