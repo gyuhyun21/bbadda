@@ -1,0 +1,24 @@
+{
+  "id": "news-915b1e8d",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "데일리안",
+  "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVFNsNkRvMUVKRDFWa3pvc0d2MkQ4UXI5UmVqWE12bG1EYUdHMFdYNlFNeEhFYzUtY05GcDFWNllzQ29jQlpTbzA5XzczUFZTOWFZSDlDMTVoZm9mTGNwb2NRTzdjWGZ2Y3dUYUZ5TGtaSWVEU0hhTkZ6dm1hdENTMTNSb2JIMERwVEtoWnpCSnY4R0JtYU56bXpnYlk2eXNQbUt4andSMERBdUpqcUt2aWxsNVc5MXV6SkR2VE1sYmV4VUR1OE9KRjFRbGNrZXVHeWZDY1B1aEhzQUktY2txck5rUzZycGxZWVVZYjJObGdFWUVpSUZ1MG45WlllaFNrZ3JQaFJwMlJ6b1dybkE?oc=5",
+  "title": "‘09김선우’가 마지막, 개막전 선발 원하는 곽빈…변수는 수아레즈?",
+  "published_at": "2026-12-04T23:18:00.000Z",
+  "collected_at": "2026-12-05T14:50:09.726Z",
+  "summary_ko": "데일리안은 곽빈이 개막전 선발을 원하고 있으며, 변수로 수아레스를 꼽았다.",
+  "metrics": {},
+  "scores": {
+    "hot": 62,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "곽빈, 개막전 선발 욕심"
+}

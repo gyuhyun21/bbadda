@@ -1,0 +1,29 @@
+{
+  "id": "news-2ff59e4b",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/05/202612050712779913O",
+  "title": "'FA 포기인가' LG가 이렇게 조용한 때가 있었나…홍창기-박동원, 이별 준비하고 있는 걸까",
+  "published_at": "2026-12-04T22:42:00.000Z",
+  "collected_at": "2026-12-05T14:50:09.726Z",
+  "summary_ko": "머니투데이는 LG가 이번 FA 시장에서 조용하다며 홍창기·박동원과의 협상 상황을 짚었다.",
+  "metrics": {},
+  "scores": {
+    "hot": 70,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tSFphN2lRWV9ZcDhieFM0dlFvbXRKbkZKZ0hITkljQVo4QkJua25rR1pkbGs3N0NhbXpsOUQ2Xzd2WXB3c1VaaEpySjJ3SkRHUlRyMVpR?oc=5"
+    }
+  ],
+  "brief_ko": "조용한 FA 시장, 홍창기·박동원 거취"
+}

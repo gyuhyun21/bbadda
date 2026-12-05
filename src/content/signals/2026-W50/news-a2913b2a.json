@@ -1,0 +1,33 @@
+{
+  "id": "news-a2913b2a",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "스타뉴스",
+  "url": "https://www.starnewskorea.com/sports/2026/12/05/2026120415155815508",
+  "title": "'구자욱 308억 쇼크'→FA 홍창기 전격 이적 가능성 주목, 두산 \"외부 FA 계속 주시, 가능성 열려 있다\"",
+  "published_at": "2026-12-04T19:09:00.000Z",
+  "collected_at": "2026-12-05T14:50:09.726Z",
+  "summary_ko": "스타뉴스는 구자욱의 SSG행 이후 FA 홍창기의 이적 가능성이 주목된다고 전했다. 두산은 외부 FA를 계속 지켜보고 있다고 밝혔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 93,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBydXVSeUc5dnp0REw3R2xyMmVuODVmRktpNnJ1LWxNZVhFeHhJSnIyTTlERUNkd0hxVW5OSHJXWG1qeWRzMUFlZ0FhWVlkRFRVeTQ4dTRSZWtmNkQ4VF9ZRnlyU3JEMmdJOGfSAW9BVV95cUxNbVdJd283S1MwNFZqbUZ6ZEc4SXdGN0Y0VW9JS1I3TDhLSURZTnNHOExhLWU3dUtDRzkyNVpfT0ducGlHNE12eWUtRjQzT3daNlRUWWFVdDEwSTF0OHROcWxXX3lQTi1telNTX0xjWmc?oc=5"
+    },
+    {
+      "source_name": "https://www.asportstv.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12RWg2N1UxWE5tZllNdm1QTW5YS0ZtSVEwMGVadlZxQlNmelV6MlpxMXdHVGNuVUw0YmZoN1R1dktyMHd1OEJCTlZ3UWQ4NFdOVW93NDcwclhDQ2JFQUJlT2tkMmpDa1R1?oc=5"
+    }
+  ],
+  "brief_ko": "외부 FA 계속 주시, 홍창기 거론"
+}

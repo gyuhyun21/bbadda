@@ -1,0 +1,24 @@
+{
+  "id": "news-c0438bbd",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom",
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "JTBC",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EbklVXzF3YmRNUmwwNWtCVEFTZktFRENFZ3lzLXozS0xOWWUtTkRPVktpNzdnVTdQdUdPVFNELVh3eFk1X3NULVY0dUh6MC1tSkFuZw?oc=5",
+  "title": "프로야구 마지막 FA 키움히어로즈 김민성, LG로 이적",
+  "published_at": "2026-12-04T23:59:31.000Z",
+  "collected_at": "2026-12-05T14:50:09.726Z",
+  "summary_ko": "프로야구 마지막 FA였던 키움 김민성이 LG로 이적한다고 JTBC가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "김민성, LG로 이적"
+}
