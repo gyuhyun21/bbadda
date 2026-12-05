@@ -1,0 +1,24 @@
+{
+  "id": "news-54a681b1",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/05/2026120517015140693",
+  "title": "'현역 시절의 쾌감' 느꼈다는 김태균 홈런→日언론도 감탄! \"前 동료 상대로 건재→업셋 우승 멤버였지\"",
+  "published_at": "2026-12-05T10:17:00.000Z",
+  "collected_at": "2026-12-05T14:50:09.726Z",
+  "summary_ko": "김태균이 홈런을 쳐 건재를 보였고, 일본 언론도 감탄했다고 머니투데이가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "김태균 홈런에 日언론도 감탄"
+}

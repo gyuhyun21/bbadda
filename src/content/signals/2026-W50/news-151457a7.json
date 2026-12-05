@@ -1,0 +1,30 @@
+{
+  "id": "news-151457a7",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "nc",
+  "teams": [
+    "nc",
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://www.sportschosun.com/baseball/2026-12-05/202612050100034440002472",
+  "title": "충격! \"원태인 NC 이적 유력, 삼성 공중분해 위기\" → 日매체도 주시하는 핵꿀잼 스토브리그",
+  "published_at": "2026-12-05T10:51:30.000Z",
+  "collected_at": "2026-12-05T14:50:09.726Z",
+  "summary_ko": "스포츠조선은 원태인의 NC 이적이 유력하다는 시각을 전했다. 일본 매체도 삼성의 전력 이탈을 주시한다는 내용이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 99,
+    "relevance": 70
+  },
+  "sentiment": "negative",
+  "also_in": [
+    {
+      "source_name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWRMSXlKY1RwU1JCclNoeTRWRE5pSnNyUjhIRGZ0VWx2VF9pQ3JJQVFoNk14eFM3TkEzMmpwSVQyYWZTTXpHaEtVZXFUbjRZWTFYNGR4ZGpES2JGRXFUUHpya3hQU0ZvOXMxY1hzVWotdWVVMFgyaV9uN1Vqb19MU1l4aw?oc=5"
+    }
+  ],
+  "brief_ko": "원태인 NC 이적설도 나왔다"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "youtube-ac945d1e",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "Giants TV",
+  "url": "https://www.youtube.com/watch?v=T5Ly265Rc0c",
+  "title": "2027 시즌도 이이무라와 함께🔥 #이이무라 #재계약 #롯데자이언츠",
+  "published_at": "2026-12-05T01:30:27Z",
+  "collected_at": "2026-12-05T14:50:09.726Z",
+  "summary_ko": "롯데 자이언츠 공식 유튜브가 이이무라 쇼타의 2027시즌 재계약 소식을 영상으로 알렸다.",
+  "metrics": {
+    "views": 35245,
+    "likes": 1685,
+    "comments": 264
+  },
+  "scores": {
+    "hot": 87,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "이이무라, 2027시즌도 롯데"
+}
