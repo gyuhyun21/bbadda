@@ -1,0 +1,25 @@
+{
+  "id": "news-228184a2",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "MHN스포츠",
+  "url": "https://mhnse.com/news/articleView.html?idxno=1725096",
+  "title": "[오피셜]일본과 돈 싸움에서도 원태인 지킨 삼성…KBO, 이젠 외국인 선수도 쉽게 빼앗겨선 안 된다",
+  "published_at": "2026-12-06T04:41:10.000Z",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "MHN스포츠가 오피셜 기사로 삼성이 FA 원태인을 붙잡았다고 전했다. 일본 구단과의 경쟁에서 지켰다는 내용이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 80
+  },
+  "sentiment": "neutral",
+  "brief_ko": "원태인, 삼성 4년 195억 잔류",
+  "hook_ko": "구자욱 보낸 삼성, 원태인은 잡았다"
+}

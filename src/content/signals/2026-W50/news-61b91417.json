@@ -1,0 +1,23 @@
+{
+  "id": "news-61b91417",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "남도일보",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzZ3E5bFZhbVFfYXlfNktoWXFQUlpsTTg4WmJkdE0tY3FEWGtoZEE4dlZtaXZ0a2tjMlJza1Z5VGxXbnA4a2ZRQVZoMXlTbnJGdllmOVZnTlVDVm1DY3U5UGVMV29FOVJyQTRUR9IBcEFVX3lxTFBGYU5uUFRENEk3Q1RONkZRQUhTVXBGMWxDbzZNaFFtbVZyS1RZVlBSZ0JzUTZ3VTk1ajVUNXM2OHFCc28yY3dseE1ZTUtZSDZSNEVqV3ZUUWo1VVRkRUJpdUdXTF8yQkJsMWV2d0ZSYjA?oc=5",
+  "title": "정해영 등 3人 입대…KIA, 외부 FA 영입 신호탄 쏠까",
+  "published_at": "2026-12-06T06:13:18.000Z",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "남도일보에 따르면 KIA 정해영 등 3명이 입대한다. 매체는 이를 계기로 KIA가 외부 FA 영입에 나설지 주목했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "정해영 등 3명 입대, KIA 변수"
+}

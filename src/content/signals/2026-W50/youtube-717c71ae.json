@@ -1,0 +1,28 @@
+{
+  "id": "youtube-717c71ae",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "youtube",
+  "official": true,
+  "source_name": "Giants TV",
+  "url": "https://www.youtube.com/watch?v=KY_WbcQgAw8",
+  "title": "재계약 기념 이이무라 하드털이👏 | 친애하는 팬분들께...💌",
+  "published_at": "2026-12-06T12:00:26Z",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "롯데 공식 채널 Giants TV가 재계약한 이이무라의 영상을 올렸다.",
+  "metrics": {
+    "views": 28184,
+    "likes": 1764,
+    "comments": 192
+  },
+  "scores": {
+    "hot": 92,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "이이무라 재계약 기념 영상"
+}

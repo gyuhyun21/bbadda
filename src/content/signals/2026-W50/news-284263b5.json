@@ -1,0 +1,28 @@
+{
+  "id": "news-284263b5",
+  "issue": "2026-W50",
+  "module": "rivalry",
+  "team": "lg",
+  "teams": [
+    "lg",
+    "hanwha",
+    "kt",
+    "kia",
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261206_0003897738",
+  "title": "'타자 곽빈·투수 강백호' 색다른 볼거리 선사한 더 제너레이션 매치",
+  "published_at": "2026-12-06T12:49:30.000Z",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "뉴시스에 따르면 더 제너레이션 매치에서 곽빈이 타자로, 강백호가 투수로 나서 볼거리를 만들었다.",
+  "metrics": {},
+  "scores": {
+    "hot": 99,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "곽빈은 타자, 강백호는 투수로"
+}

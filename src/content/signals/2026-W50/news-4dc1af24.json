@@ -1,0 +1,23 @@
+{
+  "id": "news-4dc1af24",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "네이트",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlTmJCNDEwbEphdkhGM1JFWm9mek14bGxhaUFoWkxLLVNqS0ZNUFdnSW92Y1h0WHB2VThtdnMxN2hqV3dCVFZlVUJzazRSVHpuVUxjOUZn?oc=5",
+  "title": "롯데, FA 시장 '사실상 철수'…올해까지 만들어 놓은 '뼈대', 변수 없이 버텨줘야 한다 [SS포커스]",
+  "published_at": "2026-12-06T01:22:00.000Z",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "네이트에 실린 SS포커스는 롯데가 이번 FA 시장에서 사실상 철수했다고 짚었다.",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "롯데, FA 시장 사실상 철수"
+}

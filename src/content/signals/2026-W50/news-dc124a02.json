@@ -1,0 +1,24 @@
+{
+  "id": "news-dc124a02",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "스포츠동아",
+  "url": "https://sports.donga.com/sports/article/all/20261206/135149223/1",
+  "title": "제2의 알칸타라·후라도 나오나…보류선수 명단서 빠진 외국인 투수",
+  "published_at": "2026-12-06T09:02:00.000Z",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "스포츠동아는 키움의 보류선수 명단에서 빠진 외국인 투수들을 짚으며 제2의 알칸타라·후라도가 나올지 주목했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "키움 보류명단서 빠진 외국인 투수"
+}

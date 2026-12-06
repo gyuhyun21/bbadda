@@ -1,0 +1,29 @@
+{
+  "id": "news-688cc372",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/amp/sports/2026/12/06/202612061006777008O",
+  "title": "\"인천 연고 구단과 상생\" SSG, 대한항공과 1812만원 공동 기부...고명준 랜디 시구",
+  "published_at": "2026-12-06T01:08:00.000Z",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "SSG와 대한항공이 인천 상생을 이유로 기부금을 공동 전달했고, 올해 누적 1,812만 원이라고 머니투데이가 전했다. 고명준과 랜디가 시구를 맡았다.",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXZMc1FJajhoZzJSZHhnb0NOZlhJQndERHFRV1JfQ1BsbzdRdWZraXhsTFY2S1ZWMnItYVNhekNCMXJRNzNwOGZxdXE4SHRibTRQYkhXbW5qOGY5Wm9Xa19lYTlxeUFpdjNkRW9hZTM3ZXQ1NWRUSWhJY2dkb2NiRUNUc2Y0S0ctOUtFOTljLWZSWHJFRzFF0gGXAUFVX3lxTE1RdkxzUUlqOGhnMlJkeGdvQ05mWElCd0REcVFXUl9DUGxvN1F1ZmtpeGxMVjZLVlYyci1hU2F6Q0IxclE3M3A4ZnF1cThIdGJtNFBiSFdtbmo4Zjlab1drX2VhOXF5QWl2M2RFb2FlMzdldDU1ZFRJaEljZ2RvY2JFQ1RzZjRLRy05S0U5OWMtZlJYckVHMUU?oc=5"
+    }
+  ],
+  "brief_ko": "SSG·대한항공, 기부금 1,812만 원"
+}

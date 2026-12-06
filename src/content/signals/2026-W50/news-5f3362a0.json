@@ -1,0 +1,23 @@
+{
+  "id": "news-5f3362a0",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tZ29TTTB2RGlSbnlCTnI3dGVYZTNhaFhJVGFMdmlrcDUwVUZaZlAyN1BGSlpLS0dyOFl0UnoxM3NEOFg4T3NfN3RVR29MWDdiRnRIY09mbU44TWtCZk10ZDRQeldCZzdqekc2dlVJSGpFeGF5SmU0RlhOOXF6UQ?oc=5",
+  "title": "'타팬은 읽다 울컥 금지' \"삼성 원태인으로 다시 인사드릴 수 있어 뿌듯…2주간 팬메시지 빠짐없이 읽었다\"→\"라팍 마운드서 또 태인이가 해낼 것\"",
+  "published_at": "2026-12-06T05:43:56.000Z",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "원태인이 삼성에 남은 소감을 밝히며 2주 동안 팬 메시지를 빠짐없이 읽었다고 말했다고 스포츠조선이 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "원태인 \"팬 메시지 다 읽었다\""
+}

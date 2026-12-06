@@ -1,0 +1,21 @@
+{
+  "id": "news-d745f07a",
+  "issue": "2026-W50",
+  "module": "league",
+  "teams": [],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "뉴스1",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13OFJvSWZVRXpRMGF0MEpzR296T0VCMHFKNVB4YWpIU2Z6NDA3YmhOSW1iRHlGaWpxSkxVZlMyV05scFFsVE1HdDdVRTU5WXJFdjM4ZFNxQQ?oc=5",
+  "title": "'빅2' 구자욱·원태인 거취 확정…이제 FA 미계약자 16명의 시간",
+  "published_at": "2026-12-06T05:33:01.000Z",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "구자욱과 원태인의 거취가 모두 정해지면서 FA 미계약자 16명의 협상이 이어진다고 뉴스1이 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "구자욱·원태인 끝, 남은 FA 16명"
+}

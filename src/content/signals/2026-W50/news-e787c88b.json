@@ -1,0 +1,24 @@
+{
+  "id": "news-e787c88b",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/amp/sports/2026/12/06/2026120612174739485",
+  "title": "'195억 잭팟' 원태인 향한 강민호 뭉클한 축하 \"20살이던 동생이 정상급 투수로→후배지만 멋있어, 변함없이 도울게\"",
+  "published_at": "2026-12-06T03:28:57.000Z",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "강민호가 FA 계약으로 삼성에 남은 원태인에게 축하 인사를 건넸고, 앞으로도 도울 생각이라고 머니투데이가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 72,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "강민호, 원태인에게 축하 인사"
+}
