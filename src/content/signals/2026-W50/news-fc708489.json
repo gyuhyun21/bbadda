@@ -1,0 +1,23 @@
+{
+  "id": "news-fc708489",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "전남일보|진일보",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oQXh2amFrc19QNVBXUXIzSmxtZDRMNmFCa2k0bXdYZHB4bk9ZS2hmbUNsdmlfWDVzUW1pVVVGZmpYQURzMDdHREFSX3lHWnRFdW9NT281WF9RMHRvRWpCOTlLYjg2OThseGtER0NrQQ?oc=5",
+  "title": "김도영, 3루수 MVP·수비상 넘어 유격수 도전…KIA 내야 재편 이끈다",
+  "published_at": "2026-12-05T15:15:00.000Z",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "전남일보에 따르면 김도영이 3루수 MVP와 수비상에 이어 유격수 도전에 나서면서 KIA 내야가 재편된다.",
+  "metrics": {},
+  "scores": {
+    "hot": 60,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "김도영 유격수 도전, 내야 재편"
+}

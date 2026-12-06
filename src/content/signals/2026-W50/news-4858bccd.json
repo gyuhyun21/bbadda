@@ -1,0 +1,24 @@
+{
+  "id": "news-4858bccd",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://mydaily.co.kr/page/view/2026120516295519265",
+  "title": "'내부 FA 6명 실화냐' 단장에게 직접 물었다, 집토끼 단속 어떻게 되고 있나? \"긴 호흡으로 봐야 하지 않을까\"",
+  "published_at": "2026-12-05T15:41:00.000Z",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "마이데일리가 KT 단장에게 내부 FA 6명 단속 상황을 물었고, 단장은 긴 호흡으로 봐야 하지 않겠느냐는 취지로 답했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "KT 단장 \"내부 FA, 긴 호흡으로\""
+}

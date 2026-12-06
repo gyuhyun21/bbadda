@@ -1,0 +1,23 @@
+{
+  "id": "community-8e0e6400",
+  "issue": "2026-W50",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "community",
+  "source_name": "블로그 두산베어스 V7 노트 (by 먹산)",
+  "url": "https://blog.naver.com/yoo6321/224506054367",
+  "title": "[두산베어스 V7을 위하여] 홍창기 'LG·두산·KIA 3파전'… 두산 1·2번 득점 9위, 1번 출루율 .331...",
+  "published_at": "2026-12-06T15:30:00.000+09:00",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "두산 팬 블로그가 홍창기를 두고 LG·두산·KIA 3파전이 벌어질 것으로 봤다. 두산 1·2번 득점이 9위라는 점도 짚었다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "brief_ko": "홍창기 두고 LG·두산·KIA 3파전"
+}

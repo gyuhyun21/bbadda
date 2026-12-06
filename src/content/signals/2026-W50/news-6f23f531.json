@@ -1,0 +1,24 @@
+{
+  "id": "news-6f23f531",
+  "issue": "2026-W50",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KWHA1bE1kQkJVNWs3VEhXdDctRU1sNW5ETmNBcVZ5ZG5GTjlqcFBMY0hZS1VpcE9nbUhEeVhHZWV1SkhqcGlYODQtamlfS1M1MDluYmxPdmw5Vmc?oc=5",
+  "title": "신인상 휩쓴 허인서, 황금장갑까지 품고 36년 만에 대기록 쓸까",
+  "published_at": "2026-12-06T06:35:00.000Z",
+  "collected_at": "2026-12-06T14:50:30.236Z",
+  "summary_ko": "일간스포츠는 신인상을 휩쓴 한화 허인서가 골든글러브까지 받으면 36년 만의 기록을 쓸 수 있다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "허인서, 36년 만의 대기록 도전"
+}
