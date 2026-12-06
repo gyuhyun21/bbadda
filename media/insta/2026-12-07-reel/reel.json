@@ -1,0 +1,61 @@
+{
+  "music": "bgm-morning",
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "TVING SPORTS",
+      "yt": "koi3OIF2dL8",
+      "kick": "더 제너레이션 매치",
+      "head": "투수 이정후,<br>타자 <b>류현진 병살</b>",
+      "sub": "7회초 1사 1·2루, 류현진 병살타",
+      "note": "출처: MK스포츠·뉴스핌(2026-12-06) · 영상: TVING SPORTS(2026-12-06)",
+      "say": "a1.mp3",
+      "text": "투수 이정후가 타자 류현진을 병살로 잡았어."
+    },
+    {
+      "src": "motion1.mp4",
+      "kind": "motion",
+      "template": "stat",
+      "props": {"prefix": "투수 강백호", "value": "140", "unit": "km/h", "label": "최고 구속(보도)"},
+      "kick": "팀 라이징 선발",
+      "head": "선발 투수는<br><b>강백호</b>",
+      "sub": "강백호 최고 140km/h",
+      "note": "출처: MK스포츠·뉴스Q(2026-12-06)",
+      "say": "a2.mp3",
+      "text": "선발 투수는 강백호였는데, 최고 백사십 킬로까지 던졌대."
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MBCNEWS",
+      "yt": "m5QhqO6W-lM",
+      "kick": "타석에 선 투수들",
+      "head": "투수 곽빈,<br>홈런 <b>2개</b>",
+      "sub": "곽빈 서든데스 홈런 2개",
+      "note": "출처: 뉴스핌·스포츠월드(2026-12-06) · 영상: MBCNEWS(2026-12-06)",
+      "say": "a3.mp3",
+      "text": "투수 곽빈은 타석에서 홈런을 두 개나 쳤고."
+    },
+    {
+      "src": "motion2.mp4",
+      "kind": "motion",
+      "template": "stat",
+      "props": {"prefix": "7이닝 끝", "value": "2", "unit": "대 2", "label": "홈런 서든데스로 승부"},
+      "kick": "끝은 천장이었다",
+      "head": "천장 맞힌 공이<br><b>결승 홈런</b>",
+      "sub": "2:2 뒤 서든데스, 최준용 천장 홈런",
+      "note": "출처: 뉴스핌·스포츠월드·머니투데이(2026-12-06)",
+      "say": "a4.mp3",
+      "text": "이 대 이로 끝나서 홈런 서든데스, 마지막엔 최준용이 천장 맞힌 공이 홈런이 됐어."
+    }
+  ],
+  "end": {
+    "kick": "포지션 바꾼 하루",
+    "head": "누가 제일<br>잘 바꿔 뛰었어?",
+    "cta": "너라면? 댓글로",
+    "say": "a5.mp3"
+  }
+}
