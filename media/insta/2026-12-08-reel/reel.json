@@ -1,0 +1,61 @@
+{
+  "music": "bgm-morning",
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 1.5,
+      "to": 7.5,
+      "credit": "KBO",
+      "yt": "L2zwU2Wbn-0",
+      "kick": "삼성 아시아쿼터 오러클린",
+      "head": "6주 대체 투수<br><b>20만 달러</b> 컴백",
+      "sub": "오러클린, 아시아쿼터 20만 달러 계약",
+      "note": "출처: SPOTV NEWS·뉴스1(2026-12-07) · 영상: KBO(2026-05-05)",
+      "say": "a1.mp3",
+      "text": "육 주짜리 대체 투수가 이십만 달러에 삼성으로 돌아왔어."
+    },
+    {
+      "src": "motion1.mp4",
+      "kind": "motion",
+      "template": "stat",
+      "props": {"value": "20", "unit": "만 달러", "label": "아시아쿼터 1명 상한", "prefix": "외국인 3명과 별도"},
+      "kick": "외국인 3명 + 1명",
+      "head": "외국인 3명 밖<br><b>네 번째</b> 자리",
+      "sub": "외국인 3명과 따로 쓰는 아시아쿼터",
+      "note": "출처: OSEN(2025-01-22)·SPOTV NEWS(2026-12-07)",
+      "say": "a2.mp3",
+      "text": "아시아쿼터는 외국인 세 명이랑 따로 쓰는 네 번째 자리야."
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0.5,
+      "to": 6.5,
+      "credit": "Tigers Minor League Report",
+      "yt": "8jutwil5rZw",
+      "kick": "올해 아시아쿼터는 왜 못 했나",
+      "head": "작년 마이너리그<br>올해는 <b>자격 없음</b>",
+      "sub": "2025년 미국 마이너 → 2026 아쿼 자격 없음",
+      "note": "출처: 스포츠월드·MHN스포츠(2026-12-07) · 영상: Tigers Minor League Report(2023)",
+      "say": "a3.mp3",
+      "text": "근데 작년에 미국 마이너에서 뛰어서 올해는 이 자리에 못 왔거든."
+    },
+    {
+      "src": "motion2.mp4",
+      "kind": "motion",
+      "template": "stat",
+      "props": {"value": "17", "unit": "경기", "label": "5승 5패 ERA 4.86", "prefix": "올해 삼성"},
+      "kick": "올해 KBO·대만",
+      "head": "삼성·대만 뛰고<br>이제 <b>자격 생김</b>",
+      "sub": "올해 삼성 17경기 5승 5패 → 2027 자격",
+      "note": "출처: 스포츠경향(2026-07-09)·SPOTV NEWS(2026-12-07)",
+      "say": "a4.mp3",
+      "text": "올해 삼성 열일곱 경기에 대만까지 뛰고 나서야 자격이 생긴 거지."
+    }
+  ],
+  "end": {
+    "kick": "아시아쿼터 20만 달러",
+    "head": "오러클린 재영입,<br>남는 장사?",
+    "cta": "너라면? 댓글로",
+    "say": "a5.mp3"
+  }
+}
