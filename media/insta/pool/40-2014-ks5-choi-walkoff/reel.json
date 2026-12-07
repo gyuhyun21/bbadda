@@ -1,0 +1,106 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 40,
+    "series": "그날의 야구",
+    "ep": 21,
+    "facts": "센세 확인 2026-12-08(기사 2곳 이상, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 12,
+      "credit": "KBS News",
+      "yt": "jpZb8XncTAE",
+      "say": "a1.mp3",
+      "text": "이천십사년 한국시리즈 오차전, 잠실. 넥센이 일 대 영으로 앞선 구회 말, 나바로가 유격수 실책으로 나가고 채태인이 안타를 쳐서 이사 일삼루가 됐어.",
+      "kick": "그날의 야구 #21",
+      "head": "9회 말 1:0<br><b>삼성 마지막 공격</b>",
+      "sub": "2014 KS 5차전, 잠실",
+      "note": "출처: 경향신문·OSEN · 영상: KBS News",
+      "fx": [
+        {
+          "at": 5.0,
+          "text": "2사 1·3루",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 12,
+      "credit": "채널A News",
+      "yt": "s0wC1UVbFnM",
+      "say": "a2.mp3",
+      "text": "타석엔 사번 최형우. 손승락의 공을 당겨 쳤고, 일루수 오른쪽을 빠지는 이루타. 두 명이 홈을 밟아 이 대 일 끝내기.",
+      "kick": "끝내기 2루타",
+      "head": "당겨 친 한 방<br><b>2:1 역전</b>",
+      "sub": "최형우 끝내기 2타점 2루타",
+      "note": "출처: 경향신문·OSEN · 영상: 채널A News",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "역전",
+          "style": "stamp"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 12,
+      "credit": "KBS News",
+      "yt": "jpZb8XncTAE",
+      "say": "a3.mp3",
+      "text": "삼성은 삼승 이패로 앞섰고, 다음 날 육차전을 십일 대 일로 이겼어.",
+      "kick": "벼랑 끝에서",
+      "head": "3승 2패<br><b>리드</b>",
+      "sub": "삼성 3승 2패, 6차전 11:1",
+      "note": "출처: 경향신문·OSEN · 영상: KBS News",
+      "fx": [
+        {
+          "at": 2.0,
+          "text": "휴",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 12,
+      "credit": "조선일보",
+      "yt": "aaoHrCRCRBU",
+      "say": "a4.mp3",
+      "text": "시리즈 전적 사승 이패. 프로야구 사상 첫 통합 사연패였어.",
+      "kick": "새 역사",
+      "head": "사상 첫<br><b>통합 4연패</b>",
+      "sub": "삼성 4승 2패",
+      "note": "출처: OSEN · 영상: 조선일보",
+      "fx": [
+        {
+          "at": 2.5,
+          "text": "V8",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "이 <b>끝내기</b><br>기억나?",
+    "cta": "삼성 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "삼성 팬 친구한테 보내 줘."
+  }
+}
