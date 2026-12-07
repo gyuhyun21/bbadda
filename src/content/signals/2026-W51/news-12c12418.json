@@ -1,0 +1,23 @@
+{
+  "id": "news-12c12418",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠동아",
+  "url": "https://sports.donga.com/sports/article/all/20261206/135150206/1",
+  "title": "KT와 재계약한 힐리어드, ‘연속 시즌 40홈런’ 테임즈 아성에 도전",
+  "published_at": "2026-12-06T15:00:00.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "스포츠동아는 KT와 재계약한 힐리어드가 테임즈의 연속 시즌 40홈런 기록에 도전한다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 59,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "힐리어드, 40홈런 연속 도전"
+}

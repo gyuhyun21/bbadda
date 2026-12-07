@@ -1,0 +1,24 @@
+{
+  "id": "news-dee37946",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "팝콘뉴스",
+  "url": "http://www.popcornnews.net/news/articleViewAmp.html?idxno=143026",
+  "title": "키움증권, 야구팬 위한 특별한 만남…‘키득키득 팬사인회’ 마쳐",
+  "published_at": "2026-12-07T01:39:21.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "팝콘뉴스는 키움증권이 야구팬을 위한 '키득키득 팬사인회'를 마쳤다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "키득키득 팬사인회 마무리"
+}

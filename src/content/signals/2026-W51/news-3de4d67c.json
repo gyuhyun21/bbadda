@@ -1,0 +1,23 @@
+{
+  "id": "news-3de4d67c",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "전남일보|진일보",
+  "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000090588",
+  "title": "구자욱·원태인 모두 놓친 KIA…FA 시장 빈손, 우승 전력 보강은 어디로",
+  "published_at": "2026-12-07T00:53:21.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "전남일보는 구자욱·원태인을 모두 놓친 KIA가 FA 시장에서 빈손이라며 우승 전력 보강 방향을 짚었다.",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "FA 빈손 KIA, 보강은 어디로"
+}

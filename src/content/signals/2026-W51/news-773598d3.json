@@ -1,0 +1,30 @@
+{
+  "id": "news-773598d3",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/07/202612071304775319O",
+  "title": "\"NPB 이적설 있었지만 국내 리그에\" 푸른 피의 에이스 '195억' 투수 사상 최고액, 일본도 주목했다",
+  "published_at": "2026-12-07T04:45:00.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "머니투데이는 원태인에게 NPB 이적설이 있었지만 국내 리그에 남았다며, 일본도 195억 원 계약을 주목했다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 80,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RUUE0Q3dkSGhkbE82cVY5UEp2WFpxWHo0RERlMFc1U3hqVndBRmd0bkdwWXZiSWI5b0pmSXYwNXAyMHpuTkd0cHVlUjhIVHNvSDk1Z1RJYU0yNnhteldOQk1n?oc=5"
+    }
+  ],
+  "brief_ko": "원태인 195억, 일본도 주목"
+}

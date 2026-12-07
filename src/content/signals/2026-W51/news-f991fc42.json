@@ -1,0 +1,29 @@
+{
+  "id": "news-f991fc42",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/07/2026120710530890828",
+  "title": "'야구장이 학교로 찾아왔다!' SSG 응원단, 인천 7개 학교 방문... '2026 스쿨어택' 성료",
+  "published_at": "2026-12-07T01:54:39.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "머니투데이는 SSG 응원단이 인천 7개 학교를 찾아가는 2026 스쿨어택을 마쳤다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 79,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8ycU5ncHhCVERnalpDaTc4WXJlRVJoaUM0MFVTeEJqeHpkU1ZadlVGMThMYmJVY21pSEw3UElubzZNRjdyMzhUNzRvTmgyTjN2eDY5ZEs5T0IwczJobVY1eHIyUXMwVFp3ZXY0WlBYRlZubzJfQUE?oc=5"
+    }
+  ],
+  "brief_ko": "응원단 스쿨어택, 7개 학교 방문"
+}

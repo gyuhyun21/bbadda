@@ -1,0 +1,24 @@
+{
+  "id": "news-10f41d37",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "서울경제",
+  "url": "https://www.sedaily.com/article/20123677",
+  "title": "홍창기는 놓칠 수 없다…‘타율 0.239 외야수’ 주가 폭등",
+  "published_at": "2026-12-07T06:52:07.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "서울경제는 타율 0.239의 홍창기가 FA 시장에서 주가가 폭등했다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "타율 .239 홍창기, 몸값 상승"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-d081c2f9",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "뉴스1",
+  "url": "https://www.news1.kr/sports/baseball/6378726",
+  "title": "원태인 놓친 NC…구창모 \"왔으면 선발진 더 강해졌을 텐데…\"",
+  "published_at": "2026-12-07T07:43:09.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "뉴스1은 원태인을 놓친 NC의 구창모가 왔으면 선발진이 더 강해졌을 텐데라고 말했다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "구창모, 원태인 합류 아쉬움"
+}

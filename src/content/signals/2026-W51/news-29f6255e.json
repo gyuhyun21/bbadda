@@ -1,0 +1,23 @@
+{
+  "id": "news-29f6255e",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023965",
+  "title": "롯데 156km 강속구 투수 이번엔 진짜 군입대 했다…\"달라진 모습으로 돌아오겠다\" 약속",
+  "published_at": "2026-12-07T04:53:00.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "SPOTV NEWS에 따르면 롯데의 156km 강속구 투수가 군에 입대했다. 이 선수는 달라진 모습으로 돌아오겠다고 약속했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "156km 투수, 군 입대"
+}

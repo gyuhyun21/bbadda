@@ -1,0 +1,24 @@
+{
+  "id": "news-b8eed8dc",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia",
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "뉴스1",
+  "url": "https://www.news1.kr/sports/baseball/6378264",
+  "title": "'트로피 수집' 김도영, 일구대상 수상…'SSG 이적' 구자욱 최고타자상",
+  "published_at": "2026-12-07T03:25:33.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "뉴스1은 김도영이 일구대상을, SSG로 이적한 구자욱이 최고타자상을 받았다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 72,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "김도영 일구대상·구자욱 최고타자상"
+}

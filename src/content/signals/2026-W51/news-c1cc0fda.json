@@ -1,0 +1,23 @@
+{
+  "id": "news-c1cc0fda",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠동아",
+  "url": "https://sports.donga.com/sports/article/all/20261207/135155235/1",
+  "title": "선발 전환 대성공…SSG 이로운 “무조건 3강 안에 들고 싶다”",
+  "published_at": "2026-12-07T05:22:05.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "스포츠동아는 선발로 전환해 성공한 SSG 이로운이 무조건 3강 안에 들고 싶다고 말했다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "이로운, 3강 안에 들고 싶다"
+}

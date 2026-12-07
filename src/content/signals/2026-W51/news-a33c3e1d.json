@@ -1,0 +1,33 @@
+{
+  "id": "news-a33c3e1d",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "OSEN",
+  "url": "http://www.osen.co.kr/article/G1112920257",
+  "title": "[사진]두산 정재훈 코치, 프로야구 지도자상",
+  "published_at": "2026-12-07T03:02:00.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "OSEN은 두산 정재훈 코치가 프로야구 지도자상을 받았다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 96,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LbmllYjlYRmk4bkRkQUtNSVQ0Q0dlOVdQR0pkRUhVMDRISGtselNYWjJkQUlJOHFZS2ZzdDZBdVQyRlF4U1lOZVY3Zw?oc=5"
+    },
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGVEJPSElHVDQ1Slhqc3pUdThmLThRb29HbldNSmdTRlFtVkxRVEVaWWVsZDdDMDROYm0zWW9XVGNyTGdzOFpOVU1uUFlrdmtjOURZTVBGb0ZCZnViangtQURNSjF1MERyZGfSAW9BVV95cUxORGF0RTN3YU5ERGVkbnFsUzZQUkZkZFZsREgzdXNEQ1kwWUg3dUlZZklmcV80RDNxYTVQUDhFb2JUdG5odjdFV0phdmZvZS1veTRrUmUzZV94NGtfLTQtYUU5Z0kwSGdzVmtyby1vdTQ?oc=5"
+    }
+  ],
+  "brief_ko": "정재훈 코치, 지도자상"
+}
