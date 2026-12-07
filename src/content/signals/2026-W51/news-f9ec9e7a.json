@@ -1,0 +1,23 @@
+{
+  "id": "news-f9ec9e7a",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "더게이트",
+  "url": "http://www.spochoo.com/news/articleView.html?idxno=132772",
+  "title": "“로운아, 우승하자” 대구고 선후배 SSG서 의기투합…구자욱은 방망이로, 이로운은 선발로 대권 도전!",
+  "published_at": "2026-12-07T04:44:57.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "더게이트는 대구고 선후배인 구자욱과 이로운이 SSG에서 우승을 향해 의기투합했다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "구자욱·이로운, 우승 의기투합"
+}

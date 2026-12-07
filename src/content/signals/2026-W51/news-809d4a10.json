@@ -1,0 +1,23 @@
+{
+  "id": "news-809d4a10",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261207_0003898029",
+  "title": "LG 출신 엔스, 메츠와 마이너리그 계약…빅리그 재도전",
+  "published_at": "2026-12-07T00:50:19.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "뉴시스는 LG 출신 엔스가 메츠와 마이너리그 계약을 맺고 빅리그에 다시 도전한다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "엔스, 메츠와 마이너 계약"
+}

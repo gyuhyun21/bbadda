@@ -1,0 +1,23 @@
+{
+  "id": "news-345e90f2",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "남도일보",
+  "url": "https://www.namdonews.com/news/articleViewAmp.html?idxno=931556",
+  "title": "‘구위는 여전했다’ KIA 김현수, 미뤄진 1군 데뷔 향해 다시 뛴다",
+  "published_at": "2026-12-07T08:31:11.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "남도일보는 KIA 김현수가 구위는 여전했다는 평가 속에 미뤄진 1군 데뷔를 향해 다시 뛴다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "김현수, 1군 데뷔 다시 도전"
+}

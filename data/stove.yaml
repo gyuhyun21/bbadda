@@ -22,7 +22,7 @@ list: approved
 as_of: 2026-11-17
 # 승인 명단: KBO 2026-11-16 FA 승인 22명 공시(스포츠동아 list_source). 미신청 6명(SSG 서진용·김성현·한유섬, 롯데 박승욱, 한화 이재원, 키움 최주환)은 뺌(경기일보 https://www.kyeonggi.com/article/20261116580312).
 # 등급: 경기일보(KT·SSG·구자욱·원태인·홍창기 A/B/C), 스포츠동아(박동원 B·김호령 C), 스타뉴스 https://www.starnewskorea.com/sports/2026/11/13/2026111316162411970 (최지훈·정수빈·박치국 B), 뉴스핌 11-13 제목(전병우 C). 기사로 확인 못 한 선수는 비워 둠.
-# 계약: 원태인 삼성 4년 195억(MHN스포츠 오피셜 2026-12-06), 구자욱 SSG 8년 308억(뉴시스 2026-12-03), 오태곤 SSG 3년 11억(머니투데이·OSEN 2026-11-17), 양의지 두산 2년 최대 55억(YTN 2026-11-17), 최지훈 SSG 4년 67억(엑스포츠뉴스 2026-11-18), 문승원 SSG 2+1년 최대 15억(일간스포츠 2026-11-22).
+# 계약: 김태군 KIA 3년 25억(스포츠조선 2026-12-07), 원태인 삼성 4년 195억(MHN스포츠 오피셜 2026-12-06), 구자욱 SSG 8년 308억(뉴시스 2026-12-03), 오태곤 SSG 3년 11억(머니투데이·OSEN 2026-11-17), 양의지 두산 2년 최대 55억(YTN 2026-11-17), 최지훈 SSG 4년 67억(엑스포츠뉴스 2026-11-18), 문승원 SSG 2+1년 최대 15억(일간스포츠 2026-11-22).
 # hot·관심 구단은 공시 전 기록 그대로(언론 확인 전 블로그·영상은 rumor: true, 저장소 주인 결정 2026-10-29).
 list_source: https://sports.donga.com/sports/article/all/20261116/135032224/1
 players:
@@ -42,7 +42,7 @@ players:
   - { id: kim-sangsu-kt, name: 김상수, from: kt, pos: 내야수, interest: [{ team: samsung, rumor: true, sources: [https://www.youtube.com/watch?v=gSaDQ7niMJ0, https://blog.naver.com/sportshub_/224448089151, https://blog.naver.com/trendmoney_/224446013910] }] }
   - { id: oh-yunseok, name: 오윤석, from: kt, pos: 내야수, grade: B }
   - { id: kim-minhyuk-kt, name: 김민혁, from: kt, pos: 외야수, grade: A }
-  - { id: kim-taegun, name: 김태군, from: kia, pos: 포수 }
+  - { id: kim-taegun, name: 김태군, from: kia, pos: 포수, signed: { team: kia, terms: "3년 25억", date: 2026-12-07, source: https://www.sportschosun.com/baseball/2026-12-07/202612070100045260003341 } }
   - { id: choi-jaehun, name: 최재훈, from: hanwha, pos: 포수 }
   - { id: park-sangwon, name: 박상원, from: hanwha, pos: 투수, interest: [{ team: lotte, rumor: true, sources: [https://blog.naver.com/chaesports/224455930193] }] }
   - { id: kwon-heedong, name: 권희동, from: nc, pos: 외야수 }

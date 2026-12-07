@@ -1,0 +1,23 @@
+{
+  "id": "news-0be97a8f",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "경상일보",
+  "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074486",
+  "title": "롯데, 불펜 핵심 자원 ‘이이무라 쇼타’ 재계약",
+  "published_at": "2026-12-06T15:00:02.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "경상일보는 롯데가 불펜 핵심 자원 이이무라 쇼타와 재계약했다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 59,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "이이무라 쇼타, 롯데와 재계약"
+}

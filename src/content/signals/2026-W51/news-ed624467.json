@@ -1,0 +1,24 @@
+{
+  "id": "news-ed624467",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "디트NEWS24",
+  "url": "https://www.dtnews24.com/news/articleView.html?idxno=818085",
+  "title": "한국프로야구 안방마님 세대교체 선두주자 허인서",
+  "published_at": "2026-12-07T00:00:00.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "디트NEWS24는 한화 허인서를 안방마님 세대교체의 선두주자로 소개했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "허인서, 안방 세대교체 선두"
+}

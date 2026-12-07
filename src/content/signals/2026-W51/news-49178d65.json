@@ -1,0 +1,24 @@
+{
+  "id": "news-49178d65",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "조선일보",
+  "url": "https://www.chosun.com/sports/baseball/2026/12/07/MQ3DENTGHA2DGYLBMNRGIM3CGI/",
+  "title": "[공식발표] '삼성 대박' 외국인선수→아시아쿼터 영입 성공…오러클린 컴백, \"대구로 다시 와서 기대된다\"",
+  "published_at": "2026-12-07T06:49:00.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "조선일보는 삼성이 외국인 선수였던 오러클린을 아시아쿼터로 다시 영입했다고 공식 발표했다고 전했다. 오러클린은 대구로 다시 와서 기대된다고 말했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 73,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "오러클린, 아시아쿼터로 컴백"
+}

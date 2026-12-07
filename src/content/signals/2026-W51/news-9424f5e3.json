@@ -1,0 +1,26 @@
+{
+  "id": "news-9424f5e3",
+  "issue": "2026-W51",
+  "module": "rivalry",
+  "team": "ssg",
+  "teams": [
+    "ssg",
+    "samsung"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/amp/sports/2026/12/07/2026120710355475458",
+  "title": "박진만 감독, 팀 떠난 구자욱 포옹하며 \"고생했다, 고맙다\" [시상식 현장]",
+  "published_at": "2026-12-07T03:55:42.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "머니투데이는 박진만 감독이 시상식에서 삼성을 떠난 구자욱을 안으며 고생했다, 고맙다고 말했다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 72,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "박진만 감독, 구자욱에 '고맙다'",
+  "hook_ko": "308억에 떠난 구자욱,\n박진만이 안아줬다"
+}

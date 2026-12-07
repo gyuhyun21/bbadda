@@ -1,0 +1,30 @@
+{
+  "id": "news-09f5bf86",
+  "issue": "2026-W51",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/07/2026120708345337474",
+  "title": "'KBO에도 오타니 나올까' 하현승 \"팀 의견 따르겠지만, 타격 욕심도 아직...\"",
+  "published_at": "2026-12-06T23:46:07.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "머니투데이는 키움 하현승이 팀 의견을 따르겠지만 타격 욕심도 아직 있다고 말했다고 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "서플 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XQTA1MUotRmFBWE9fNFk4Q295ZXhJd2hrRS02TGhMZ0VTcE13emNVVjM0OFRUTnhtbnZ1OE1sQ1ExVEV0NDFUSVR0dWIxQm1yR2dlVExfSzNsM1Vs?oc=5"
+    }
+  ],
+  "brief_ko": "하현승, 타격 욕심 아직 있다"
+}

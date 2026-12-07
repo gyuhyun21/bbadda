@@ -1,0 +1,27 @@
+{
+  "id": "news-e10dda8f",
+  "issue": "2026-W51",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "kt",
+    "doosan",
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "연합뉴스",
+  "url": "https://www.yna.co.kr/amp/view/AKR20261207120000371",
+  "title": "프로야구 선수·팬, 초록우산에 3천만원 기부…강민호 등 참여",
+  "published_at": "2026-12-07T06:39:39.000Z",
+  "collected_at": "2026-12-07T14:49:32.073Z",
+  "summary_ko": "연합뉴스에 따르면 프로야구 선수와 팬이 초록우산에 3천만 원을 기부했다. 강민호 등이 참여했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 89,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "강민호 등, 초록우산에 3천만 원"
+}
