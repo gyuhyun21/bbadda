@@ -1,0 +1,106 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 39,
+    "series": "그날의 야구",
+    "ep": 20,
+    "facts": "센세 확인 2026-12-07(기사 2곳 이상, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 12,
+      "credit": "올스",
+      "yt": "qtThm9-XOkY",
+      "say": "a1.mp3",
+      "text": "이천육년 삼월 오일, 첫 월드베이스볼클래식 한일전. 일본이 일 회와 이 회에 점수를 내서 앞서 갔고, 한국은 오 회 희생플라이로 한 점을 따라갔어.",
+      "kick": "그날의 야구 #20",
+      "head": "도쿄돔 한일전<br><b>일본이 리드</b>",
+      "sub": "2006 WBC 1라운드, 도쿄돔",
+      "note": "출처: AP·Japan Times · 영상: 올스",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "1회 0:1",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 12,
+      "credit": "올스",
+      "yt": "qtThm9-XOkY",
+      "say": "a2.mp3",
+      "text": "팔 회, 이승엽이 이시이의 공을 오른쪽 담장 너머로 보냈어. 역전 투런 홈런, 삼 대 이.",
+      "kick": "역전 투런",
+      "head": "8회 초<br><b>이승엽</b>",
+      "sub": "이승엽 역전 2점 홈런, 3:2",
+      "note": "출처: AP·Japan Times · 영상: 올스",
+      "fx": [
+        {
+          "at": 4.2,
+          "text": "역전",
+          "style": "stamp"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 12,
+      "credit": "Y2K Korea TV",
+      "yt": "JkDRG96Cmz8",
+      "say": "a3.mp3",
+      "text": "그다음 구대성이 두 이닝을 무실점으로 막고 승리투수가 됐어.",
+      "kick": "승리투수",
+      "head": "구대성<br><b>2이닝 무실점</b>",
+      "sub": "구대성 2이닝 무실점, 승리투수",
+      "note": "출처: AP·Japan Times · 영상: Y2K Korea TV",
+      "fx": [
+        {
+          "at": 2.0,
+          "text": "쫄깃",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 12,
+      "credit": "Y2K Korea TV",
+      "yt": "6leMjgAxZ-M",
+      "say": "a4.mp3",
+      "text": "마지막 구 회는 박찬호가 삼자범퇴로 세이브. 한국이 삼 대 이로 이기고 에이조 일 위를 확정했어.",
+      "kick": "세이브",
+      "head": "박찬호<br><b>마무리</b>",
+      "sub": "박찬호 9회 세이브, A조 1위",
+      "note": "출처: AP·Japan Times · 영상: Y2K Korea TV",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "A조 1위",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "이 한일전<br><b>기억나</b>?",
+    "cta": "야구 역사 좋아하는 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 역사 좋아하는 친구한테 보내 줘."
+  }
+}
