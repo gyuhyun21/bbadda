@@ -1,0 +1,112 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 41,
+    "series": "그날의 야구",
+    "ep": 22,
+    "facts": "센세 확인 2026-12-09(SABR·History.com 2곳, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 11,
+      "credit": "MLB",
+      "yt": "7ujwjqIldwU",
+      "say": "a1.mp3",
+      "text": "천구백팔십육년 월드시리즈 육차전, 뉴욕 셰이 스타디움. 십 회 말 투아웃, 보스턴이 오 대 삼으로 앞섰는데 메츠가 연속 안타로 오 대 사까지 쫓아왔어.",
+      "kick": "그날의 야구 #22",
+      "head": "10회 말 2사<br><b>보스턴 5:4 리드</b>",
+      "sub": "1986 WS 6차전, 셰이 스타디움",
+      "note": "출처: SABR·History.com · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "아웃 하나",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 3,
+      "to": 10,
+      "credit": "YOU CRAZY JOE ROGAN",
+      "yt": "eeftGWn2HNA",
+      "say": "a2.mp3",
+      "text": "보스턴은 투수를 바꿨지만 스탠리의 폭투가 나왔고, 주자가 홈을 밟아 오 대 오 동점이 됐어.",
+      "kick": "폭투 한 방",
+      "head": "주자 홈인<br><b>5:5 동점</b>",
+      "sub": "스탠리 폭투, 5:5 동점",
+      "note": "출처: SABR·History.com · 영상: YOU CRAZY JOE ROGAN",
+      "fx": [
+        {
+          "at": 1.5,
+          "text": "헉",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0.5,
+      "to": 9.5,
+      "credit": "MLB",
+      "yt": "rpyJjecJnuI",
+      "say": "a3.mp3",
+      "text": "타석의 무키 윌슨이 열 번째 공을 쳤어. 땅볼이 일루수 버크너의 다리 사이로 빠졌고, 나이트가 홈인. 육 대 오 끝내기였어.",
+      "kick": "10구째",
+      "head": "버크너의<br><b>다리 사이로</b>",
+      "sub": "윌슨 땅볼 실책, 6:5 끝내기",
+      "note": "출처: SABR·History.com · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "헉",
+          "style": "mind",
+          "pos": "low"
+        },
+        {
+          "at": 5.2,
+          "text": "6:5",
+          "style": "stamp"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 5,
+      "credit": "Jason Mickel",
+      "yt": "18caPNisP2U",
+      "say": "a4.mp3",
+      "text": "메츠는 이틀 뒤 칠차전까지 이겨서 사승 삼패로 우승했어.",
+      "kick": "이틀 뒤",
+      "head": "7차전도 승리<br><b>메츠 우승</b>",
+      "sub": "메츠 4승 3패 우승",
+      "note": "출처: SABR·History.com · 영상: Jason Mickel",
+      "fx": [
+        {
+          "at": 1.0,
+          "text": "V",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "이 <b>장면</b><br>기억나?",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
