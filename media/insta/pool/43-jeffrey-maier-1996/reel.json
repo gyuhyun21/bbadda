@@ -1,0 +1,106 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 43,
+    "series": "그날의 야구",
+    "ep": 24,
+    "facts": "센세 확인 2026-12-10(SABR·CBS Sports, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 11.5,
+      "credit": "Sports History 212",
+      "yt": "8KVZqgyacHQ",
+      "say": "a1.mp3",
+      "text": "천구백구십육년 아메리칸리그 챔피언십시리즈 일차전, 양키 스타디움. 팔 회 말 오리올스가 사 대 삼으로 앞선 상황에서 데릭 지터가 오른쪽 담장으로 큰 뜬공을 쳤어.",
+      "kick": "그날의 야구 #24",
+      "head": "8회 말 3:4<br><b>지터의 큰 뜬공</b>",
+      "sub": "1996 ALCS 1차전, 양키 스타디움",
+      "note": "출처: SABR·CBS Sports · 영상: Sports History 212",
+      "fx": [
+        {
+          "at": 8.0,
+          "text": "잡히나",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "YVNlvnsQ828",
+      "say": "a2.mp3",
+      "text": "우익수 타라스코가 담장 앞에서 잡으려던 순간, 열두 살 관중 제프리 마이어가 담장 너머로 글러브를 뻗어 공을 낚아챘어.",
+      "kick": "담장 너머",
+      "head": "12살 관중의<br><b>글러브</b>",
+      "sub": "제프리 마이어가 공을 낚아챔",
+      "note": "출처: SABR·CBS Sports · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "쏙",
+          "style": "sfx",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 7.5,
+      "credit": "Stiven Bonilla",
+      "yt": "do28vajpSkc",
+      "say": "a3.mp3",
+      "text": "그런데 우익선심 리치 가르시아는 홈런을 선언했어. 타라스코가 항의했지만 판정은 그대로, 사 대 사 동점.",
+      "kick": "판정은",
+      "head": "홈런 선언<br><b>4:4 동점</b>",
+      "sub": "가르시아 홈런 판정, 4:4",
+      "note": "출처: SABR·CBS Sports · 영상: Stiven Bonilla",
+      "fx": [
+        {
+          "at": 1.6,
+          "text": "홈런",
+          "style": "stamp"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 7,
+      "to": 12,
+      "credit": "Daniel Warren",
+      "yt": "F-lf6_fvsUU",
+      "say": "a4.mp3",
+      "text": "양키스는 십일 회 말 버니 윌리엄스의 끝내기 홈런으로 일차전을 가져갔어.",
+      "kick": "연장 11회",
+      "head": "윌리엄스 끝내기<br><b>양키스 승</b>",
+      "sub": "윌리엄스 끝내기 홈런",
+      "note": "출처: SABR·CBS Sports · 영상: Daniel Warren",
+      "fx": [
+        {
+          "at": 1.0,
+          "text": "억울",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "이게 <b>홈런</b>?<br>댓글로 판정해 줘",
+    "cta": "오리올스 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "오리올스 팬 친구한테 보내 줘."
+  }
+}
