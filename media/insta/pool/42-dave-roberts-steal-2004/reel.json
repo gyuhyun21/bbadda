@@ -1,0 +1,111 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 42,
+    "series": "그날의 야구",
+    "ep": 23,
+    "facts": "센세 확인 2026-12-10(SABR·MLB.com·CBS Sports, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 11.5,
+      "credit": "MLB",
+      "yt": "EMEylcp7E7s",
+      "say": "a1.mp3",
+      "text": "이천사년 아메리칸리그 챔피언십시리즈 사차전, 펜웨이 파크. 시리즈 영 대 삼, 구 회 말 삼 대 사로 뒤진 보스턴. 리베라가 밀라를 볼넷으로 내보내자 대주자 데이브 로버츠가 나왔어.",
+      "kick": "그날의 야구 #23",
+      "head": "0승 3패, 9회 말<br><b>3:4 벼랑 끝</b>",
+      "sub": "2004 ALCS 4차전, 펜웨이 파크",
+      "note": "출처: SABR·MLB.com · 영상: MLB",
+      "fx": [
+        {
+          "at": 8.5,
+          "text": "대주자",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 4,
+      "to": 10,
+      "credit": "Joel Moxley",
+      "yt": "fDbHnsNtQv0",
+      "say": "a2.mp3",
+      "text": "리베라는 일루에 견제를 세 번 던졌어. 그리고 로버츠가 뛰었고, 이루 세이프.",
+      "kick": "견제 3번",
+      "head": "그래도<br><b>뛰었다</b>",
+      "sub": "로버츠 2루 도루 성공",
+      "note": "출처: SABR·MLB.com · 영상: Joel Moxley",
+      "fx": [
+        {
+          "at": 1.0,
+          "text": "두근두근",
+          "style": "mind",
+          "pos": "low"
+        },
+        {
+          "at": 3.8,
+          "text": "세이프",
+          "style": "stamp"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 1,
+      "to": 7.5,
+      "credit": "ESPN Throwback",
+      "yt": "jfGsOMKy0YU",
+      "say": "a3.mp3",
+      "text": "이어서 빌 뮬러의 중전 안타. 로버츠가 홈을 밟아 사 대 사 동점이 됐어.",
+      "kick": "곧바로",
+      "head": "뮬러 중전 안타<br><b>4:4 동점</b>",
+      "sub": "뮬러 적시타, 4:4 동점",
+      "note": "출처: SABR·MLB.com · 영상: ESPN Throwback",
+      "fx": [
+        {
+          "at": 2.6,
+          "text": "4:4",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "xYxSZJ9GZ-w",
+      "say": "a4.mp3",
+      "text": "연장 십이 회 말, 데이비드 오티스의 끝내기 투런 홈런. 보스턴은 그날부터 네 판을 내리 이겨 영 대 삼을 뒤집었어.",
+      "kick": "연장 12회",
+      "head": "오티스 끝내기<br><b>0:3 대역전 시작</b>",
+      "sub": "오티스 끝내기 투런, 6:4",
+      "note": "출처: SABR·MLB.com·CBS Sports · 영상: MLB",
+      "fx": [
+        {
+          "at": 1.5,
+          "text": "끝",
+          "style": "stamp"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "이 <b>도루</b><br>기억나?",
+    "cta": "레드삭스 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "레드삭스 팬 친구한테 보내 줘."
+  }
+}
