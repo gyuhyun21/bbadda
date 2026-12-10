@@ -1,0 +1,112 @@
+{
+  "music": "bgm-breaking",
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 7.5,
+      "credit": "KBS News",
+      "yt": "V_uFeoNqkQU",
+      "kick": "FA 계약 완료 9명",
+      "head": "9명이 790억,<br>3명이 <b>603억</b>",
+      "sub": "FA 9명 790억, 3명이 603억",
+      "note": "출처: SPOTV NEWS·OSEN(2026-12-10) · 영상: KBS News(2026-12-10)",
+      "say": "a1.mp3",
+      "text": "에프에이 아홉 명이 칠백구십억, 그중 세 명이 육백삼억이야."
+    },
+    {
+      "src": "motion1.mp4",
+      "kind": "motion",
+      "template": "rank",
+      "props": {
+        "title": "FA 총액 TOP 5",
+        "items": [
+          {
+            "rank": "1",
+            "name": "구자욱 SSG",
+            "value": "308억"
+          },
+          {
+            "rank": "2",
+            "name": "원태인 삼성",
+            "value": "195억"
+          },
+          {
+            "rank": "3",
+            "name": "홍창기 KIA",
+            "value": "100억"
+          },
+          {
+            "rank": "4",
+            "name": "최지훈 SSG",
+            "value": "67억"
+          },
+          {
+            "rank": "5",
+            "name": "양의지 두산",
+            "value": "55억"
+          }
+        ]
+      },
+      "kick": "12월 10일까지 FA 총액",
+      "head": "세 명이<br>전체의 <b>76%</b>",
+      "sub": "구자욱·원태인·홍창기 603억",
+      "note": "계산: (308+195+100)억÷790억 · 출처: SPOTV NEWS·OSEN(2026-12-10)",
+      "say": "a2.mp3",
+      "text": "구자욱, 원태인, 홍창기 셋이 전체의 칠십육 퍼센트를 가져갔어."
+    },
+    {
+      "src": "motion2.mp4",
+      "kind": "motion",
+      "template": "compare",
+      "props": {
+        "items": [
+          {
+            "name": "역대 1위",
+            "value": "989",
+            "unit": "억",
+            "note": "FA 시장 총액"
+          },
+          {
+            "name": "역대 2위",
+            "value": "823",
+            "unit": "억",
+            "note": "FA 시장 총액"
+          },
+          {
+            "name": "올해(9명)",
+            "value": "790",
+            "unit": "억",
+            "note": "12월 10일까지"
+          }
+        ],
+        "highlight": "올해(9명)"
+      },
+      "kick": "역대 FA 시장 총액",
+      "head": "벌써<br>역대 <b>3위</b>",
+      "sub": "1위 989억까지 199억 남음",
+      "note": "계산: 989억−790억 · 출처: SPOTV NEWS·OSEN(2026-12-10)",
+      "say": "a3.mp3",
+      "text": "벌써 역대 삼위고, 일위 구백팔십구억까지는 백구십구억 남았어."
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 2,
+      "to": 8,
+      "credit": "KBO",
+      "yt": "GbhM0iD1Px8",
+      "kick": "아직 계약 안 한 FA",
+      "head": "박동원 포함<br><b>13명</b> 남았다",
+      "sub": "미계약 13명, 박동원·김호령 등",
+      "note": "출처: SPOTV NEWS(2026-12-10) · 영상: KBO(2025-10-30)",
+      "say": "a4.mp3",
+      "text": "그런데 아직 박동원, 김호령 포함 열세 명이 시장에 남아 있어."
+    }
+  ],
+  "end": {
+    "kick": "FA 시장 총액 790억",
+    "head": "첫 1000억 시장,<br>넘을까?",
+    "cta": "너라면? 댓글로",
+    "say": "a5.mp3"
+  }
+}
