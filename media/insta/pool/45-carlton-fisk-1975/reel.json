@@ -1,0 +1,105 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 45,
+    "series": "그날의 야구",
+    "ep": 26,
+    "facts": "센세 확인 2026-12-11(MLB.com·명예의 전당, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 2,
+      "to": 11,
+      "credit": "TG Classic Sports",
+      "yt": "KjTrvJTDbFk",
+      "say": "a1.mp3",
+      "text": "천구백칠십오년 월드시리즈 육차전, 보스턴 펜웨이 파크. 신시내티에 이승 삼패로 몰린 보스턴은 팔 회 말 삼 대 육으로 뒤져 있었어.",
+      "kick": "그날의 야구 #26",
+      "head": "2승 3패, 8회 말<br><b>3:6 벼랑 끝</b>",
+      "sub": "1975 월드시리즈 6차전, 펜웨이 파크",
+      "note": "출처: MLB.com·명예의 전당 · 영상: TG Classic Sports",
+      "fx": []
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 3,
+      "to": 10,
+      "credit": "MLB",
+      "yt": "kPJfLELW2Ew",
+      "say": "a2.mp3",
+      "text": "투아웃 뒤 대타 버니 카보의 쓰리런 홈런. 육 대 육 동점이 됐어.",
+      "kick": "2사 후 대타",
+      "head": "카보 3점 홈런<br><b>6:6 동점</b>",
+      "sub": "카보 대타 3점 홈런, 6:6",
+      "note": "출처: MLB.com·명예의 전당 · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.6,
+          "text": "6:6",
+          "style": "stamp"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 2,
+      "to": 9.5,
+      "credit": "MLB",
+      "yt": "2WRi6iZAl-I",
+      "say": "a3.mp3",
+      "text": "십이 회 말 선두 타자 칼턴 피스크가 팻 다시의 공을 받아쳤어. 타구는 왼쪽 파울 폴 쪽으로 날아갔고,",
+      "kick": "연장 12회",
+      "head": "피스크의 타구<br><b>폴 쪽으로</b>",
+      "sub": "피스크, 다시의 공을 받아침",
+      "note": "출처: MLB.com·명예의 전당 · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.6,
+          "text": "제발",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 9.5,
+      "credit": "iStephenReviews",
+      "yt": "_m6GHOPrGcs",
+      "say": "a4.mp3",
+      "text": "피스크는 두 팔을 흔들며 페어를 빌었어. 공은 폴을 맞았고 칠 대 육 끝내기 홈런. 시리즈는 칠차전으로 갔어.",
+      "kick": "페어!",
+      "head": "두 팔로 빈<br><b>끝내기 홈런</b>",
+      "sub": "폴 맞은 끝내기 홈런, 7:6",
+      "note": "출처: MLB.com·명예의 전당 · 영상: iStephenReviews",
+      "fx": [
+        {
+          "at": 1.2,
+          "text": "들어가라",
+          "style": "mind",
+          "pos": "low"
+        },
+        {
+          "at": 4.8,
+          "text": "7:6",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "이 <b>손짓</b><br>기억나?",
+    "cta": "레드삭스 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "레드삭스 팬 친구한테 보내 줘."
+  }
+}
