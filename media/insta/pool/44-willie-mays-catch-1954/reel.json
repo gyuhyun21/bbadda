@@ -1,0 +1,106 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 44,
+    "series": "그날의 야구",
+    "ep": 25,
+    "facts": "센세 확인 2026-12-11(SABR·MLB.com·History.com, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 9.6,
+      "credit": "chawk720",
+      "yt": "gUK9lG-7HTc",
+      "say": "a1.mp3",
+      "text": "천구백오십사년 월드시리즈 일차전, 뉴욕 폴로 그라운즈. 팔 회 초 이 대 이 동점, 클리블랜드가 일·이루에 주자를 두고 강타자 빅 워츠가 타석에 섰어.",
+      "kick": "그날의 야구 #25",
+      "head": "8회 초 2:2<br><b>주자 1·2루 위기</b>",
+      "sub": "1954 월드시리즈 1차전, 폴로 그라운즈",
+      "note": "출처: SABR·MLB.com·History.com · 영상: chawk720",
+      "fx": [
+        {
+          "at": 7.0,
+          "text": "위기",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 2,
+      "to": 9.5,
+      "credit": "MLB Vault",
+      "yt": "7bLt2xKaNH0",
+      "say": "a2.mp3",
+      "text": "워츠의 타구는 중앙 담장 쪽으로 쭉 뻗었고, 중견수 윌리 메이스가 등을 돌린 채 달려가 어깨 너머로 공을 잡아냈어.",
+      "kick": "더 캐치",
+      "head": "등 돌린 채<br><b>어깨 너머 캐치</b>",
+      "sub": "메이스, 어깨 너머로 잡아냄",
+      "note": "출처: SABR·MLB.com · 영상: MLB Vault",
+      "fx": [
+        {
+          "at": 5.4,
+          "text": "잡았다",
+          "style": "stamp"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 3,
+      "to": 9,
+      "credit": "20th Century Time Machine",
+      "yt": "FSiCT8oejug",
+      "say": "a3.mp3",
+      "text": "메이스는 바로 몸을 돌려 내야로 던졌고, 이루 주자 래리 도비는 홈에 들어오지 못했어.",
+      "kick": "그리고 송구",
+      "head": "바로 돌아서<br><b>내야로 송구</b>",
+      "sub": "도비 득점 막은 송구",
+      "note": "출처: MLB.com·History.com · 영상: 20th Century Time Machine",
+      "fx": [
+        {
+          "at": 1.2,
+          "text": "슝",
+          "style": "sfx",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 6,
+      "to": 12.8,
+      "credit": "Historic Films",
+      "yt": "gjQQL9uhAYM",
+      "say": "a4.mp3",
+      "text": "그리고 십 회 말, 대타 더스티 로즈의 끝내기 홈런. 자이언츠가 일차전을 가져갔어.",
+      "kick": "연장 10회",
+      "head": "대타 로즈<br><b>끝내기 홈런</b>",
+      "sub": "로즈 대타 끝내기 홈런",
+      "note": "출처: SABR·History.com · 영상: Historic Films",
+      "fx": [
+        {
+          "at": 1.0,
+          "text": "끝내기",
+          "style": "pop",
+          "pos": "top"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "역대 최고<br><b>수비</b> 맞아?",
+    "cta": "야구 좋아하는 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 좋아하는 친구한테 보내 줘."
+  }
+}
