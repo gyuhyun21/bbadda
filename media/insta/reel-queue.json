@@ -88,7 +88,8 @@
     "2026-12-04": "pool/34-joe-carter-1993",
     "2026-12-05": "pool/37-switch-pitcher-rule",
     "2026-12-08": "pool/40-2014-ks5-choi-walkoff",
-    "2026-12-11": "pool/43-jeffrey-maier-1996"
+    "2026-12-11": "pool/43-jeffrey-maier-1996",
+    "2026-12-12": "pool/45-carlton-fisk-1975"
   },
   "2026-11-12": [
     "2026-11-12-reel",
@@ -249,5 +250,8 @@
     "pool/43-jeffrey-maier-1996",
     "pool/44-willie-mays-catch-1954",
     "2026-12-11-night"
+  ],
+  "2026-12-12": [
+    "pool/45-carlton-fisk-1975"
   ]
 }
