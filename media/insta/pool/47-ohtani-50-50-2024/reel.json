@@ -1,0 +1,113 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 47,
+    "series": "그날의 야구",
+    "ep": 28,
+    "facts": "센세 확인 2026-12-13(MLB.com·CBS News·PBS, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 14,
+      "credit": "MLB",
+      "yt": "LJKSyxD7oFA",
+      "say": "a1.mp3",
+      "text": "이천이십사년 구월 십구일, 마이애미. 오타니 쇼헤이는 홈런 사십팔 개, 도루 사십구 개로 이 경기를 시작했어. 첫 타석부터 이루타.",
+      "kick": "그날의 야구 #28",
+      "head": "48홈런 49도루<br><b>그날 마이애미</b>",
+      "sub": "2024.9.19 마이애미, 1회 선두 2루타",
+      "note": "출처: MLB.com·CBS News·PBS · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.6,
+          "text": "48-49",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 1,
+      "to": 10,
+      "credit": "ESPN MLB",
+      "yt": "82VRnmN5VTU",
+      "say": "a2.mp3",
+      "text": "곧바로 삼루를 훔쳐 도루 오십 개. 이 회에 도루 하나를 더 했어.",
+      "kick": "1회 3루 도루",
+      "head": "도루 50개<br><b>먼저 채웠다</b>",
+      "sub": "1회 3루 도루로 50번째, 2회 51번째",
+      "note": "출처: MLB.com·CBS News·PBS · 영상: ESPN MLB",
+      "fx": [
+        {
+          "at": 1.8,
+          "text": "도루 50",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 1,
+      "to": 13,
+      "credit": "MLB Walk Offs & Game Winning Plays",
+      "yt": "97JjiuRwhcc",
+      "say": "a3.mp3",
+      "text": "그리고 육 회 사십구 호, 칠 회 오십 호 홈런. 메이저리그 최초의 오십 홈런, 오십 도루였어.",
+      "kick": "7회 50호",
+      "head": "메이저리그 최초<br><b>50-50</b>",
+      "sub": "6회 49호, 7회 50호 홈런",
+      "note": "출처: MLB.com·CBS News·PBS · 영상: MLB Walk Offs",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "50-50",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 14,
+      "credit": "MLB",
+      "yt": "hO95o70UOmk",
+      "say": "a4.mp3",
+      "text": "구 회엔 오십일 호까지. 여섯 타수 여섯 안타, 홈런 세 개, 십 타점. 다저스는 이십 대 사로 이기고 가을야구를 확정했어.",
+      "kick": "9회 51호",
+      "head": "6타수 6안타<br><b>3홈런 10타점</b>",
+      "sub": "9회 51호, 20:4 승리·가을야구 확정",
+      "note": "출처: MLB.com·CBS News·PBS · 영상: MLB",
+      "fx": [
+        {
+          "at": 2.4,
+          "text": "6타수 6안타",
+          "style": "pop",
+          "pos": "low"
+        },
+        {
+          "at": 5.6,
+          "text": "말이 돼?",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "한 경기에<br><b>이게 다?</b>",
+    "cta": "오타니 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "오타니 팬 친구한테 보내 줘."
+  }
+}
