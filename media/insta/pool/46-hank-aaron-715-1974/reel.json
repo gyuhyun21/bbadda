@@ -1,0 +1,112 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 46,
+    "series": "그날의 야구",
+    "ep": 27,
+    "facts": "센세 확인 2026-12-13(MLB.com·명예의 전당·SABR, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 13,
+      "credit": "Chris Lango",
+      "yt": "8gnzfeeXR4g",
+      "say": "a1.mp3",
+      "text": "천구백칠십사년 사월 팔일, 애틀랜타. 오만 삼천칠백칠십오 명이 한 타자를 기다렸어. 행크 애런은 나흘 전 개막전에서 베이브 루스의 칠백십사 홈런과 이미 나란히 섰거든.",
+      "kick": "그날의 야구 #27",
+      "head": "5만 3775명이<br><b>기다린 한 타석</b>",
+      "sub": "1974.4.8 애틀랜타, 관중 53,775명",
+      "note": "출처: MLB.com·명예의 전당·SABR · 영상: Chris Lango",
+      "fx": [
+        {
+          "at": 2.5,
+          "text": "53,775명",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 11,
+      "credit": "MLB",
+      "yt": "QjqYThEVoSQ",
+      "say": "a2.mp3",
+      "text": "사 회 말, 다저스가 삼 대 일로 앞선 상황. 투수는 알 다우닝. 애런은 첫 공, 볼을 골랐어.",
+      "kick": "4회 말 1:3",
+      "head": "투수 알 다우닝<br><b>첫 공은 볼</b>",
+      "sub": "4회 말 1:3, 다우닝 상대 첫 공 볼",
+      "note": "출처: MLB.com·명예의 전당·SABR · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.6,
+          "text": "볼",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 13,
+      "credit": "Reelblack One",
+      "yt": "1QB_1VADpls",
+      "say": "a3.mp3",
+      "text": "그리고 두 번째 공. 이날 처음 휘두른 배트에 타구는 왼쪽 담장을 넘어갔어. 삼 대 삼 동점, 칠백십오 호 홈런.",
+      "kick": "두 번째 공",
+      "head": "첫 스윙에<br><b>715호</b>",
+      "sub": "첫 스윙, 3:3 동점 715호 홈런",
+      "note": "출처: MLB.com·명예의 전당·SABR · 영상: Reelblack One",
+      "fx": [
+        {
+          "at": 2.4,
+          "text": "넘어가라",
+          "style": "mind",
+          "pos": "low"
+        },
+        {
+          "at": 5.6,
+          "text": "715",
+          "style": "stamp"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 5,
+      "to": 13,
+      "credit": "Daniel Warren",
+      "yt": "gZv2Yq8Ptws",
+      "say": "a4.mp3",
+      "text": "공은 관중석이 아니라 불펜으로 떨어졌어. 잡은 사람은 같은 팀 구원 투수 톰 하우스였어.",
+      "kick": "그 공은",
+      "head": "불펜의<br><b>동료 글러브로</b>",
+      "sub": "같은 팀 투수 톰 하우스가 잡은 공",
+      "note": "출처: MLB.com·명예의 전당·SABR · 영상: Daniel Warren",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "내 공이다",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "715호 공,<br><b>네가 잡았다면?</b>",
+    "cta": "야구 역사 이야기 매일 받으려면 팔로우",
+    "say": "a5.mp3",
+    "text": "칠백십오 호 공, 네가 잡았다면 어떻게 했을까?"
+  }
+}
