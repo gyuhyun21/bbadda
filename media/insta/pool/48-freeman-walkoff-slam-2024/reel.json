@@ -1,0 +1,112 @@
+{
+  "music": "bgm-breaking",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 48,
+    "series": "그날의 야구",
+    "ep": 29,
+    "facts": "센세 확인 2026-12-14(MLB.com·ESPN, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 14,
+      "credit": "MLB",
+      "yt": "0VjYP_73TkY",
+      "say": "a1.mp3",
+      "text": "이천이십사년 월드시리즈 일차전, 다저스타디움. 연장 십 회 초 양키스가 한 점을 내 삼 대 이로 앞섰어.",
+      "kick": "그날의 야구 #29",
+      "head": "월드시리즈 1차전<br><b>연장 10회 2:3</b>",
+      "sub": "2024 WS 1차전, 10회 초 양키스 3:2",
+      "note": "출처: MLB.com·ESPN · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.2,
+          "text": "2:3",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 13,
+      "credit": "MLB",
+      "yt": "jrDacPNWBGA",
+      "say": "a2.mp3",
+      "text": "십 회 말 투아웃 이, 삼루. 양키스는 무키 베츠를 고의사구로 거르고 만루에서 프레디 프리먼을 골랐어. 프리먼은 오른쪽 발목을 심하게 다친 채 뛰고 있었어.",
+      "kick": "2사 만루",
+      "head": "베츠 거르고<br><b>프리먼 선택</b>",
+      "sub": "베츠 고의사구, 2사 만루에 프리먼",
+      "note": "출처: MLB.com·ESPN · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.2,
+          "text": "거른다",
+          "style": "pop",
+          "pos": "low"
+        },
+        {
+          "at": 7.0,
+          "text": "발목 괜찮나",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 2,
+      "to": 13,
+      "credit": "ESPN MLB",
+      "yt": "lJ75x2_W9FY",
+      "say": "a3.mp3",
+      "text": "투수는 네스터 코르테스. 프리먼이 받아친 타구는 그대로 담장을 넘어갔어.",
+      "kick": "투수 코르테스",
+      "head": "한 번의 스윙<br><b>담장 너머로</b>",
+      "sub": "코르테스 상대, 담장 넘긴 타구",
+      "note": "출처: MLB.com·ESPN · 영상: ESPN MLB",
+      "fx": [
+        {
+          "at": 2.6,
+          "text": "넘어간다",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 13,
+      "credit": "funanuf",
+      "yt": "eL6NIEMSSAI",
+      "say": "a4.mp3",
+      "text": "육 대 삼 끝내기 만루 홈런. 월드시리즈 역사상 첫 끝내기 만루 홈런이었어.",
+      "kick": "6:3 끝내기",
+      "head": "WS 역사상 첫<br><b>끝내기 만루포</b>",
+      "sub": "6:3, WS 첫 끝내기 만루 홈런",
+      "note": "출처: MLB.com·ESPN · 영상: funanuf",
+      "fx": [
+        {
+          "at": 0.8,
+          "text": "6:3",
+          "style": "stamp"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "발목 다친 타자의<br><b>만루 홈런</b>",
+    "cta": "다저스 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "다저스 팬 친구한테 보내 줘."
+  }
+}
