@@ -1,0 +1,49 @@
+{
+  "music": "bgm-breaking",
+  "segments": [
+    {
+      "src": "clip1.mp4", "from": 0, "to": 8, "credit": "KBO", "yt": "tZYjTW5rs9Y",
+      "kick": "KIA 김도영 2027 연봉",
+      "head": "반토막 연봉이<br>1년 만에 <b>8억</b>",
+      "sub": "2억5000만 → 8억, 220% 인상",
+      "note": "출처: 일간스포츠·SPOTV NEWS·서울신문(2026-12-13) · 영상: KBO(2026-10-12)",
+      "say": "a1.mp3",
+      "text": "반토막 났던 김도영 연봉이 일 년 만에 팔억이 됐어."
+    },
+    {
+      "src": "motion1.mp4", "kind": "motion", "template": "rank",
+      "props": {"title":"김도영 연봉","items":[{"rank":"2027","name":"45홈런 MVP","value":"8억"},{"rank":"2026","name":"부상 시즌","value":"2.5억"},{"rank":"2025","name":"첫 MVP 뒤","value":"5억"},{"rank":"2024","name":"MVP 전","value":"1억"}]},
+      "kick": "김도영 연봉 4년",
+      "head": "오르고 깎이고<br>다시 <b>8억</b>",
+      "sub": "1억 → 5억 → 2억5000만 → 8억",
+      "note": "출처: 일간스포츠·SPOTV NEWS·서울신문(2026-12-13)",
+      "say": "a2.mp3",
+      "text": "일억에서 오억, 부상으로 이억 오천, 그리고 팔억이야."
+    },
+    {
+      "src": "clip2.mp4", "from": 0, "to": 6.3, "credit": "기아타이거즈 KIA TIGERS", "yt": "apqaT6J8YP4",
+      "kick": "2026 김도영",
+      "head": "45홈런에<br>두 번째 <b>MVP</b>",
+      "sub": "135경기 45홈런 118타점, MVP",
+      "note": "출처: 일간스포츠·SPOTV NEWS·서울신문(2026-12-13) · 영상: 기아타이거즈 KIA TIGERS(2026-12-11)",
+      "say": "a3.mp3",
+      "text": "올해 사십오 홈런으로 두 번째 엠브이피를 받았거든."
+    },
+    {
+      "src": "motion2.mp4", "kind": "motion", "template": "compare",
+      "props": {"items":[{"name":"이정후","value":"7.5","unit":"억","note":"종전 6년 차 최고"},{"name":"김도영","value":"8","unit":"억","note":"2027 연봉"}],"highlight":"김도영"},
+      "kick": "6년 차 최고 연봉",
+      "head": "이정후도<br><b>넘었다</b>",
+      "sub": "종전 최고 이정후 7억5000만",
+      "note": "출처: 일간스포츠·SPOTV NEWS·서울신문(2026-12-13)",
+      "say": "a4.mp3",
+      "text": "육 년 차 최고였던 이정후 칠억 오천만 원도 넘었어."
+    }
+  ],
+  "end": {
+    "kick": "MVP 두 번, 연봉 8억",
+    "head": "8억이면<br>아직 싸다?",
+    "cta": "너라면? 댓글로",
+    "say": "a5.mp3"
+  }
+}
