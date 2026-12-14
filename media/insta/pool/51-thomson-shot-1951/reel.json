@@ -1,0 +1,106 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 51,
+    "series": "그날의 야구",
+    "ep": 32,
+    "facts": "센세 확인 2026-12-15(MLB.com·SABR·History, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 14,
+      "credit": "Jim Murphy",
+      "yt": "lrI7dVj90zs",
+      "say": "a1.mp3",
+      "text": "천구백오십일년 팔월, 브루클린 다저스는 뉴욕 자이언츠보다 열세 경기나 앞서 있었어. 그런데 자이언츠가 끝까지 따라붙어 마지막 한 경기로 우승을 가리게 됐어.",
+      "kick": "그날의 야구 #32",
+      "head": "8월엔 13경기 차<br><b>결국 단판 승부</b>",
+      "sub": "1951 자이언츠·다저스, 폴로 그라운즈",
+      "note": "출처: MLB.com·SABR·History · 영상: Jim Murphy",
+      "fx": [
+        {
+          "at": 3.4,
+          "text": "13경기 차",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 15,
+      "credit": "Classic Sports Pictures",
+      "yt": "l5tswM9edGs",
+      "say": "a2.mp3",
+      "text": "그 경기 구 회 말, 다저스가 사 대 일로 앞섰어. 휘트니 록먼의 적시 이루타로 사 대 이가 되자, 다저스는 선발 돈 뉴컴을 내리고 랄프 브랑카를 올렸어.",
+      "kick": "9회 말 2:4",
+      "head": "록먼 2루타<br><b>투수 교체</b>",
+      "sub": "록먼 적시 2루타 2:4, 뉴컴→브랑카",
+      "note": "출처: MLB.com·SABR·History · 영상: Classic Sports Pictures",
+      "fx": [
+        {
+          "at": 6.0,
+          "text": "투수 교체",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 14,
+      "credit": "MLB",
+      "yt": "vsyYMfEA1sg",
+      "say": "a3.mp3",
+      "text": "원아웃 이, 삼루에 타석엔 바비 톰슨. 브랑카의 두 번째 공을 받아친 타구가 왼쪽 관중석으로 넘어갔어.",
+      "kick": "1사 2·3루",
+      "head": "톰슨의 스윙<br><b>왼쪽 관중석</b>",
+      "sub": "브랑카의 두 번째 공, 왼쪽 관중석",
+      "note": "출처: MLB.com·SABR·History · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.6,
+          "text": "넘어간다",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 14,
+      "credit": "Daniel Warren",
+      "yt": "ZNt1ZoDRMkQ",
+      "say": "a4.mp3",
+      "text": "오 대 사 역전 끝내기 쓰리런. 자이언츠가 내셔널리그 우승을 차지했어. 세계를 울린 한 방이라 불리는 홈런이야.",
+      "kick": "5:4 끝내기",
+      "head": "세계를 울린<br><b>한 방</b>",
+      "sub": "5:4 역전 끝내기, 자이언츠 우승",
+      "note": "출처: MLB.com·SABR·History · 영상: Daniel Warren",
+      "fx": [
+        {
+          "at": 0.8,
+          "text": "5:4",
+          "style": "stamp"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "13경기 차를<br><b>뒤집은 한 방</b>",
+    "cta": "야구 역사 이야기 매일 받으려면 팔로우",
+    "say": "a5.mp3",
+    "text": "이런 야구 역사 매일 받으려면 팔로우."
+  }
+}
