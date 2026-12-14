@@ -1,0 +1,106 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 50,
+    "series": "그날의 야구",
+    "ep": 31,
+    "facts": "센세 확인 2026-12-15(MLB.com·명예의 전당·SABR, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 14,
+      "credit": "Baseball Ruski",
+      "yt": "8YXtf1RSXuE",
+      "say": "a1.mp3",
+      "text": "천구백오십육년 월드시리즈 오차전, 양키스타디움. 양키스 투수 돈 라슨이 브루클린 다저스 타선을 상대로 마운드에 섰어.",
+      "kick": "그날의 야구 #31",
+      "head": "월드시리즈 5차전<br><b>투수 돈 라슨</b>",
+      "sub": "1956 WS 5차전 양키스타디움",
+      "note": "출처: MLB.com·명예의 전당·SABR · 영상: Baseball Ruski",
+      "fx": [
+        {
+          "at": 5.0,
+          "text": "긴장된다",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 14,
+      "credit": "MLB",
+      "yt": "wxYTSZhOa2Q",
+      "say": "a2.mp3",
+      "text": "사 회 미키 맨틀의 솔로 홈런, 육 회에 한 점을 더해 양키스가 이 대 영으로 앞섰어. 그동안 다저스 타자는 아무도 일루를 밟지 못했어.",
+      "kick": "양키스 2:0",
+      "head": "다저스 타자<br><b>1루도 못 밟았다</b>",
+      "sub": "맨틀 솔로포·6회 추가점, 2:0",
+      "note": "출처: MLB.com·명예의 전당·SABR · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.6,
+          "text": "2:0",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 5,
+      "to": 14,
+      "credit": "MLB",
+      "yt": "roZUjcYj95k",
+      "say": "a3.mp3",
+      "text": "구 회 투아웃, 마지막 타자는 대타 데일 미첼. 마지막 공은 스트라이크 판정, 삼진이었어.",
+      "kick": "9회 2아웃",
+      "head": "마지막 타자<br><b>대타 미첼</b>",
+      "sub": "대타 미첼, 스트라이크 판정 삼진",
+      "note": "출처: MLB.com·명예의 전당·SABR · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "삼진",
+          "style": "stamp"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 11,
+      "credit": "Daniel Warren",
+      "yt": "W8Pzb-C1OLc",
+      "say": "a4.mp3",
+      "text": "월드시리즈 역사상 첫 퍼펙트게임. 포수 요기 베라가 달려와 라슨의 품에 뛰어들었어.",
+      "kick": "퍼펙트게임",
+      "head": "WS 역사상 첫<br><b>퍼펙트게임</b>",
+      "sub": "베라가 라슨 품에 뛰어든 순간",
+      "note": "출처: MLB.com·명예의 전당·SABR · 영상: Daniel Warren",
+      "fx": [
+        {
+          "at": 2.2,
+          "text": "퍼펙트",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "27명 모두<br><b>돌려보냈다</b>",
+    "cta": "야구 역사 이야기 매일 받으려면 팔로우",
+    "say": "a5.mp3",
+    "text": "이런 야구 역사 매일 받으려면 팔로우."
+  }
+}
