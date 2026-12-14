@@ -1,0 +1,68 @@
+{
+  "music": "bgm-morning",
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 9.5,
+      "credit": "KBO",
+      "yt": "lQs_IiO6xFc",
+      "kick": "KT 내부 FA 6명, 10구단 최다",
+      "head": "FA 6명 중 1번은<br><b>36세 김상수</b>",
+      "sub": "KT 첫 FA 계약, 2+1년 최대 18억",
+      "note": "출처: 스타뉴스·알파경제·재경일보(2026-12-14) · 영상: KBO(2026-07-24)",
+      "say": "a1.mp3",
+      "text": "케이티 에프에이 여섯 명 중 제일 먼저 잡은 건 서른여섯 살 김상수야."
+    },
+    {
+      "src": "motion1.mp4",
+      "kind": "motion",
+      "template": "compare",
+      "props": {
+        "items": [
+          {"name": "첫 FA 삼성", "value": "18", "unit": "억", "note": "3년"},
+          {"name": "둘째 KT", "value": "29", "unit": "억", "note": "4년"},
+          {"name": "셋째 KT", "value": "18", "unit": "억", "note": "2+1년"}
+        ],
+        "highlight": 3
+      },
+      "kick": "세 번째 FA",
+      "head": "세 번 합치면<br><b>최대 65억</b>",
+      "sub": "삼성 18억 · KT 29억 · KT 18억",
+      "note": "출처: 알파경제·재경일보(2026-12-14)",
+      "say": "a2.mp3",
+      "text": "세 번째 에프에이야. 세 번 합치면 최대 육십오억."
+    },
+    {
+      "src": "motion2.mp4",
+      "kind": "motion",
+      "template": "stat",
+      "props": {"prefix": "2026시즌", "value": "131", "unit": "경기", "label": "출루율 0.378"},
+      "kick": "단장이 꼽은 이유",
+      "head": "이유는<br><b>출루율·수비</b>",
+      "sub": "131경기 타율 0.282 · 출루율 0.378",
+      "note": "출처: 스타뉴스·알파경제·재경일보(2026-12-14)",
+      "say": "a3.mp3",
+      "text": "단장이 꼽은 이유는 출루율 영 점 삼칠팔, 그리고 안정적인 수비야."
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 7,
+      "credit": "kt wiz 위즈TV",
+      "yt": "aJyMI3sgb-A",
+      "kick": "기본 2년 + 조건부 1년",
+      "head": "+1년은<br><b>조건을 채워야</b>",
+      "sub": "기본 2년 13억, 조건 채우면 +1년 5억",
+      "note": "출처: 스타뉴스·알파경제·재경일보(2026-12-14) · 영상: kt wiz 위즈TV(2026-12-14)",
+      "say": "a4.mp3",
+      "text": "기본은 이 년 십삼억, 조건을 채우면 일 년 오억이 더 붙어."
+    }
+  ],
+  "end": {
+    "kick": "남은 KT FA 5명",
+    "head": "36세에 2+1년,<br>남는 장사?",
+    "cta": "너라면? 댓글로",
+    "say": "a5.mp3"
+  }
+}
