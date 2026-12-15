@@ -91,7 +91,8 @@
     "2026-12-11": "pool/43-jeffrey-maier-1996",
     "2026-12-12": "pool/45-carlton-fisk-1975",
     "2026-12-14": "pool/47-ohtani-50-50-2024",
-    "2026-12-15": "pool/49-mazeroski-1960"
+    "2026-12-15": "pool/49-mazeroski-1960",
+    "2026-12-16": "pool/51-thomson-shot-1951"
   },
   "2026-11-12": [
     "2026-11-12-reel",
@@ -275,5 +276,8 @@
     "pool/49-mazeroski-1960",
     "pool/50-larsen-perfect-game-1956",
     "2026-12-15-night"
+  ],
+  "2026-12-16": [
+    "pool/51-thomson-shot-1951"
   ]
 }
