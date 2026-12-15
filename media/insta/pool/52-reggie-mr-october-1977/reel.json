@@ -1,0 +1,106 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 52,
+    "series": "그날의 야구",
+    "ep": 33,
+    "facts": "센세 확인 2026-12-16(명예의 전당·SABR·History, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 14,
+      "credit": "MLB",
+      "yt": "hDMYVtzHGuI",
+      "say": "a1.mp3",
+      "text": "천구백칠십칠년 월드시리즈 육차전, 양키스타디움. 레지 잭슨은 이 회 볼넷을 고른 뒤, 사 회 버트 후턴의 초구를 받아쳐 오른쪽 관중석으로 넘겼어.",
+      "kick": "그날의 야구 #33",
+      "head": "4회 초구<br><b>첫 번째 홈런</b>",
+      "sub": "1977 WS 6차전, 4회 후턴의 초구",
+      "note": "출처: 명예의 전당·SABR·History · 영상: MLB",
+      "fx": [
+        {
+          "at": 5.8,
+          "text": "초구",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 14,
+      "credit": "TG Classic Sports",
+      "yt": "GHgZdnSyqS4",
+      "say": "a2.mp3",
+      "text": "오 회엔 바뀐 투수 엘리아스 소사의 초구를 또 넘겼어. 두 타석 연속 초구 홈런.",
+      "kick": "5회",
+      "head": "또 초구<br><b>두 번째 홈런</b>",
+      "sub": "5회 소사의 초구, 연속 초구 홈런",
+      "note": "출처: 명예의 전당·SABR·History · 영상: TG Classic Sports",
+      "fx": [
+        {
+          "at": 2.0,
+          "text": "또?",
+          "style": "mind",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 14,
+      "credit": "MLB",
+      "yt": "LZNTzxVNv24",
+      "say": "a3.mp3",
+      "text": "팔 회 세 번째 투수 찰리 허프의 너클볼, 이번에도 초구였어. 타구는 가운데 담장을 넘어갔어.",
+      "kick": "8회",
+      "head": "허프의 너클볼<br><b>또 초구</b>",
+      "sub": "8회 허프의 초구, 가운데 담장 너머",
+      "note": "출처: 명예의 전당·SABR·History · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.2,
+          "text": "3연발",
+          "style": "stamp"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 13,
+      "credit": "Witnify",
+      "yt": "KO5NCopD7jc",
+      "say": "a4.mp3",
+      "text": "세 번의 스윙, 세 개의 홈런. 양키스는 팔 대 사로 이겨 우승했고, 레지 잭슨은 미스터 옥토버라는 이름을 굳혔어.",
+      "kick": "Mr. October",
+      "head": "세 번의 스윙<br><b>세 개의 홈런</b>",
+      "sub": "8:4 우승, 미스터 옥토버",
+      "note": "출처: 명예의 전당·SABR·History · 영상: Witnify",
+      "fx": [
+        {
+          "at": 1.0,
+          "text": "3스윙 3홈런",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "세 번 휘둘러<br><b>세 번 넘겼다</b>",
+    "cta": "양키스 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "양키스 팬 친구한테 보내 줘."
+  }
+}

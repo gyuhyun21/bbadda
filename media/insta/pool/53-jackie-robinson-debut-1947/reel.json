@@ -1,0 +1,105 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 53,
+    "series": "그날의 야구",
+    "ep": 34,
+    "facts": "센세 확인 2026-12-16(SABR·History·명예의 전당·NBC News, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 1.2,
+      "to": 15,
+      "credit": "ABC News",
+      "yt": "7-LeyNk_x0I",
+      "say": "a1.mp3",
+      "text": "천구백사십칠년 사월 십오일, 브루클린 에베츠 필드. 재키 로빈슨이 다저스 일루수로 선발 출전했어. 현대 메이저리그의 첫 흑인 선수였어.",
+      "kick": "그날의 야구 #34",
+      "head": "1947년 4월 15일<br><b>첫 출전</b>",
+      "sub": "1947.4.15 에베츠 필드, 1루수 선발",
+      "note": "출처: SABR·History·명예의 전당 · 영상: ABC News",
+      "fx": [
+        {
+          "at": 5.6,
+          "text": "첫 흑인 선수",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 14,
+      "credit": "Frank Mendonca",
+      "yt": "l8vmiTMI1FY",
+      "say": "a2.mp3",
+      "text": "그날 관중은 이만 육천육백이십삼 명. 로빈슨은 세 타수 무안타로 첫 경기를 마쳤어.",
+      "kick": "데뷔전",
+      "head": "관중 26,623명<br><b>3타수 무안타</b>",
+      "sub": "관중 26,623명, 데뷔전 3타수 무안타",
+      "note": "출처: SABR·History·명예의 전당 · 영상: Frank Mendonca",
+      "fx": [
+        {
+          "at": 3.6,
+          "text": "0-3",
+          "style": "stamp"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 15,
+      "credit": "baseball clips",
+      "yt": "4oO1s9kT8uA",
+      "say": "a3.mp3",
+      "text": "하지만 칠 회 희생번트 때 상대 송구 실책이 나왔고, 로빈슨은 역전 득점을 올렸어. 다저스가 오 대 삼으로 이겼어.",
+      "kick": "7회",
+      "head": "번트 하나로<br><b>역전 득점</b>",
+      "sub": "7회 희생번트·송구 실책, 역전 득점",
+      "note": "출처: SABR·History·명예의 전당 · 영상: baseball clips",
+      "fx": [
+        {
+          "at": 5.4,
+          "text": "5:3",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 14,
+      "credit": "MLB Vault",
+      "yt": "ZBpQXYq5l-A",
+      "say": "a4.mp3",
+      "text": "오십 년 뒤인 천구백구십칠년, 그의 등번호 사십이 번은 메이저리그 모든 팀에서 영구 결번이 됐어.",
+      "kick": "1997년",
+      "head": "모든 팀의<br><b>영구 결번 42</b>",
+      "sub": "1997년 42번 MLB 전 구단 영구 결번",
+      "note": "출처: SABR·History·명예의 전당 · 영상: MLB Vault",
+      "fx": [
+        {
+          "at": 4.2,
+          "text": "42",
+          "style": "stamp"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "모든 팀이<br><b>지운 번호</b>",
+    "cta": "야구 역사 이야기 매일 받으려면 팔로우",
+    "say": "a5.mp3",
+    "text": "이런 야구 역사 매일 받으려면 팔로우."
+  }
+}
