@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 54,
+    "series": "그날의 야구",
+    "ep": 35,
+    "facts": "센세 확인 2026-12-17(MLB.com·SABR·CBS News, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "jimmyDsports",
+      "yt": "VtGO_i6ewaI",
+      "say": "a1.mp3",
+      "text": "이천일년 디비전시리즈 삼차전, 오클랜드 원정. 양키스는 시리즈 영 대 이로 몰린 채 칠 회 말까지 일 대 영으로 앞서 있었어.",
+      "kick": "그날의 야구 #35",
+      "head": "시리즈 0:2<br><b>1점 차 7회</b>",
+      "sub": "2001 ALDS 3차전, 오클랜드",
+      "note": "출처: MLB.com·SABR·CBS News · 영상: jimmyDsports",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "0:2",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "ApoJk9X7Vto",
+      "say": "a2.mp3",
+      "text": "칠 회 말, 테렌스 롱이 우익수 쪽 이루타를 쳤어. 일루 주자 제레미 지암비는 멈추지 않고 홈으로 달렸어.",
+      "kick": "7회 말",
+      "head": "롱의 2루타<br><b>홈으로 달린다</b>",
+      "sub": "롱 2루타, 1루 주자 지암비 홈으로",
+      "note": "출처: MLB.com·SABR·CBS News · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "2루타",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 12,
+      "credit": "MLBFanCave",
+      "yt": "-ZpZuMciNjI",
+      "say": "a3.mp3",
+      "text": "우익수 송구가 중계 위치를 지나쳐 버렸어. 그때 유격수 데릭 지터가 일루 라인 쪽으로 달려와 공을 잡고, 포수 호르헤 포사다에게 그대로 토스했어.",
+      "kick": "송구가 빗나갔다",
+      "head": "지터가<br><b>튀어나왔다</b>",
+      "sub": "지터가 1루 라인 쪽에서 공 잡고 포사다에게 토스",
+      "note": "출처: MLB.com·SABR·CBS News · 영상: MLBFanCave",
+      "fx": [
+        {
+          "at": 5.5,
+          "text": "토스!",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 10.5,
+      "credit": "MLB Vault",
+      "yt": "n-mIfxqRD7o",
+      "say": "a4.mp3",
+      "text": "지암비는 슬라이딩 없이 홈을 노렸지만 포사다의 태그에 아웃. 양키스는 일 대 영으로 이겼고, 이어진 두 경기도 잡아 시리즈를 뒤집었어.",
+      "kick": "포사다 태그",
+      "head": "지암비 아웃<br><b>1:0 승리</b>",
+      "sub": "지암비 아웃, 양키스 1:0 승",
+      "note": "출처: MLB.com·SABR·CBS News · 영상: MLB Vault",
+      "fx": [
+        {
+          "at": 0.8,
+          "text": "아웃",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "0:2에서 살린<br><b>한 번의 토스</b>",
+    "cta": "양키스 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "양키스 팬 친구한테 보내 줘."
+  }
+}
