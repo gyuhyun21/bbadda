@@ -1,0 +1,49 @@
+{
+  "music": "bgm-morning",
+  "segments": [
+    {
+      "src": "clip1.mp4", "from": 0, "to": 6, "credit": "KBO", "yt": "1AndVD8Beeo",
+      "kick": "홍창기 보상, 18일까지 결정",
+      "head": "LG 보상선수<br><b>최근 3명 다 투수</b>",
+      "sub": "최근 5년 보상선수 3명, 모두 투수",
+      "note": "출처: 위키트리·SPOTV NEWS(2026-12-16) · 영상: KBO(2026-08-25)",
+      "say": "a1.mp3",
+      "text": "엘지가 최근 오 년 동안 데려온 보상선수 세 명, 전부 투수였어."
+    },
+    {
+      "src": "clip2.mp4", "from": 0, "to": 8, "credit": "YTN", "yt": "JFwMpohSkoY",
+      "kick": "KIA, 15일 보호선수 명단 제출",
+      "head": "명단 받은 LG<br><b>18일까지</b> 결정",
+      "sub": "보호선수 20인 명단 → LG 18일까지 선택",
+      "note": "출처: 위키트리·SPOTV NEWS(2026-12-16) · 영상: YTN(2026-12-10)",
+      "say": "a2.mp3",
+      "text": "기아가 십오일 보호선수 스무 명 명단을 넘겼고, 엘지는 십팔일까지 골라야 해."
+    },
+    {
+      "src": "motion1.mp4", "kind": "motion", "template": "compare",
+      "props": {"items":[{"name":"선수 1명+","value":"10.4","unit":"억","note":"연봉 200%"},{"name":"돈만","value":"15.6","unit":"억","note":"연봉 300%"}],"highlight":1},
+      "kick": "홍창기 올해 연봉 5억2000만",
+      "head": "선수 1명 더하기<br><b>10억4000만</b>",
+      "sub": "선수+10억4000만 또는 15억6000만",
+      "note": "출처: 위키트리·SPOTV NEWS(2026-12-16)",
+      "say": "a3.mp3",
+      "text": "선수 한 명에 십억 사천만 원, 아니면 선수 없이 십오억 육천만 원."
+    },
+    {
+      "src": "motion2.mp4", "kind": "motion", "template": "rank",
+      "props": {"title":"LG 최근 보상선수","items":[{"rank":"2023","name":"김유영","value":"유강남 보상"},{"rank":"2023","name":"윤호솔","value":"채은성 보상"},{"rank":"2025","name":"최지명","value":"최원태 보상"}]},
+      "kick": "FA 보낼 때마다",
+      "head": "골라 온 건<br><b>전부 투수</b>",
+      "sub": "김유영·윤호솔·최지명, 모두 투수",
+      "note": "출처: 위키트리·SPOTV NEWS(2026-12-16)",
+      "say": "a4.mp3",
+      "text": "유강남 때 김유영, 채은성 때 윤호솔, 최원태 때 최지명. 다 투수였지."
+    }
+  ],
+  "end": {
+    "kick": "LG 선택은 18일까지",
+    "head": "이번에도<br>투수일까?",
+    "cta": "너라면? 댓글로",
+    "say": "a5.mp3"
+  }
+}
