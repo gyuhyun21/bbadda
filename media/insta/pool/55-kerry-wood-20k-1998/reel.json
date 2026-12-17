@@ -1,0 +1,106 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 55,
+    "series": "그날의 야구",
+    "ep": 36,
+    "facts": "센세 확인 2026-12-18(MLB.com·SABR·SI, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 11,
+      "credit": "MLB",
+      "yt": "hbICt4N4U-w",
+      "say": "a1.mp3",
+      "text": "천구백구십팔년 오월 육일, 리글리 필드. 시카고 컵스의 스무 살 케리 우드가 휴스턴 애스트로스를 상대로 메이저리그 다섯 번째 선발 등판에 나섰어.",
+      "kick": "그날의 야구 #36",
+      "head": "스무 살 신인<br><b>5번째 선발</b>",
+      "sub": "1998.5.6 리글리 필드, 컵스 vs 애스트로스",
+      "note": "출처: MLB.com·SABR·SI · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.5,
+          "text": "스무 살",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 6,
+      "credit": "Todd Kelly",
+      "yt": "WOYME2Q4nAg",
+      "say": "a2.mp3",
+      "text": "우드는 볼넷 없이 안타를 하나만 내줬고, 삼진은 스무 개를 잡아냈어.",
+      "kick": "볼넷 0 · 안타 1",
+      "head": "삼진<br><b>스무 개</b>",
+      "sub": "우드, 1안타 무볼넷 삼진 20개",
+      "note": "출처: MLB.com·SABR·SI · 영상: Todd Kelly",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "20K",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 11,
+      "credit": "D-Man Thomas",
+      "yt": "KXSXZJwXmR0",
+      "say": "a3.mp3",
+      "text": "구 회까지 던져 잡은 삼진 스무 개는 로저 클레멘스의 한 경기 메이저리그 기록과 같은 숫자야. 관중석엔 삼진을 뜻하는 케이 판이 줄줄이 올라왔어.",
+      "kick": "클레멘스 타이기록",
+      "head": "관중석에<br><b>K 판</b>",
+      "sub": "9이닝 한 경기 삼진 20개, 클레멘스 기록과 타이",
+      "note": "출처: MLB.com·SABR·SI · 영상: D-Man Thomas",
+      "fx": [
+        {
+          "at": 6.5,
+          "text": "K",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 7,
+      "credit": "Milestone Highlights",
+      "yt": "6LKMsAX2Cwk",
+      "say": "a4.mp3",
+      "text": "컵스는 이 대 영으로 이겼어. 지금도 역대 최고의 투구 중 하나로 꼽히는 경기야.",
+      "kick": "컵스 2:0 승",
+      "head": "1안타 완봉<br><b>삼진 20개</b>",
+      "sub": "컵스 2:0 승, 우드 1안타 완봉",
+      "note": "출처: MLB.com·SABR·SI · 영상: Milestone Highlights",
+      "fx": [
+        {
+          "at": 0.8,
+          "text": "2:0",
+          "style": "stamp"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "스무 살이 만든<br><b>삼진 20개</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
