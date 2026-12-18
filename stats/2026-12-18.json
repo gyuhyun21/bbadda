@@ -1,0 +1,808 @@
+{
+  "date": "2026-12-18",
+  "account": {
+    "username": "bbadda_officials",
+    "followers": 37,
+    "media": 237
+  },
+  "posts": [
+    {
+      "id": "18126367361009581",
+      "ts": "2026-12-17T22:33:27+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhEQoQjBykE/",
+      "likes": 2,
+      "comments": 0,
+      "first": "💸 구자욱 1년 몸값 = 최저연봉 선수 116명이에요",
+      "m": {
+        "views": 130,
+        "reach": 117,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 7789,
+        "ig_reels_video_view_total_time": 880196
+      },
+      "err": null
+    },
+    {
+      "id": "18185456239444434",
+      "ts": "2026-12-17T15:22:14+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhDfSIBhL7l/",
+      "likes": 0,
+      "comments": 0,
+      "first": "💸 우승했는데 디아즈 몸값은 20만 달러 깎였어요",
+      "m": {
+        "views": 146,
+        "reach": 122,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 8796,
+        "ig_reels_video_view_total_time": 1064317
+      },
+      "err": null
+    },
+    {
+      "id": "18610603546066572",
+      "ts": "2026-12-17T13:57:32+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhDVlRUA4gb/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🧪 한화 투수 6명이 다녀온 일본 훈련소, 부산에 생겨요",
+      "m": {
+        "views": 131,
+        "reach": 120,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 6555,
+        "ig_reels_video_view_total_time": 780096
+      },
+      "err": null
+    },
+    {
+      "id": "18171741394422362",
+      "ts": "2026-12-17T08:31:46+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhCwUq2hVql/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ KBO 최다 39경기 연속 안타, 중간에 팀이 바뀌었어요",
+      "m": {
+        "views": 122,
+        "reach": 114,
+        "saved": 1,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 5791,
+        "ig_reels_video_view_total_time": 654390
+      },
+      "err": null
+    },
+    {
+      "id": "18186426268441164",
+      "ts": "2026-12-16T22:27:43+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhBrLa3AfLg/",
+      "likes": 0,
+      "comments": 0,
+      "first": "💰 키움 연봉 48억, 내년엔 11억 넘게 모자라요",
+      "m": {
+        "views": 145,
+        "reach": 124,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 7876,
+        "ig_reels_video_view_total_time": 976745
+      },
+      "err": null
+    },
+    {
+      "id": "18114814445462124",
+      "ts": "2026-12-16T13:55:52+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhAwk46tgw5/",
+      "likes": 1,
+      "comments": 0,
+      "first": "💸 연봉 20만 달러를 스스로 깎은 에이스, KIA 네일이에요",
+      "m": {
+        "views": 124,
+        "reach": 116,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 8155,
+        "ig_reels_video_view_total_time": 946073
+      },
+      "err": null
+    },
+    {
+      "id": "18154829203565126",
+      "ts": "2026-12-16T08:27:48+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhALDHDREvJ/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ KBO 4할 타자는 지금까지 딱 1명이에요",
+      "m": {
+        "views": 136,
+        "reach": 118,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 8468,
+        "ig_reels_video_view_total_time": 990758
+      },
+      "err": null
+    },
+    {
+      "id": "17943302712402877",
+      "ts": "2026-12-16T03:02:23+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg_lz_BzSaw/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ LG가 최근 데려온 보상선수 3명, 모두 투수였어요",
+      "m": {
+        "views": 140,
+        "reach": 124,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 6950,
+        "ig_reels_video_view_total_time": 854946
+      },
+      "err": null
+    },
+    {
+      "id": "18136439836834378",
+      "ts": "2026-12-15T23:41:05+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg_OvLESurc/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 8월에 13경기 차로 뒤지던 팀이, 마지막 경기 9회 말 한 방으로 ",
+      "m": {
+        "views": 127,
+        "reach": 114,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 2909,
+        "ig_reels_video_view_total_time": 328751
+      },
+      "err": null
+    },
+    {
+      "id": "18113576654209538",
+      "ts": "2026-12-15T13:57:00+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg-L5Quvj_7/",
+      "likes": 3,
+      "comments": 0,
+      "first": "💰 올겨울 FA 835억, 그중 72%가 단 3명이에요",
+      "m": {
+        "views": 1260,
+        "reach": 1113,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 7794,
+        "ig_reels_video_view_total_time": 8628192
+      },
+      "err": null
+    },
+    {
+      "id": "18084782087393414",
+      "ts": "2026-12-15T08:22:27+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg9lpXehcwu/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 월드시리즈에서 단 한 명도 1루를 밟지 못한 경기가 있었어요",
+      "m": {
+        "views": 122,
+        "reach": 110,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 3793,
+        "ig_reels_video_view_total_time": 421045
+      },
+      "err": null
+    },
+    {
+      "id": "18122228627006371",
+      "ts": "2026-12-14T22:31:55+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg8iEK1ToIC/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ KT FA 6명 중 1번 계약, 36세 김상수였어요",
+      "m": {
+        "views": 142,
+        "reach": 124,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 8371,
+        "ig_reels_video_view_total_time": 1038055
+      },
+      "err": null
+    },
+    {
+      "id": "18379518328214671",
+      "ts": "2026-12-14T19:57:23+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg8QYQsBeh2/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 시리즈 득점은 27:55로 졌는데, 우승 트로피는 피츠버그가 가져갔어",
+      "m": {
+        "views": 124,
+        "reach": 115,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 5953,
+        "ig_reels_video_view_total_time": 684691
+      },
+      "err": null
+    },
+    {
+      "id": "18092262038708205",
+      "ts": "2026-12-14T13:59:37+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg7nb5QBpta/",
+      "likes": 10,
+      "comments": 0,
+      "first": "💸 12억에 데려갔는데, LG가 받는 보상은 0원이에요",
+      "m": {
+        "views": 4564,
+        "reach": 3572,
+        "saved": 1,
+        "shares": 1,
+        "total_interactions": 12,
+        "ig_reels_avg_watch_time": 10174,
+        "ig_reels_video_view_total_time": 36047325
+      },
+      "err": null
+    },
+    {
+      "id": "17913080730599807",
+      "ts": "2026-12-14T08:24:43+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg7BHp3IzHU/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 발목을 다친 타자가 만루에서 친 공, 월드시리즈 역사에 처음 있는 일",
+      "m": {
+        "views": 129,
+        "reach": 111,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 7030,
+        "ig_reels_video_view_total_time": 780353
+      },
+      "err": null
+    },
+    {
+      "id": "18039307607904533",
+      "ts": "2026-12-13T22:31:39+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg59Pj_ABjD/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ ERA 4.96인데 몸값을 올려 줬어요, 롯데 외인 4명 전원 재계약",
+      "m": {
+        "views": 177,
+        "reach": 147,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 7065,
+        "ig_reels_video_view_total_time": 1052771
+      },
+      "err": null
+    },
+    {
+      "id": "17950550487361524",
+      "ts": "2026-12-13T18:17:38+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg5gKpEB_sl/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 홈런 48개·도루 49개로 시작한 경기, 끝났을 땐 51-51이었어요",
+      "m": {
+        "views": 134,
+        "reach": 128,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 5104,
+        "ig_reels_video_view_total_time": 653321
+      },
+      "err": null
+    },
+    {
+      "id": "18141037210670266",
+      "ts": "2026-12-13T15:34:11+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg5NdbyxYqD/",
+      "likes": 3,
+      "comments": 0,
+      "first": "💰 연봉 2억5000만 → 8억, 김도영 1년 만에 220% 올랐어요",
+      "m": {
+        "views": 177,
+        "reach": 144,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 8167,
+        "ig_reels_video_view_total_time": 1167914
+      },
+      "err": null
+    },
+    {
+      "id": "18660764209000903",
+      "ts": "2026-12-13T04:25:46+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg4A-XFhaA8/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 714개와 나란히 선 타자, 다음 홈런 하나를 5만 명이 기다렸어요",
+      "m": {
+        "views": 135,
+        "reach": 123,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 8570,
+        "ig_reels_video_view_total_time": 1045641
+      },
+      "err": null
+    },
+    {
+      "id": "18121425509114543",
+      "ts": "2026-12-12T22:29:04+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg3YJ2Nhy9j/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 내년 아시아쿼터 10명, 전원 투수예요",
+      "m": {
+        "views": 150,
+        "reach": 123,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 6966,
+        "ig_reels_video_view_total_time": 870802
+      },
+      "err": null
+    },
+    {
+      "id": "18018798800985609",
+      "ts": "2026-12-12T13:58:49+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg2dwZKy_MD/",
+      "likes": 2,
+      "comments": 0,
+      "first": "💰 김호령 연봉 3배 올렸는데, KIA는 보상선수를 못 받아요",
+      "m": {
+        "views": 249,
+        "reach": 229,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 7036,
+        "ig_reels_video_view_total_time": 1597254
+      },
+      "err": null
+    },
+    {
+      "id": "18292144561290086",
+      "ts": "2026-12-12T04:31:37+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg1c2DPBK6o/",
+      "likes": 1,
+      "comments": 0,
+      "first": "💸 1호 FA는 3년 7억, 구자욱은 308억이에요",
+      "m": {
+        "views": 162,
+        "reach": 135,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 7459,
+        "ig_reels_video_view_total_time": 1014544
+      },
+      "err": null
+    },
+    {
+      "id": "17962014462278327",
+      "ts": "2026-12-11T22:31:41+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg0zqL0xYqF/",
+      "likes": 2,
+      "comments": 0,
+      "first": "💰 박상원 최대 27억, 그중 10억이 옵션이에요",
+      "m": {
+        "views": 150,
+        "reach": 129,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 7025,
+        "ig_reels_video_view_total_time": 906256
+      },
+      "err": null
+    },
+    {
+      "id": "18122224076002374",
+      "ts": "2026-12-11T21:22:50+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg0rx10NkI4/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 파울 폴 쪽으로 날아간 공, 타자는 두 팔을 흔들며 페어를 빌었어요",
+      "m": {
+        "views": 116,
+        "reach": 110,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 5912,
+        "ig_reels_video_view_total_time": 656329
+      },
+      "err": null
+    },
+    {
+      "id": "18140148595672610",
+      "ts": "2026-12-11T13:57:48+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dgz41_8zuvB/",
+      "likes": 1,
+      "comments": 0,
+      "first": "💰 구자욱 308억의 대가, 10억+박시후예요",
+      "m": {
+        "views": 215,
+        "reach": 183,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 8631,
+        "ig_reels_video_view_total_time": 1579643
+      },
+      "err": null
+    },
+    {
+      "id": "18461639908121905",
+      "ts": "2026-12-11T08:24:05+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgzSqJXhkhX/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 2:2 동점, 주자 1·2루. 등을 돌린 채 달려간 중견수가 경기를 ",
+      "m": {
+        "views": 119,
+        "reach": 112,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 3591,
+        "ig_reels_video_view_total_time": 402302
+      },
+      "err": null
+    },
+    {
+      "id": "18442107916177152",
+      "ts": "2026-12-10T22:31:37+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgyO2mhhJ86/",
+      "likes": 2,
+      "comments": 0,
+      "first": "💰 FA 9명이 790억, 그중 3명이 603억이에요",
+      "m": {
+        "views": 193,
+        "reach": 157,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 11627,
+        "ig_reels_video_view_total_time": 1837144
+      },
+      "err": null
+    },
+    {
+      "id": "18160342069522046",
+      "ts": "2026-12-10T18:53:10+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dgx13I5P5fO/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 담장 앞에서 잡히던 공, 관중석에서 글러브가 튀어나왔어요",
+      "m": {
+        "views": 131,
+        "reach": 120,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 8113,
+        "ig_reels_video_view_total_time": 965471
+      },
+      "err": null
+    },
+    {
+      "id": "18488298211114618",
+      "ts": "2026-12-10T14:00:01+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgxUT2mBBya/",
+      "likes": 1,
+      "comments": 0,
+      "first": "📈 타율 0.239 시즌 뒤 100억, KIA가 본 건 출루율이에요",
+      "m": {
+        "views": 163,
+        "reach": 149,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 5004,
+        "ig_reels_video_view_total_time": 740601
+      },
+      "err": null
+    },
+    {
+      "id": "18427078453156483",
+      "ts": "2026-12-10T08:24:01+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dgwt2XePTAV/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 시리즈 0승 3패, 9회 말 한 점 차. 대주자 한 명이 판을 뒤집었",
+      "m": {
+        "views": 130,
+        "reach": 126,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 4321,
+        "ig_reels_video_view_total_time": 540143
+      },
+      "err": null
+    },
+    {
+      "id": "18081601958765479",
+      "ts": "2026-12-09T22:29:45+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dgvp2DgC10T/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 원태인 195억 중 100억은 계약금이에요",
+      "m": {
+        "views": 161,
+        "reach": 136,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 6920,
+        "ig_reels_video_view_total_time": 941240
+      },
+      "err": null
+    },
+    {
+      "id": "18130415914910911",
+      "ts": "2026-12-09T14:05:12+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DguwETxTbnC/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 2027 아시아쿼터 10명, 10개 구단 전부 투수를 뽑았어요",
+      "m": {
+        "views": 135,
+        "reach": 118,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 7128,
+        "ig_reels_video_view_total_time": 834047
+      },
+      "err": null
+    },
+    {
+      "id": "18135932494837051",
+      "ts": "2026-12-09T08:24:31+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DguJG9xRz7T/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 한 번만 막으면 우승이었는데, 땅볼이 다리 사이로 빠졌어요",
+      "m": {
+        "views": 134,
+        "reach": 121,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 9104,
+        "ig_reels_video_view_total_time": 1101611
+      },
+      "err": null
+    },
+    {
+      "id": "17915240718307471",
+      "ts": "2026-12-08T22:30:36+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgtFJRJBje3/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 15억이냐, 10억+선수 1명이냐. 구자욱을 보낸 삼성의 선택지예요",
+      "m": {
+        "views": 151,
+        "reach": 139,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 6999,
+        "ig_reels_video_view_total_time": 972889
+      },
+      "err": null
+    },
+    {
+      "id": "17935661076165182",
+      "ts": "2026-12-08T14:51:30+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgsQm3Rix64/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 9회 말 1:0, 그런데 최형우의 한 방이 경기를 뒤집었어요",
+      "m": {
+        "views": 135,
+        "reach": 126,
+        "saved": 1,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 8052,
+        "ig_reels_video_view_total_time": 1022626
+      },
+      "err": null
+    },
+    {
+      "id": "18178550353399502",
+      "ts": "2026-12-08T08:25:00+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DgrkXo2S-FL/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 1점 뒤진 8회, 이승엽의 투런이 도쿄돔을 조용하게 만들었어요",
+      "m": {
+        "views": 147,
+        "reach": 135,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 5301,
+        "ig_reels_video_view_total_time": 726291
+      },
+      "err": null
+    },
+    {
+      "id": "18006318494797659",
+      "ts": "2026-12-07T22:36:10+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dgqg_CSzZVq/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 6주 대체 투수였던 오러클린, 20만 달러에 삼성으로 돌아왔어요",
+      "m": {
+        "views": 178,
+        "reach": 158,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 6957,
+        "ig_reels_video_view_total_time": 1113238
+      },
+      "err": null
+    },
+    {
+      "id": "18006270104809457",
+      "ts": "2026-12-07T16:08:53+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dgp0qfyqsMJ/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🎬 요약 | 🌙 308억에 떠난 구자욱, 박진만이 안아줬다",
+      "m": {
+        "views": 117,
+        "reach": 111,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 4424,
+        "ig_reels_video_view_total_time": 486728
+      },
+      "err": null
+    },
+    {
+      "id": "17962298598018145",
+      "ts": "2026-12-07T15:07:04+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DgptohNEdNE/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🌙 308억에 떠난 구자욱, 박진만이 안아줬다",
+      "m": {
+        "views": 10,
+        "reach": 6,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      },
+      "err": null
+    },
+    {
+      "id": "17948225112380409",
+      "ts": "2026-12-07T14:00:30+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dgpl-gNyeHy/",
+      "likes": 1,
+      "comments": 0,
+      "first": "💰 전상현 4년 56억, 1년에 14억이에요",
+      "m": {
+        "views": 142,
+        "reach": 130,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 5840,
+        "ig_reels_video_view_total_time": 753463
+      },
+      "err": null
+    }
+  ]
+}
