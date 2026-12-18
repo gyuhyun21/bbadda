@@ -1,0 +1,49 @@
+{
+  "music": "bgm-morning",
+  "segments": [
+    {
+      "src": "clip1.mp4", "from": 0, "to": 5, "credit": "JTBC News", "yt": "WI_0_gtGWLw",
+      "kick": "홍창기 보상선수 = 박민",
+      "head": "LG의 선택,<br><b>이번엔 내야수</b>",
+      "sub": "LG, KIA 내야수 박민 지명(18일)",
+      "note": "출처: 한국아이닷컴·SPOTV NEWS·파이낸셜뉴스(2026-12-18) · 영상: JTBC News(2026-09-24)",
+      "say": "a1.mp3",
+      "text": "엘지가 홍창기 보상선수로 투수가 아니라 내야수 박민을 골랐어."
+    },
+    {
+      "src": "motion1.mp4", "kind": "motion", "template": "rank",
+      "props": {"title":"LG 보상선수 선택","items":[{"rank":"4","name":"박민","value":"내야수"},{"rank":"3","name":"최지명","value":"투수"},{"rank":"2","name":"윤호솔","value":"투수"},{"rank":"1","name":"김유영","value":"투수"}]},
+      "kick": "최근 5년 LG 보상선수",
+      "head": "앞의 3번은<br><b>전부 투수</b>",
+      "sub": "김유영·윤호솔·최지명 → 박민",
+      "note": "출처: 위키트리·SPOTV NEWS(2026-12-16)·이투데이(2026-12-18)",
+      "say": "a2.mp3",
+      "text": "최근 오 년 동안 고른 세 명은 전부 투수였거든."
+    },
+    {
+      "src": "clip2.mp4", "from": 0, "to": 5.5, "credit": "KBO", "yt": "1smyjx1a9ic",
+      "kick": "2020 2차 1라운드 전체 6순위",
+      "head": "군필 25세,<br><b>내야 3자리</b>",
+      "sub": "유격수·2루수·3루수 모두 출전",
+      "note": "출처: SPOTV NEWS·파이낸셜뉴스(2026-12-18) · 영상: KBO(2026-06-05)",
+      "say": "a3.mp3",
+      "text": "박민은 군대를 다녀온 스물다섯 살, 유격수 이루수 삼루수를 다 봐."
+    },
+    {
+      "src": "motion2.mp4", "kind": "motion", "template": "stat",
+      "props": {"value":"10.4","unit":"억 원","label":"보상금(연봉의 200%)","prefix":"박민과 함께"},
+      "kick": "홍창기 올해 연봉 5억2000만",
+      "head": "여기에<br><b>현금 10억4천만</b>",
+      "sub": "5억2000만 × 2 = 10억4000만",
+      "note": "출처: 한국아이닷컴·SPOTV NEWS(2026-12-18)",
+      "say": "a4.mp3",
+      "text": "여기에 홍창기 연봉의 두 배, 십억 사천만 원도 같이 받아."
+    }
+  ],
+  "end": {
+    "kick": "박민 통산 209경기 타율 0.198",
+    "head": "투수 대신 내야수,<br>잘 고른 걸까?",
+    "cta": "너라면? 댓글로",
+    "say": "a5.mp3"
+  }
+}
