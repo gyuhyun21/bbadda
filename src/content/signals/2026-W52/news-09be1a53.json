@@ -1,0 +1,33 @@
+{
+  "id": "news-09be1a53",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "글로벌이코노믹",
+  "url": "https://www.g-enews.com/article/Sports/2026/12/202612181852089154a96f092d0c_1",
+  "title": "삼성라이온즈, 외국인 선수 구성 완료…오른팔 투수 마타 영입",
+  "published_at": "2026-12-18T09:53:42.000Z",
+  "collected_at": "2026-12-19T09:38:43.980Z",
+  "summary_ko": "삼성이 오른팔 투수 마타를 영입하며 2027 외국인 선수 구성을 마쳤다.",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YTjNMNTNqLXFGSlhST0E3MWplY0xDeDNYWi1XUDUySDk2WWhmSVkxMmZ6X3loWDRNMXBxY0lYbVNRM2syQTI2eHM0WGNWeUpNa2FIWGoxY2d1N0Z5ZTJrSkN3?oc=5"
+    },
+    {
+      "source_name": "천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3R1NjNkNyUEJWOUM2ZHVhNXk2ZnNaMFVqeTJlR004M0lrSUpNUjZ0VV9GaTN4NlVvQW9sUlp1YWhRS0ViUVVHQzB2VFFlYWhVRUpZd1Z6Y21pbG9uQ0U1ZDhxaEJCUkZYa0E?oc=5"
+    }
+  ],
+  "brief_ko": "외인 마지막 퍼즐, 마타"
+}

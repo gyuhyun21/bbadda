@@ -1,0 +1,23 @@
+{
+  "id": "news-0c5a2c5c",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/18/2026121810291468432",
+  "title": "'FA 큰손' KT가 이렇게 조용하다니... 6명 중 이제 1명 계약, 크리스마스가 분수령 \"사인 앤드 트레이드도 생각 있다\"",
+  "published_at": "2026-12-18T22:29:30.000Z",
+  "collected_at": "2026-12-19T09:38:43.980Z",
+  "summary_ko": "KT가 내부 FA 6명 중 1명만 계약하며 조용한 겨울을 보내고 있다. 구단은 크리스마스가 분수령이며 사인 앤드 트레이드도 생각한다고 밝혔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "FA 6명 중 1명만 계약"
+}

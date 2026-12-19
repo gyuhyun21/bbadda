@@ -1,0 +1,27 @@
+{
+  "id": "instagram-124fdc9c",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @lgtwinsbaseballclub",
+  "url": "https://www.instagram.com/p/DhFDI6FhN0Y/",
+  "title": "LG 트윈스 공식 인스타그램: 📢 2027 LG트윈스 정규시즌 경기 일정 안내드립니다.",
+  "published_at": "2026-12-18T05:54:20+0000",
+  "collected_at": "2026-12-19T09:38:43.980Z",
+  "summary_ko": "LG 공식 인스타그램이 2027 정규시즌 경기 일정을 안내했다.",
+  "metrics": {
+    "likes": 12225,
+    "comments": 81
+  },
+  "scores": {
+    "hot": 58,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "2027 경기 일정 공개"
+}

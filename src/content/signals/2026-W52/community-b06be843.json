@@ -1,0 +1,62 @@
+{
+  "id": "community-b06be843",
+  "issue": "2026-W52",
+  "module": "fans",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "community",
+  "source_name": "다음카페 도탁스 (DOTAX)",
+  "url": "https://cafe.daum.net/dotax/LSNc/660133",
+  "image": "https://search2.kakaocdn.net/argon/130x130_85_c/DPmlbxoUS8e",
+  "title": "두산 정수빈 4년 44억 계약",
+  "published_at": "2026-12-18T14:00:54.000+09:00",
+  "collected_at": "2026-12-19T09:38:43.980Z",
+  "summary_ko": "도탁스 카페에서 정수빈 4년 44억 계약 소식을 두고 두산 팬들이 반응을 나눴다.",
+  "metrics": {},
+  "scores": {
+    "hot": 90,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aNlZmdGZTWVhGaHRQaUFLeU4yLW9ZekFpRXR0NGJBLVBnYmphOF9oZ1JPRmN0eFZCNENoUnJ2NGVTbDBiWXZlS2FfNjRnWTZuWlR3dWxXT1pycXhjMHZiZ19YOTdRQ3c?oc=5"
+    },
+    {
+      "source_name": "스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWUjVTUmVsSm5hOENoTXY5czhETi1jWXFIMzg0S3hVaERvRkJGY0M1eEgzcDdrXzVaMDA1MlhkMmJzRVpmc0FTRVlTZTF2SG1aQ2FsSS1USXRoNks1ajc3UENsNmNfOEtKQk5sZ24tQ2JKdk5fMGljX09aZEdrQQ?oc=5"
+    },
+    {
+      "source_name": "STN SPORTS",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05YlFPcTd3S0I0U3NacjNLNGRkMXJJclBKM0IwMlNMa21QUU5aR2MwenNkazM5X0dRWGdKNng4YkZsUWZVU1ZRTWpSRmlDTVhXRDJUd1pVTjExY3F6T2lEV05kZGk2VHhjVndMQXhRbw?oc=5"
+    },
+    {
+      "source_name": "엑스포츠뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sQXhUSWt3aGVoRC0tVDVjazBPTEhvc1NEaURhcW9SdnVvbzdNc1dZR1ZUMTlhRmJpVm9lOEhaelZpZm9QN2NzUHBjckx4TlBUeHhSNQ?oc=5"
+    },
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wMUNCVHc0SEM2OVJlbXlSSHJHQl9uWjhBZEhwVVRoVFF0bFpKNXlBWTlfZmIyN0pTdzdneENCeHpkRlhmWGZrWDhFZ1JFSEc2b2czeW9xMzcxeXJaOUtvekFHN3A0Z1pZS1HSAW9BVV95cUxOeW1kMjRyUTQ4ZGlEUE43cEp1VW1lRmlEaWROOGZkMDRpbWdCMGcxWm9Ea3dJTXNMMXUxOGo4NFlaeU9faUxzSTYzbWRqNjlDeWZ2cmFzZlpudTY0cTR1NmM2cjMybjdlS18wZW1rZEU?oc=5"
+    },
+    {
+      "source_name": "오마이스타",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54V1d1OEVPZ0g3bUlLRXN5bWhSdmQ0MTZpWjlNaFJiaHJaUms4T0JZX3FZeHV6dmZFZXBHZmx6ZlVCVVZhdklEMXJ5MVF6aWdlaGROMDc1UlEtMVZNUW9QUGJMLXROblVZckFtT1pGaFVTZkFOeFZTb1JxdFJUUdIBdEFVX3lxTE1WTzNCS2VpRG9mRDFhRU40NEcxZmNONXJmcXBmZ1JzN2dxTlQ5V0lGUXc3djl2ZTdldVgxOTA0M28xa0lTUWhxcVZhdXhpVkZDWWJfU1lySDNaQnc4RjVsLVIxa3VKRlE2M29xN2sySTVsR3Qx?oc=5"
+    },
+    {
+      "source_name": "천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMDBtckhFVWRNUEtIa2pHRElpMkdUMEhIaWY3YndrbnI4NzhzSkt3NVhMbWI0YUJJYk13V3VMQ2hzR1JNaU5keUZSOHJlaWpBNnEtTlBqdHpRQ3p4Q3B3cmthT3FSSkpWSmc?oc=5"
+    },
+    {
+      "source_name": "SPOTV NEWS",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yYWI5RnZtbjNOLVpBamlxYXVxUGFrQWtPb3U5UEZzUVJvbVJTSUxxQnpvamxPREh5SUo2SGQ3VE9CNkNhaldXbWJQQkxrRXhuMFdEZWlhX0xkMnlKYkRvdjh0X2k1T0tnemZDakc3RVg?oc=5"
+    },
+    {
+      "source_name": "재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JUDZTWjRldVFrUkJPNm1aczh4MThmT1AyamZrcjVYb1VPcVl4V1lRMWtreGlFVkY1RENJc082cnJUQlBwWlpmakQ4cw?oc=5"
+    }
+  ],
+  "brief_ko": "정수빈 잔류, 팬들 반응"
+}

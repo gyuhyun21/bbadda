@@ -1,0 +1,25 @@
+{
+  "id": "news-145ee721",
+  "issue": "2026-W52",
+  "module": "rivalry",
+  "team": "kia",
+  "teams": [
+    "kia",
+    "lg"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/18/2026121813503029285",
+  "title": "[오피셜] 홍창기 100억 KIA행→LG 보상선수는 박민! '상무 2년 연속 3할' 1R 출신 내야수 품었다",
+  "published_at": "2026-12-18T23:49:24.000Z",
+  "collected_at": "2026-12-19T09:38:43.980Z",
+  "summary_ko": "LG가 KIA로 떠난 FA 홍창기의 보상선수로 내야수 박민을 지명했다. 박민은 1라운드 출신으로 상무에서 2년 연속 3할을 친 것으로 전해졌다.",
+  "metrics": {},
+  "scores": {
+    "hot": 80,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "홍창기 보상선수는 박민"
+}

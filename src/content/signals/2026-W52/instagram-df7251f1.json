@@ -1,0 +1,27 @@
+{
+  "id": "instagram-df7251f1",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @hanwhaeagles_soori",
+  "url": "https://www.instagram.com/p/DhFAAitnsAY/",
+  "title": "한화 이글스 공식 인스타그램: 노시환, 1억원 기부 약정 및 성금 2000만원 기탁",
+  "published_at": "2026-12-18T05:26:59+0000",
+  "collected_at": "2026-12-19T09:38:43.980Z",
+  "summary_ko": "한화 공식 인스타그램이 노시환의 1억 원 기부 약정과 성금 2,000만 원 기탁 소식을 알렸다.",
+  "metrics": {
+    "likes": 21258,
+    "comments": 181
+  },
+  "scores": {
+    "hot": 58,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "brief_ko": "노시환, 1억 기부 약정"
+}

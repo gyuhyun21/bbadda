@@ -1,0 +1,29 @@
+{
+  "id": "news-ca9345c9",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "신세계그룹 뉴스룸",
+  "url": "https://www.shinsegaegroupnewsroom.com/ssg-landers-wraps-up-2026-santa-landers-3/",
+  "title": "SSG랜더스, 팬들의 사랑을 지역사회에 전하는 ‘2026 산타 랜더스’ 성료",
+  "published_at": "2026-12-18T20:38:15.000Z",
+  "collected_at": "2026-12-19T09:38:43.980Z",
+  "summary_ko": "SSG가 팬들의 사랑을 지역사회에 전하는 2026 산타 랜더스 행사를 마쳤다.",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "인천타임스",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WTVFHOXJpb05iQXhNOWhVMXpJMkQzMmo5RE1zdF9XX2xZd2ZlNmRuMlFFek0wWHg3empOUTRfNkkyUHFmWTRsSmxyMjBaMlExZW1LTFhR?oc=5"
+    }
+  ],
+  "brief_ko": "산타 랜더스, 올해도 마쳤다"
+}
