@@ -1,0 +1,23 @@
+{
+  "id": "news-c97265de",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "파이트타임즈",
+  "url": "https://www.ftimes.kr/news/articleView.html?idxno=41766",
+  "title": "한화 중견수 고민, 김호령 FA와 오재원 육성 사이",
+  "published_at": "2026-12-18T10:53:33.000Z",
+  "collected_at": "2026-12-19T09:38:43.980Z",
+  "summary_ko": "한화가 중견수 자리를 두고 FA 김호령 영입과 오재원 육성 사이에서 고민하고 있다는 분석이 나왔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 60,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "중견수 고민, 김호령이냐"
+}

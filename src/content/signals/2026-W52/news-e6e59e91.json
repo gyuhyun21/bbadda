@@ -1,0 +1,21 @@
+{
+  "id": "news-e6e59e91",
+  "issue": "2026-W52",
+  "module": "league",
+  "teams": [],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "제민일보",
+  "url": "https://www.jemin.com/news/articleView.html?idxno=853141",
+  "title": "FA 총액 879억 원…사상 첫 ‘1,000억 시대’ 눈앞",
+  "published_at": "2026-12-19T00:09:06.000Z",
+  "collected_at": "2026-12-19T09:38:43.980Z",
+  "summary_ko": "이번 겨울 FA 계약 총액이 879억 원에 이르러 사상 첫 1,000억 원 시대를 눈앞에 뒀다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "FA 총액 879억 돌파"
+}

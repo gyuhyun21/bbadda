@@ -1,0 +1,28 @@
+{
+  "id": "news-3e8cad06",
+  "issue": "2026-W52",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "스포탈코리아",
+  "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553796695",
+  "title": "[공식발표] 개막 3월 20일 확정, 구자욱 첫 대구 방문은 5월 11일…2027 KBO리그 정규시즌 일정 확정",
+  "published_at": "2026-12-18T11:00:00.000Z",
+  "collected_at": "2026-12-19T09:38:43.980Z",
+  "summary_ko": "2027 KBO리그 정규시즌이 3월 20일 개막하는 일정으로 확정됐다. 삼성을 떠난 구자욱의 첫 대구 방문은 5월 11일로 잡혔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 30
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스포츠동아",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBya2N0VjNzMDRMeWYxbWZEYVVOdWRqLTZhN0VCTERfb1JDeldUNFJxcU10dHFnRFoxVDJHZXh2SWN3WnpidzBkQUJUQzduRTJCNmIwNGYwZzZDQ1UwM2ZfX1U5NkxBMVk3Wldvd2JzWHVqUQ?oc=5"
+    }
+  ],
+  "brief_ko": "3월 20일 개막 확정",
+  "hook_ko": "역대 가장 빠른 개막,\n3월 20일"
+}

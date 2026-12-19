@@ -1,0 +1,27 @@
+{
+  "id": "youtube-e4ab6705",
+  "issue": "2026-W52",
+  "module": "fans",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "youtube",
+  "source_name": "스포츠이야기",
+  "url": "https://www.youtube.com/watch?v=3wwN40qtm4Q",
+  "title": "김호령 뺏기나? 키움 단장 직접 만났다…50억대 이야기까지 #김호령 #김호령FA #김호령키움 #김호령50억 #KIA타이거즈 #키움히어로즈 #허승필 #홍창기 #함덕주 #프로야구FA",
+  "published_at": "2026-12-19T08:45:33Z",
+  "collected_at": "2026-12-19T09:38:43.980Z",
+  "summary_ko": "팬 영상이 보도에 따르면 키움 단장이 FA 김호령을 직접 만났고 50억 원대 이야기까지 오갔다고 소개했다.",
+  "metrics": {
+    "views": 598,
+    "likes": 4,
+    "comments": 1
+  },
+  "scores": {
+    "hot": 40,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "김호령, 키움과 만났다"
+}

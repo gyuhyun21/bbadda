@@ -1,0 +1,23 @@
+{
+  "id": "news-de90b343",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "티제이비",
+  "url": "https://www.tjb.co.kr/news06/category/view/id/107434",
+  "title": "[특별대담]'KBO 최초 4관왕' 한화 허인서…\"혼자 잘해도 기쁘지 않아…내년이 진짜\"",
+  "published_at": "2026-12-18T10:12:52.000Z",
+  "collected_at": "2026-12-19T09:38:43.980Z",
+  "summary_ko": "KBO 최초 4관왕 허인서가 대담에서 혼자 잘해도 기쁘지 않다며 내년이 진짜라고 말했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 60,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "허인서, 내년이 진짜"
+}

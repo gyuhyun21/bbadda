@@ -1,0 +1,29 @@
+{
+  "id": "news-0138db7f",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/18/2026121818223087194",
+  "title": "\"제 첫 가을야구, KIA에서 해서 좋았습니다\" 떠나는 100억 FA 보상선수의 진심 \"광주는 제2의 고향... 정말 감사합니다\" [인터뷰]",
+  "published_at": "2026-12-18T10:41:00.000Z",
+  "collected_at": "2026-12-19T09:38:43.980Z",
+  "summary_ko": "보상선수로 LG에 가는 박민이 KIA에서 첫 가을야구를 해 좋았고 광주는 제2의 고향이라며 인사를 남겼다.",
+  "metrics": {},
+  "scores": {
+    "hot": 84,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54N1hDcllucWNwc21QbUpFRUVVaWd1QU5NV04zT1lFczkwWUc3eEhZNUhFczJoQ2pQb2xIdFp6UjdkMlJ1UUx5aUFLMlJsSzZ6bmNoSDhOSm9rMkJxZllrRVFocmpfcWxsalBmRVcxMjMzUTE0OVE?oc=5"
+    }
+  ],
+  "brief_ko": "박민, 광주에 작별 인사"
+}
