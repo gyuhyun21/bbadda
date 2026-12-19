@@ -1,0 +1,24 @@
+{
+  "id": "news-ae5263b6",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": false,
+  "source_type": "news",
+  "source_name": "MHN스포츠",
+  "url": "https://mhnse.com/news/articleView.html?idxno=1742771",
+  "title": "우승 직후 APBC 건너 뛰고 호주行 배찬승, 극심한 제구 난조! 아웃카운트 하나 못 잡고 '4연속 볼넷'→충격 강판",
+  "published_at": "2026-12-19T19:05:56.000Z",
+  "collected_at": "2026-12-19T21:37:32.926Z",
+  "summary_ko": "호주 리그에 간 삼성 배찬승이 4연속 볼넷으로 아웃카운트 하나 못 잡고 강판됐다.",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "mixed",
+  "brief_ko": "배찬승, 호주서 4연속 볼넷"
+}

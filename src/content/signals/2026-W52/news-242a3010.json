@@ -1,0 +1,24 @@
+{
+  "id": "news-242a3010",
+  "issue": "2026-W52",
+  "module": "rivalry",
+  "team": "lg",
+  "teams": [
+    "lg",
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "제민일보",
+  "url": "https://www.jemin.com/news/articleView.html?idxno=853336",
+  "title": "‘MLB 172승’ 카라스코·클레빈저, KBO 떠나 대만 CPBL행 추진…LG·NC 외인 투수 새 둥지 찾나",
+  "published_at": "2026-12-19T13:11:15.000Z",
+  "collected_at": "2026-12-19T21:37:32.926Z",
+  "summary_ko": "LG·NC에서 뛴 MLB 172승 듀오 카라스코와 클레빈저가 대만 CPBL행을 추진 중이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 81,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "카라스코·클레빈저 대만행"
+}
