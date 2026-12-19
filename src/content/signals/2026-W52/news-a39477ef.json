@@ -1,0 +1,23 @@
+{
+  "id": "news-a39477ef",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/19/202612191559775138O",
+  "title": "'최종 단계라더니' 두산 외인 계약 무슨 문제라도, 왜 오피셜 안 뜰까→“비벤스-록클리어 계약 유력, 막바지 협상”",
+  "published_at": "2026-12-19T10:12:00.000Z",
+  "collected_at": "2026-12-19T21:37:32.926Z",
+  "summary_ko": "두산 외국인 선수 계약이 막바지 협상 중이며, 보도에 따르면 비벤스·록클리어 계약이 유력하다.",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "외인 계약, 막바지 협상"
+}

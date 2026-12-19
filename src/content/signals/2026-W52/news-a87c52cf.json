@@ -1,0 +1,29 @@
+{
+  "id": "news-a87c52cf",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/20/2026121915182325851",
+  "title": "'구자욱에 308억+내부 삼총사 단속' FA 철수한 SSG, 스토브리그는 끝나지 않았다... '외야+불펜' 트레이드로 빈틈 메울까",
+  "published_at": "2026-12-19T16:21:00.000Z",
+  "collected_at": "2026-12-19T21:37:32.926Z",
+  "summary_ko": "구자욱 영입과 내부 FA 단속을 마친 SSG가 외야와 불펜 보강을 트레이드로 노릴지 관심이 모인다.",
+  "metrics": {},
+  "scores": {
+    "hot": 82,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95TnZ5Mmx3SnQxZjk2Nkp0eEJPODN2dGtiMDlaUjREMkJTVEdLNXJ6eHI3V0g3UUtUZ1BHUkhVUE1hSTh4R0p4aWdQNnBrOTNIQUdCd3pWSnA1elBndmJCd0hMb2lkTGM?oc=5"
+    }
+  ],
+  "brief_ko": "외야·불펜, 트레이드로?"
+}
