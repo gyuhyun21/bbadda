@@ -1,0 +1,23 @@
+{
+  "id": "news-938546fb",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "재경일보",
+  "url": "https://news.jkn.co.kr/post/1179880",
+  "title": "롯데 자이언츠 2026시즌 포토카드 4종 잠실서 판매",
+  "published_at": "2026-12-19T23:02:00.000Z",
+  "collected_at": "2026-12-20T03:37:21.193Z",
+  "summary_ko": "롯데가 2026시즌 포토카드 4종을 잠실에서 판매한다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "brief_ko": "포토카드 4종 판매"
+}

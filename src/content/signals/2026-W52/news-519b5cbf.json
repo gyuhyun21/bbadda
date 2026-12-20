@@ -1,0 +1,23 @@
+{
+  "id": "news-519b5cbf",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025927",
+  "title": "김호령, 18일 키움과 첫 만남→당일 이적 결심…키움, '자체 제작' 응원가까지 들려줬다",
+  "published_at": "2026-12-20T02:38:00.000Z",
+  "collected_at": "2026-12-20T03:37:21.193Z",
+  "summary_ko": "김호령은 18일 키움과 처음 만난 당일 이적을 결심했다. 키움은 자체 제작한 응원가까지 들려줬다.",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "첫 만남 당일 이적 결심"
+}

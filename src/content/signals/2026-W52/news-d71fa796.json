@@ -1,0 +1,23 @@
+{
+  "id": "news-d71fa796",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠경향",
+  "url": "https://sports.khan.co.kr/article/202612200717003",
+  "title": "류지현 감독도 반긴 빠른 회복세···문동주·엄상백 나란히 4월 복귀? 한화 마운드 재건에 기대감 솔솔",
+  "published_at": "2026-12-19T22:17:00.000Z",
+  "collected_at": "2026-12-20T03:37:21.193Z",
+  "summary_ko": "한화 문동주와 엄상백의 회복이 빨라 나란히 4월 복귀 기대가 나온다. 류지현 감독도 반겼다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "문동주·엄상백, 4월 복귀?"
+}

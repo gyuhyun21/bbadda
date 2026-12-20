@@ -1,0 +1,23 @@
+{
+  "id": "news-c81ac8cc",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025928",
+  "title": "'4년 55억' 떠나는 김호령이 KIA 팬들에게 \"힘들 때도 응원 덕에 꾸준히 야구 할 수 있었습니다\" [인터뷰]",
+  "published_at": "2026-12-20T01:45:56.000Z",
+  "collected_at": "2026-12-20T03:37:21.193Z",
+  "summary_ko": "키움으로 떠나는 김호령이 KIA 팬들에게 힘들 때도 응원 덕에 꾸준히 야구할 수 있었다고 인사했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "김호령, KIA 팬에 작별 인사"
+}
