@@ -1,0 +1,23 @@
+{
+  "id": "news-e6ed34c1",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠경향",
+  "url": "https://sports.khan.co.kr/article/202612201009013",
+  "title": "김호령, 4년 총액 55억 원에 키움행···“팀의 가을야구 진출에 힘 보태겠다”",
+  "published_at": "2026-12-20T01:09:00.000Z",
+  "collected_at": "2026-12-20T03:37:21.193Z",
+  "summary_ko": "김호령이 4년 총액 55억 원에 키움으로 옮겼다. 그는 팀의 가을야구 진출에 힘을 보태겠다고 말했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "김호령, 4년 55억 키움행"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-3ccfe5ce",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠경향",
+  "url": "https://sports.khan.co.kr/article/202612201200003",
+  "title": "한화 젊음 누군가에는 일생의 기회···류지현 감독이 던진 ‘40+5’의 겨울 메시지",
+  "published_at": "2026-12-20T03:00:00.000Z",
+  "collected_at": "2026-12-20T03:37:21.193Z",
+  "summary_ko": "류지현 감독이 한화 젊은 선수들에게 이번 겨울이 누군가에겐 일생의 기회라는 메시지를 던졌다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "류지현, 젊은 선수에 메시지"
+}

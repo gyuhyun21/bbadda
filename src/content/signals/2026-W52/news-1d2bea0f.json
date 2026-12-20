@@ -1,0 +1,23 @@
+{
+  "id": "news-1d2bea0f",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "재경일보",
+  "url": "https://news.jkn.co.kr/post/1180272",
+  "title": "전 한화 라이언 와이스, 샌디에이고와 185만달러 계약",
+  "published_at": "2026-12-20T01:48:31.000Z",
+  "collected_at": "2026-12-20T03:37:21.193Z",
+  "summary_ko": "전 한화 투수 라이언 와이스가 샌디에이고와 185만 달러에 계약했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "와이스, 샌디에이고행"
+}
