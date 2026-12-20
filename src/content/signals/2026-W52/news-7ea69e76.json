@@ -1,0 +1,20 @@
+{
+  "id": "news-7ea69e76",
+  "issue": "2026-W52",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "source_name": "경기신문",
+  "url": "https://www.kgnews.co.kr/news/article.html?no=924393",
+  "title": "'고교 사이드암 특급’ 수원 장안고 투수 조우진, MLB 토론토 입단",
+  "published_at": "2026-12-20T04:44:45.000Z",
+  "collected_at": "2026-12-20T09:37:29.340Z",
+  "summary_ko": "수원 장안고 사이드암 투수 조우진이 MLB 토론토에 입단했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 30
+  },
+  "sentiment": "neutral",
+  "brief_ko": "장안고 조우진, 토론토행"
+}

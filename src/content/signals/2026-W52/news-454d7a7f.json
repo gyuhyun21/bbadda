@@ -1,0 +1,23 @@
+{
+  "id": "news-454d7a7f",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "위키트리",
+  "url": "https://www.wikitree.co.kr/articles/1184830",
+  "title": "LG 박동원 측, 먼저 연락해 세 번째 협상 성사…열흘째 타 구단 적극 오퍼는 안 보인다",
+  "published_at": "2026-12-20T08:34:00.000Z",
+  "collected_at": "2026-12-20T09:37:29.340Z",
+  "summary_ko": "박동원 측이 먼저 연락해 LG와 세 번째 협상이 열렸다. 열흘째 다른 구단의 적극적인 제안은 보이지 않는다고 위키트리가 전했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "박동원, LG와 세 번째 협상"
+}
