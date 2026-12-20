@@ -203,6 +203,74 @@
           "instagram": 21
         }
       }
+    },
+    {
+      "week": "2026-W52",
+      "collected_at": "2026-12-20T09:37:29.340Z",
+      "sources": {
+        "news_rss": {
+          "total": 508,
+          "feeds": 18
+        },
+        "youtube": {
+          "total": 94,
+          "units": 1020,
+          "searches": 10,
+          "filtered_by_title": 12
+        },
+        "kakao": {
+          "total": 442,
+          "requests": 20,
+          "filtered_ads": 21
+        },
+        "instagram": {
+          "total": 72
+        },
+        "vertex": {
+          "total": 347,
+          "requests": 50,
+          "dropped_undated": 0,
+          "dropped_suspect_date": 67
+        }
+      },
+      "failures": [],
+      "skipped": [],
+      "out_of_window": 238,
+      "dropped_no_team": 288,
+      "team_inferred": 156,
+      "dedupe": {
+        "dropped_existing": 96,
+        "merged_in_batch": 202
+      },
+      "dropped_cap": 283,
+      "new_signals": {
+        "total": 356,
+        "by_module": {
+          "fans": 220,
+          "rivalry": 19,
+          "team": 106,
+          "league": 11
+        },
+        "by_team": {
+          "hanwha": 26,
+          "samsung": 38,
+          "lg": 44,
+          "lotte": 33,
+          "ssg": 34,
+          "kt": 35,
+          "kia": 41,
+          "kiwoom": 41,
+          "nc": 26,
+          "doosan": 27,
+          "-": 11
+        },
+        "by_source": {
+          "community": 159,
+          "news": 99,
+          "youtube": 76,
+          "instagram": 22
+        }
+      }
     }
   ]
 }

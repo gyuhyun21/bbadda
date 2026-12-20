@@ -1,0 +1,23 @@
+{
+  "id": "news-6fa118b7",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://www.sportschosun.com/baseball/2026-12-20/202612200100115700008904",
+  "title": "'100억 쾌척→55억 멈칫' KIA 새 판짜기 시작됐다…\"공격은 좋아졌는데, 수비 어떻게 채울지\"",
+  "published_at": "2026-12-20T05:22:49.000Z",
+  "collected_at": "2026-12-20T09:37:29.340Z",
+  "summary_ko": "홍창기를 얻고 김호령을 잃은 KIA가 새 판짜기에 들어갔다. 공격은 좋아졌지만 외야 수비를 어떻게 채울지가 숙제다.",
+  "metrics": {},
+  "scores": {
+    "hot": 82,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "외야 수비, 숙제 남았다"
+}

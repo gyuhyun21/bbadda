@@ -1,0 +1,34 @@
+{
+  "id": "news-dcd9fc50",
+  "issue": "2026-W52",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "SPOTV NEWS",
+  "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025940",
+  "title": "[오피셜] \"한국 국가대표 영입했다\" 잠수함 투수 박종훈, SSG 방출→호주 멜버른에서 재기 도전",
+  "published_at": "2026-12-20T04:14:10.000Z",
+  "collected_at": "2026-12-20T09:37:29.340Z",
+  "summary_ko": "SSG에서 방출된 잠수함 투수 박종훈이 호주 멜버른에서 재기에 도전한다.",
+  "metrics": {},
+  "scores": {
+    "hot": 98,
+    "relevance": 70
+  },
+  "sentiment": "negative",
+  "also_in": [
+    {
+      "source_name": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GbFpzNThob0d4YzBZdFhSUGVqUzJQZlVUa1R3ZHF3OGtVai1lbWhwZUxlakZxd3AtU0Q0R3Y5RFV1aVlBMDAtRmVBeUI3M0ctNml0ZHJNaUstV3lP?oc=5"
+    },
+    {
+      "source_name": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16ZWtjbUJoR1JsMDE2ei1oQXBGSmpadTQ5ZGZjZ3RuRm1SVnhtbGdqNklaNXp0UURhMTdDSjduWFItdkFYbG16NlcwWGRhT0NZU0NkZFJRc1RMbVNVVzRFddIBeEFVX3lxTE85T0hkeWdTY0c2VG9ad2hqeUVTempPU0hVRU5ycXNIOGhQZ3FfbUwwMXdMZjg3VUg0TjRCRlNNQnpDNF8td3ZieHljV0VrSGpPSV9RczE0MjBITUFKNjlMWmw3UHhub0dPUEpUa0xPQTJJaVNIQ0ozUA?oc=5"
+    }
+  ],
+  "brief_ko": "박종훈, 호주서 재기 도전"
+}

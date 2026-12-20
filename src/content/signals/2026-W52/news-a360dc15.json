@@ -1,0 +1,21 @@
+{
+  "id": "news-a360dc15",
+  "issue": "2026-W52",
+  "module": "league",
+  "teams": [],
+  "team_inferred": false,
+  "source_type": "news",
+  "source_name": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261220030400007",
+  "title": "프로야구 FA 22명 중 미계약자는 9명…성탄 선물 언제쯤",
+  "published_at": "2026-12-20T04:28:26.000Z",
+  "collected_at": "2026-12-20T09:37:29.340Z",
+  "summary_ko": "FA 승인 선수 22명 가운데 13명이 계약했고 9명이 아직 남았다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "FA 22명 중 9명 미계약"
+}
