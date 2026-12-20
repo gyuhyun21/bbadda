@@ -1,0 +1,29 @@
+{
+  "id": "news-683d5366",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/21/2026122013514075625",
+  "title": "'한화 이글스 영구결번 영웅' 김태균 훈훈한 선행, '유소년 야구 발전 인연' 홍성군에 라면 1408개 기부",
+  "published_at": "2026-12-20T15:16:00.000Z",
+  "collected_at": "2026-12-20T21:37:34.770Z",
+  "summary_ko": "한화 영구결번 김태균이 유소년 야구로 인연을 맺은 홍성군에 라면 1,408개를 기부했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ja3FubFJ2Mk1GU3hjN2FDSWxxaV8xNXprdzdZRHhiNTR5andUeTcxbVN0eXdxUl85RmhYR001aWpFdnhFOHdjNGxVWERuZW9OTUtjeERYeDRYNE1HRHNZS2J1bHhnVEZCWWZfQVIwUVBNMVJucFE?oc=5"
+    }
+  ],
+  "brief_ko": "김태균, 홍성에 라면 기부"
+}

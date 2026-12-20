@@ -1,0 +1,23 @@
+{
+  "id": "news-57de6374",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025981",
+  "title": "KIA 아차 싶었겠는데…1172이닝 중견수 놓친 것도 아쉬운데, 보상선수 없이 겨우 3.75억 건졌다",
+  "published_at": "2026-12-20T20:50:00.000Z",
+  "collected_at": "2026-12-20T21:37:34.770Z",
+  "summary_ko": "KIA는 C등급 FA 김호령을 키움에 내주며 보상선수 없이 보상금 3억 7,500만 원만 받게 됐다.",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "보상금 3.75억만 남았다"
+}
