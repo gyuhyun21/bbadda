@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 56,
+    "series": "그날의 야구",
+    "ep": 37,
+    "facts": "센세 확인 2026-12-21(CBS News·SABR·SI, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "Classic Sports Edits",
+      "yt": "jfpPxMX6O2A",
+      "say": "a1.mp3",
+      "text": "천구백구십팔년 구월 팔일, 세인트루이스. 카디널스의 마크 맥과이어가 컵스 투수 트락슬의 공을 받아쳤어.",
+      "kick": "그날의 야구 #37",
+      "head": "트락슬의 공,<br><b>4회 스윙</b>",
+      "sub": "1998.9.8 부시 스타디움, 카디널스 vs 컵스",
+      "note": "출처: CBS News·SABR·SI · 영상: Classic Sports Edits",
+      "fx": [
+        {
+          "at": 3.5,
+          "text": "딱!",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "2TiO-6VmDRk",
+      "say": "a2.mp3",
+      "text": "타구는 왼쪽 담장을 간신히 넘었어. 삼백사십일 피트, 그 시즌 맥과이어의 홈런 중 가장 짧은 거리였어.",
+      "kick": "341피트",
+      "head": "담장을<br><b>간신히</b>",
+      "sub": "좌측 담장을 넘은 341피트, 그 시즌 가장 짧은 홈런",
+      "note": "출처: CBS News·SABR·SI · 영상: MLB",
+      "fx": [
+        {
+          "at": 2.6,
+          "text": "341",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "TheAcsMan",
+      "yt": "M7dvnl9AtP8",
+      "say": "a3.mp3",
+      "text": "시즌 육십이 호. 로저 매리스가 천구백육십일년에 세운 육십일 개 기록을 깬 순간이야.",
+      "kick": "시즌 62호",
+      "head": "매리스 기록<br><b>61개 넘었다</b>",
+      "sub": "1961년 매리스의 61개 기록을 깬 시즌 62호",
+      "note": "출처: CBS News·SABR·SI · 영상: TheAcsMan",
+      "fx": [
+        {
+          "at": 1.0,
+          "text": "62",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "MLB",
+      "yt": "2TiO-6VmDRk",
+      "say": "a4.mp3",
+      "text": "매리스의 가족이 경기장에 와 있었고, 홈런 경쟁을 하던 컵스의 새미 소사도 달려와 맥과이어를 안아 줬어.",
+      "kick": "소사가 달려왔다",
+      "head": "경쟁자의<br><b>포옹</b>",
+      "sub": "매리스 가족 앞에서 소사와 포옹",
+      "note": "출처: CBS News·SABR·SI · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "포옹",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "62호가 만든<br><b>새 역사</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
