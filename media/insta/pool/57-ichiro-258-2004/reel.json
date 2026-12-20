@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 57,
+    "series": "그날의 야구",
+    "ep": 38,
+    "facts": "센세 확인 2026-12-21(SABR·CBS News·MLB.com, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB Vault",
+      "yt": "EaRSIt1jMvY",
+      "say": "a1.mp3",
+      "text": "이천사년 시월 일일, 시애틀 세이프코 필드. 이치로는 이날 이백오십칠 안타로 조지 시슬러의 기록과 같아진 뒤, 삼 회에 다시 타석에 섰어.",
+      "kick": "그날의 야구 #38",
+      "head": "시슬러 기록<br><b>257 타이</b>",
+      "sub": "2004.10.1 시애틀 세이프코 필드",
+      "note": "출처: SABR·CBS News·MLB.com · 영상: MLB Vault",
+      "fx": [
+        {
+          "at": 5.5,
+          "text": "257",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "richtrue",
+      "yt": "Tdf8mhUlz5c",
+      "say": "a2.mp3",
+      "text": "풀카운트에서 친 땅볼 타구가 내야 가운데를 빠져나갔어. 이백오십팔 번째 안타, 팔십사 년 묵은 시슬러의 기록을 깬 거야.",
+      "kick": "258번째 안타",
+      "head": "84년 묵은<br><b>기록 깼다</b>",
+      "sub": "이치로 시즌 258안타, 1920년 시슬러 257안타를 넘어서다",
+      "note": "출처: SABR·CBS News·MLB.com · 영상: richtrue",
+      "fx": [
+        {
+          "at": 3.5,
+          "text": "258",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "HL-XjMCPfio",
+      "say": "a3.mp3",
+      "text": "시슬러의 딸이 경기장에 와 있었고, 이치로는 가서 악수를 나눴어.",
+      "kick": "시슬러의 딸",
+      "head": "기록 주인의<br><b>가족과 악수</b>",
+      "sub": "시슬러 가족이 경기장을 찾았다",
+      "note": "출처: SABR·CBS News·MLB.com · 영상: MLB",
+      "fx": [
+        {
+          "at": 2.5,
+          "text": "악수",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB Vault",
+      "yt": "ClBPNnYIjcY",
+      "say": "a4.mp3",
+      "text": "이치로는 그해 이백육십이 안타, 타율 삼할칠푼이할로 시즌을 마쳤어.",
+      "kick": "2004 시즌",
+      "head": "262안타<br><b>타율 .372</b>",
+      "sub": "2004시즌 262안타 · 타율 .372 · 161경기",
+      "note": "출처: SABR·CBS News·MLB.com · 영상: MLB Vault",
+      "fx": [
+        {
+          "at": 1.5,
+          "text": "262",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "84년 만에<br><b>깨진 기록</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
