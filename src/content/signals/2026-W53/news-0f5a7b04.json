@@ -1,0 +1,24 @@
+{
+  "id": "news-0f5a7b04",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "스타뉴스",
+  "url": "https://www.starnewskorea.com/sports/2026/12/21/2026122119274241293",
+  "title": "[오피셜] 키움, MLB 출신 선수 국내 복귀설 일축 \"검토한 바 없고 KBO와 논의도 없었다\"",
+  "published_at": "2026-12-21T10:36:06.000Z",
+  "collected_at": "2026-12-21T13:37:51.765Z",
+  "summary_ko": "키움이 MLB 출신 선수의 국내 한시 복귀설에 대해 검토한 적도, KBO와 논의한 적도 없다며 일축했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "빅리거 복귀설 일축"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "news-7bb0e10b",
+  "issue": "2026-W53",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "source_name": "뉴스핌",
+  "url": "https://www.newspim.com/news/view/20261221001092",
+  "title": "[AI그래픽] KBO FA 체결 현황(21일)…계약 완료 15명(잔류 10, 이적 5)",
+  "published_at": "2026-12-21T07:59:00.000Z",
+  "collected_at": "2026-12-21T13:37:51.765Z",
+  "summary_ko": "21일 기준 FA 계약 완료 선수는 15명으로, 원소속팀 잔류 10명·이적 5명이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 30
+  },
+  "sentiment": "neutral",
+  "brief_ko": "FA 15명 계약, 이적 5명"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-c36de80b",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠경향",
+  "url": "https://sports.khan.co.kr/article/202612211639003",
+  "title": "공수 기대감 안고 베테랑 포수 박동원 영입…두산, 외부 FA 시장 철수",
+  "published_at": "2026-12-21T07:39:00.000Z",
+  "collected_at": "2026-12-21T13:37:51.765Z",
+  "summary_ko": "박동원을 영입한 두산이 외부 FA 시장에서 철수한다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "외부 FA 시장 철수"
+}
