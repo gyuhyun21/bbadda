@@ -1,0 +1,23 @@
+{
+  "id": "news-80612bd9",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠동아",
+  "url": "https://sports.donga.com/sports/article/all/20261221/135238981/1",
+  "title": "“배고팠던 때 감정 오래오래 기억하겠다” 롯데 황성빈, 첫 타이틀 달고도 경쟁은 신인처럼 [SD 베이스볼 피플]",
+  "published_at": "2026-12-21T15:00:00.000Z",
+  "collected_at": "2026-12-21T21:37:51.163Z",
+  "summary_ko": "롯데 황성빈이 첫 타이틀을 달고도 배고팠던 때를 기억하겠다며 신인처럼 경쟁하겠다고 말했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "황성빈, 신인처럼 경쟁"
+}

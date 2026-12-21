@@ -1,0 +1,30 @@
+{
+  "id": "news-91db0145",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://www.sportschosun.com/baseball/2026-12-21/202612210100123960009377",
+  "title": "우승코어 털린 LG, 2할타자 2명 나간 것이긴 한데.. → 홍창기·박동원 이탈, 치명타일까. 실질적 손실은",
+  "published_at": "2026-12-21T19:57:30.000Z",
+  "collected_at": "2026-12-21T21:37:51.163Z",
+  "summary_ko": "LG에서 홍창기와 박동원이 떠나며 우승 핵심이 빠졌다. 실제 손실이 얼마나 클지 따져 본 분석이 나왔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 83,
+    "relevance": 70
+  },
+  "sentiment": "mixed",
+  "also_in": [
+    {
+      "source_name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdjZqZC05dlVXZ1g5MG5nWlNXaGVEaklwZ3J2YkR2cUYxb2RweHBiZ0xtS19uNlN4Sm9OR0Zsd0p1U2o1bEpWS1NsRlZpMUw5b2xiWUg2cnZRdHhVbk1iVWhRR3JJcTZ0cXRMQ2lFVmppQ01lS2V1cWt5ZWtWRmxpaTdzOA?oc=5"
+    }
+  ],
+  "brief_ko": "홍창기·박동원 이탈, 손실은",
+  "hook_ko": "우승 코어 둘이 떠났다,\nLG 실제 손실은?"
+}
