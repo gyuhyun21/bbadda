@@ -1,0 +1,24 @@
+{
+  "id": "news-5dde3c1c",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "마이데일리",
+  "url": "https://mydaily.co.kr/page/view/2026122113374455598",
+  "title": "[공식 발표] 울산 첫 이적 선수 나왔다! '한화 출신' 왼손 박성웅, KT와 40000만원에 계약…\"발전한 모습 보여드리겠다\"",
+  "published_at": "2026-12-21T05:01:00.000Z",
+  "collected_at": "2026-12-21T07:37:23.364Z",
+  "summary_ko": "한화 출신 왼손 투수 박성웅이 연봉 4,000만 원에 KT와 계약했다. 시민구단 울산 웨일즈에서 KBO 구단으로 옮긴 첫 사례다.",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "울산 첫 KBO 이적, 박성웅"
+}

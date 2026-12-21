@@ -1,0 +1,24 @@
+{
+  "id": "news-9f0076a2",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "team_inferred": false,
+  "source_type": "news",
+  "source_name": "조선일보",
+  "url": "https://www.chosun.com/sports/baseball/2026/12/21/GZQTON3EMU2TSYZRGQ4GEZJSHE/",
+  "title": "\"FA 영입 관심 있습니다\" 구자욱, 원태인 놓치고 김호령까지 갔다, 올해도 빈손인가",
+  "published_at": "2026-12-21T03:35:00.000Z",
+  "collected_at": "2026-12-21T07:37:23.364Z",
+  "summary_ko": "FA 영입에 관심을 보였던 NC가 구자욱·원태인·김호령을 모두 놓쳐 올해도 빈손일 수 있다는 분석이 나왔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "올해도 FA 빈손?"
+}

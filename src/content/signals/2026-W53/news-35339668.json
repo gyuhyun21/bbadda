@@ -1,0 +1,24 @@
+{
+  "id": "news-35339668",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "team_inferred": false,
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://mydaily.co.kr/page/view/2026122108541242200",
+  "title": "이종열 단장에게 물었다, '외인 계약 마무리' 급한 숙제 끝→스토브리그 철수하나요? \"지켜보려고 한다\"",
+  "published_at": "2026-12-21T00:41:00.000Z",
+  "collected_at": "2026-12-21T07:37:23.364Z",
+  "summary_ko": "외국인 선수 계약을 마친 이종열 단장은 스토브리그 남은 시장은 지켜보겠다고 밝혔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "남은 시장은 지켜본다"
+}

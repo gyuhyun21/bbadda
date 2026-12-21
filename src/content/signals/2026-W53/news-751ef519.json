@@ -1,0 +1,21 @@
+{
+  "id": "news-751ef519",
+  "issue": "2026-W53",
+  "module": "league",
+  "teams": [],
+  "team_inferred": false,
+  "source_type": "news",
+  "source_name": "https://www.asportstv.kr/",
+  "url": "https://www.asportstv.kr/news/articleView.html?idxno=2479",
+  "title": "[AS 초점] 8일 당겨진 개막, 11월엔 올림픽 예선… KBO리그 '체력 전쟁' 예고",
+  "published_at": "2026-12-21T05:14:53.000Z",
+  "collected_at": "2026-12-21T07:37:23.364Z",
+  "summary_ko": "2027 개막이 8일 당겨지고 11월엔 올림픽 예선이 있어 KBO리그에 체력 전쟁이 예고됐다.",
+  "metrics": {},
+  "scores": {
+    "hot": 83,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "개막 당기고 올림픽 예선"
+}

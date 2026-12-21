@@ -1,0 +1,23 @@
+{
+  "id": "news-91e008b8",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠경향",
+  "url": "https://sports.khan.co.kr/article/202612211031003",
+  "title": "‘역할 야구’ 한시 중단…염경엽 감독은 ‘LG 2027’ 캐스팅을 스프링캠프 이후로 미뤘다",
+  "published_at": "2026-12-21T01:31:00.000Z",
+  "collected_at": "2026-12-21T07:37:23.364Z",
+  "summary_ko": "염경엽 감독이 2027 LG의 선수 역할 배정을 스프링캠프 뒤로 미뤘다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "역할 배정은 캠프 뒤로"
+}
