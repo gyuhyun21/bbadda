@@ -1,0 +1,23 @@
+{
+  "id": "news-c8d22eeb",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026045",
+  "title": "'중견수 증발' 김호령에 배정대도 빠졌다…170억 투자 대실패 부메랑인가, 롯데도 움직였지만 'FA 0입 위기'",
+  "published_at": "2026-12-21T15:10:00.000Z",
+  "collected_at": "2026-12-21T21:37:51.163Z",
+  "summary_ko": "김호령과 배정대가 모두 다른 팀으로 가면서 롯데는 이번 FA 시장에서 한 명도 못 데려올 위기에 놓였다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "FA 영입 0명 위기"
+}

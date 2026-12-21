@@ -1,0 +1,23 @@
+{
+  "id": "news-0bbff80e",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://www.sportschosun.com/baseball/2026-12-22/202612220100125800009471",
+  "title": "[단독] 'KS 우승' 삼성, 코치진 새판 짠다…채상병 수석코치→최일언 육성군 이동",
+  "published_at": "2026-12-21T21:09:59.000Z",
+  "collected_at": "2026-12-21T21:37:51.163Z",
+  "summary_ko": "보도에 따르면 우승팀 삼성이 코치진을 새로 짠다. 채상병 수석코치가 자리를 옮기고 최일언 코치는 육성군으로 이동한다.",
+  "metrics": {},
+  "scores": {
+    "hot": 84,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "코치진 새판 짠다"
+}
