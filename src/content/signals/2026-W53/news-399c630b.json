@@ -1,0 +1,42 @@
+{
+  "id": "news-399c630b",
+  "issue": "2026-W53",
+  "module": "rivalry",
+  "team": "doosan",
+  "teams": [
+    "doosan",
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "조선일보",
+  "url": "https://www.chosun.com/sports/baseball/2026/12/21/HE4DGZDCMNRDSYLCHEYTQODCGQ/",
+  "title": "\"오늘 만나기로 약속했는데, 어제 두산과 계약했다더라\" 박동원 놓친 LG, \"다른 포수 영입 없다\"",
+  "published_at": "2026-12-21T06:50:00.000Z",
+  "collected_at": "2026-12-21T07:37:23.364Z",
+  "summary_ko": "LG는 박동원과 만나기로 한 날 하루 전에 그가 두산과 계약했다는 소식을 들었다. 구단은 다른 포수를 영입하지 않겠다고 밝혔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 100,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KXzdDZTJYQkIxdUN3UEtRLXo2NXZObGVOc283OTlBN1dTaEcxYkJVRFVHd0VIeGpPZENvOXo1aFNwXzFIUDdHZVRwdWRlWkl2bnNYbUZ2ekotb20xcEk5ZjBVUU8wQlFTU0HSAW9BVV95cUxNbWNldDdRR2VhNVE3UTNMNzlKZkZ1cnZIVW82RWo0ZmI1WTN0NWM1OXhwVm1PNUE0SEhKdGhuN3lHZHkzYzJ0VlltNzlMLVFpV0xnX3dWUldPM0pESjhpTDg3aHBpUUdPNUV1Ujh0QTQ?oc=5"
+    },
+    {
+      "source_name": "OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PcGFMaURLcDFlV3lDbG9TSDBOSV9PbHYwVHMxSVdNWTB2UDBLcXVwOFpNLWJEOU95cWxUN2Jqam8zdGZNOGJCWUwyRko0OUlpSC1LWQ?oc=5"
+    },
+    {
+      "source_name": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcTNmY21jR0k3V2Frd05wME9La0RTQlMteTQtM2N4Q0FEVDItV0hqSE52dThYLVpBWXU2YzdtYl9xZ2VJRTZ5Z3NZMndSbEdQcUlRN0R6RlVSYjZEU3lnX1pKNWdyN2N4ek1qbVZyUV9KVEhmbXhfUHR0Rkt4VEVLRTdjWdIBlwFBVV95cUxNc0NXX1RTRnBFR0lDUEljd2ZxTXBpZjctTUtsQmZISzY2bk5VbWtsYWRablpSVXpSX25Dc1d2OUNhaHh6dlBhRDRiY3U4V0s1d3g4RHNURlhmSWxWSGdmWHUyeHh6alZUVXBqRm1waHpwSzZ2SzZKUjZmcmxhZ2lLQ0tCNmNBZWZhcEMzeEF3elpPVENFc1Rv?oc=5"
+    },
+    {
+      "source_name": "미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wSUpkQy1aYXhyeFBOajlvZlJKbVBKZnFHaXBSUWRIMkdTWUZqNlBIY3lFOV9VTWZzZWkyM2w1Z1hmYVZiWWhBQy0tQ1M2MUpIakZlZG9rWUtQaFZfYXhyWHVR?oc=5"
+    }
+  ],
+  "brief_ko": "다른 포수 영입은 없다"
+}

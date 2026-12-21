@@ -1,0 +1,31 @@
+{
+  "id": "news-2e781c65",
+  "issue": "2026-W53",
+  "module": "rivalry",
+  "team": "doosan",
+  "teams": [
+    "doosan",
+    "kt"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "마이데일리",
+  "url": "https://mydaily.co.kr/page/view/2026122111242022871",
+  "title": "[공식 발표] 두산·KT 사인 앤 트레이드 단행, 김기연·천현재↔배정대 2대1 교환…\"우익수 포지션에서 큰 힘을 보탤 것\"",
+  "published_at": "2026-12-21T02:39:11.000Z",
+  "collected_at": "2026-12-21T07:37:23.364Z",
+  "summary_ko": "두산과 KT가 사인 앤 트레이드로 배정대를 두산에 보내고 김기연·천현재를 KT로 보내는 2대1 교환을 했다. 두산은 배정대가 우익수에서 힘을 보탤 것이라고 밝혔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 98,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스포츠월드",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yekdJWWJEMTJQM3hqNW9EMEQ0UFVJc1dNenFDQWpZRFV4SnVSbTBpWldaZENsUWp0dGcwZXZJOWhMS2FWQXVFbVdRaFRZS05rVzJtV0V4VE0tdjZhWlZ3WElB?oc=5"
+    }
+  ],
+  "brief_ko": "배정대, 사인 앤 트레이드로"
+}

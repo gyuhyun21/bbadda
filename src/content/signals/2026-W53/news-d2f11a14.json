@@ -1,0 +1,23 @@
+{
+  "id": "news-d2f11a14",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "전남일보|진일보",
+  "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095576",
+  "title": "KIA, 2027시즌 준비 마무리…3루·중견수 공백 메우기 마지막 과제",
+  "published_at": "2026-12-21T01:06:00.000Z",
+  "collected_at": "2026-12-21T07:37:23.364Z",
+  "summary_ko": "KIA가 2027시즌 준비 마무리 단계에서 3루와 중견수 공백을 메우는 과제를 안았다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "3루·중견수 공백이 과제"
+}

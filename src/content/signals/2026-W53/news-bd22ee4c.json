@@ -1,0 +1,23 @@
+{
+  "id": "news-bd22ee4c",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "디트NEWS24",
+  "url": "https://www.dtnews24.com/news/articleView.html?idxno=818761",
+  "title": "한화이글스 강백호와 노시환 ‘환상의 듀오’가 이끌 2027시즌",
+  "published_at": "2026-12-21T02:30:40.000Z",
+  "collected_at": "2026-12-21T07:37:23.364Z",
+  "summary_ko": "한화가 2027시즌 강백호와 노시환 듀오를 타선 중심에 세운다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "brief_ko": "강백호·노시환 듀오"
+}

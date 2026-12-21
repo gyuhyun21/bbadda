@@ -1,0 +1,27 @@
+{
+  "id": "instagram-624bc7c1",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @lgtwinsbaseballclub",
+  "url": "https://www.instagram.com/p/DhM5EnXHvRf/",
+  "title": "LG 트윈스 공식 인스타그램: THANK YOU, 박동원",
+  "published_at": "2026-12-21T07:00:19+0000",
+  "collected_at": "2026-12-21T07:37:23.364Z",
+  "summary_ko": "LG 공식 인스타그램이 두산으로 떠난 박동원에게 고마움을 전했다.",
+  "metrics": {
+    "likes": 11021,
+    "comments": 1077
+  },
+  "scores": {
+    "hot": 68,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "brief_ko": "고마웠다, 박동원"
+}
