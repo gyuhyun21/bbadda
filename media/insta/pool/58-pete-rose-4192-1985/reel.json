@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 58,
+    "series": "그날의 야구",
+    "ep": 39,
+    "facts": "센세 확인 2026-12-22(UPI·ESPN·MLB.com, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 9,
+      "credit": "Head First Videos",
+      "yt": "Kwh4i_cPwiA",
+      "say": "a1.mp3",
+      "text": "천구백팔십오년 구월 십일일, 신시내티 리버프런트 스타디움. 레즈의 피트 로즈가 샌디에이고 투수 에릭 쇼를 상대로 타석에 섰어.",
+      "kick": "그날의 야구 #39",
+      "head": "로즈 vs<br><b>에릭 쇼</b>",
+      "sub": "1985.9.11 신시내티 리버프런트 스타디움, 레즈 vs 파드리스",
+      "note": "출처: UPI·ESPN·MLB.com · 영상: Head First Videos",
+      "fx": [
+        {
+          "at": 5.0,
+          "text": "긴장",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "dWdtSTfAbR8",
+      "say": "a2.mp3",
+      "text": "일 회, 로즈의 타구가 좌중간으로 날아가 안타가 됐어. 통산 사천백구십이 번째 안타였어.",
+      "kick": "통산 4192안타",
+      "head": "좌중간<br><b>안타</b>",
+      "sub": "1회 좌중간 안타, 로즈 통산 4192번째 안타",
+      "note": "출처: UPI·ESPN·MLB.com · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.5,
+          "text": "4192",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "Head First Videos",
+      "yt": "EGcNs_HaUCU",
+      "say": "a3.mp3",
+      "text": "타이 콥이 세운 사천백구십일 개 기록을 오십칠 년 만에 넘어선 거야.",
+      "kick": "콥 4191 → 로즈 4192",
+      "head": "57년 묵은<br><b>기록 깼다</b>",
+      "sub": "타이 콥 4191개, 57년 만에 넘어선 기록",
+      "note": "출처: UPI·ESPN·MLB.com · 영상: Head First Videos",
+      "fx": [
+        {
+          "at": 2.5,
+          "text": "57년",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "dWdtSTfAbR8",
+      "say": "a4.mp3",
+      "text": "경기는 한동안 멈췄고, 동료들이 모두 달려 나와 로즈를 끌어안았어.",
+      "kick": "경기 중단",
+      "head": "동료들이<br><b>달려 나왔다</b>",
+      "sub": "동료들의 축하 속에 한동안 중단된 경기",
+      "note": "출처: UPI·ESPN·MLB.com · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "와!",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "57년 만에<br><b>깨진 기록</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
