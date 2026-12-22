@@ -1,0 +1,23 @@
+{
+  "id": "news-d56ac41f",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://mydaily.co.kr/page/view/2026122213371757176",
+  "title": "\"허인서보다 잘하는 선수 되길\" 롯데 신인 포수, 이만수 포수상 받았다…ML 도전 엄준상은 홈런상 [MD도곡동]",
+  "published_at": "2026-12-22T06:50:33.000Z",
+  "collected_at": "2026-12-22T07:37:56.732Z",
+  "summary_ko": "롯데 신인 포수가 이만수 포수상을 받았다. MLB에 도전하는 엄준상은 홈런상을 받았다.",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "신인 포수, 이만수 포수상"
+}

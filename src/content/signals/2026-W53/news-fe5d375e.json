@@ -1,0 +1,21 @@
+{
+  "id": "news-fe5d375e",
+  "issue": "2026-W53",
+  "module": "league",
+  "teams": [],
+  "team_inferred": false,
+  "source_type": "news",
+  "source_name": "연합뉴스",
+  "url": "https://www.yna.co.kr/amp/view/AKR20261219035400007",
+  "title": "[스포츠10대뉴스] ⑨한국야구 3년 연속 1천만 관중…17년 만의 WBC 8강",
+  "published_at": "2026-12-21T23:00:30.000Z",
+  "collected_at": "2026-12-22T07:37:56.732Z",
+  "summary_ko": "연합뉴스 10대 스포츠 뉴스에 한국야구 3년 연속 1천만 관중과 17년 만의 WBC 8강이 뽑혔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 81,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "3년 연속 1천만 관중"
+}

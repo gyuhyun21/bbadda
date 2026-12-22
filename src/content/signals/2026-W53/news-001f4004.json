@@ -1,0 +1,23 @@
+{
+  "id": "news-001f4004",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://isplus.com/article/view/isp202612220049",
+  "title": "LG 떠나는 '우승 포수' 박동원의 작별 편지 \"2년 뒤 은퇴 생각보다 4년 뛰고 싶었다\"",
+  "published_at": "2026-12-22T01:53:00.000Z",
+  "collected_at": "2026-12-22T07:37:56.732Z",
+  "summary_ko": "박동원이 LG를 떠나며 남긴 작별 편지에서 2년 뒤 은퇴보다 4년을 더 뛰고 싶었다고 밝혔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "박동원, LG에 작별 편지"
+}

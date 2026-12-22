@@ -1,0 +1,33 @@
+{
+  "id": "instagram-b7ae3688",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @ktwiz.pr",
+  "url": "https://www.instagram.com/reel/DhO2fTIIgSX/",
+  "title": "KT 위즈 공식 인스타그램: WELCOME! 마법사 군단의 새로운 베테랑 투수, 마이클 로렌젠 [위즈티비]",
+  "published_at": "2026-12-22T01:17:43+0000",
+  "collected_at": "2026-12-22T07:37:56.732Z",
+  "summary_ko": "KT가 새 외국인 투수 마이클 로렌젠 영입을 공식 인스타그램에 알렸다.",
+  "metrics": {
+    "likes": 3439,
+    "comments": 36
+  },
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LZXQ0YmJNSDNmMHgweWRBTjRBUk15d2l6Mll5NHpYLXEwQ2R1MEtvclBDQ2QyWTczQ2JvVmRQZEc5RFpINlFGd2Vvci15RS1HWGZrNG9lV3l1c1VJYmxjTTFmUTV4Ymxzc0dkcXF0TQ?oc=5"
+    }
+  ],
+  "brief_ko": "새 외인 투수 로렌젠"
+}

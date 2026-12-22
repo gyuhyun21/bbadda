@@ -1,0 +1,37 @@
+{
+  "id": "news-19bb3cfb",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261222_0003919342",
+  "title": "KIA, 2027시즌 코치진 보직 확정…日 대표팀 코치 출신 소요기 합류",
+  "published_at": "2026-12-22T05:43:58.000Z",
+  "collected_at": "2026-12-22T07:37:56.732Z",
+  "summary_ko": "KIA가 2027시즌 코치진 보직을 확정했다. 일본 대표팀 코치 출신 소요기가 합류한다.",
+  "metrics": {},
+  "scores": {
+    "hot": 91,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hUlBCN0NBODFDNzBPZWFFSDFzSm4teGVvb2tQVXlha05sQkxDc3QwVjNFMzJ0M0lzSmlHUmhwLVI3TWVZTlV1TENPSnVqLWtENFIwZ2VhQjFkUGFZTTV1Yzg1S09hQ051RjNwNXJLQnVMZw?oc=5"
+    },
+    {
+      "source_name": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9POS1mUy1JTUVxbk5mVFZkV0xOREQ4Q1p6Rkx1V2RfdF8xdkFJU0tUeklzZU0zTTJNdXQteDB5UHQ4ZWdVUzgtYVZqblZiTENxbGg4Qw?oc=5"
+    },
+    {
+      "source_name": "남도일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92TnhjaFBvc2JNdXhkbUFwQkx0Njg1VjFTdkFxa1BtN3kwdm1GdjIwRmRnR2JtWXI2c1AxN2JtV18tRFFzTnZYTG92dFAySUpkYmt4SDJpTzdxajVUMzF2NlZLSTFXVkt5Rk5tc9IBcEFVX3lxTE5mU18tMmtGRi1oQWs2ZWJXRG0xb005X2dhUEFSWUJ6SXpQczQyN0JpbGppZ01WY05mdGEtdWY3YnBkdUktXzF0WEtZLVNJcDk0Z3EwNzBnREhxRFAtRFVXbGhBamJaSEJMcHowbkNoRTQ?oc=5"
+    }
+  ],
+  "brief_ko": "코치진 확정, 소요기 합류"
+}

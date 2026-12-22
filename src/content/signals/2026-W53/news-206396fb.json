@@ -1,0 +1,24 @@
+{
+  "id": "news-206396fb",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "MHN스포츠",
+  "url": "https://mhnse.com/news/articleView.html?idxno=1745437",
+  "title": "[오피셜]그 어느 팀 보다 외국인 에이스 목말랐던 KT, 드디어 구했다?…로렌젠 100만 달러 영입",
+  "published_at": "2026-12-22T03:07:02.000Z",
+  "collected_at": "2026-12-22T07:37:56.732Z",
+  "summary_ko": "KT가 MLB 올스타 출신 투수 마이클 로렌젠을 100만 달러에 영입했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "로렌젠, 100만 달러 계약"
+}
