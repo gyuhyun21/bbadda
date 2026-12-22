@@ -1,0 +1,34 @@
+{
+  "id": "news-71850fba",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "team_inferred": false,
+  "source_type": "news",
+  "source_name": "미주중앙일보",
+  "url": "https://www.koreadaily.com/article/20261221231211780",
+  "title": "FA 신청→3년 14억 계약→충격 트레이드…청춘 바친 수원과 눈물의 작별 “감사했습니다, 그리고 행복했습니다”",
+  "published_at": "2026-12-22T07:11:00.000Z",
+  "collected_at": "2026-12-22T07:37:56.732Z",
+  "summary_ko": "FA 신청 뒤 3년 14억 계약과 동시에 두산으로 트레이드된 배정대가 수원 팬들에게 감사했고 행복했다고 작별 인사를 했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 92,
+    "relevance": 70
+  },
+  "sentiment": "negative",
+  "also_in": [
+    {
+      "source_name": "OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SMmNrOUZOVHZUVjdqTjVKdnM4ai1BQlh2LXVBYjZBQUZKaFp1dXdqY1V0RjdONy1zZW9OcktnRG5WQUctSkdVeVMwUHF4aTFoOUpfOQ?oc=5"
+    },
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82T0E3NTQxa0NSTDA3eFB6RXA1dXZnRnRoejAtbHA5WmptaFpTc21MSXRfakFWRkgxVTQwYnRxcmtDUktYMDgzcDhzcXdQbXVEZ0UzMEZKMDlaUnVUdDgzcjlTbGRkVnYzSEHSAW9BVV95cUxPUVhsRGota0REYzVqQXp6TTExc0lYZVlDQ3J6bHdZMjdJbjVHODQ5OS13WXRwWWYzMHIzekwzZ2taMjZCWm11SUlHeHFpVVM4UUsxeTYyYXpyOE9TSjFsampscjd6ZHpmaHB3cFF1NzQ?oc=5"
+    }
+  ],
+  "brief_ko": "배정대, 수원에 작별 인사"
+}

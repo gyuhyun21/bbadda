@@ -1,0 +1,24 @@
+{
+  "id": "news-b2aed201",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "MHN스포츠",
+  "url": "https://mhnse.com/news/articleView.html?idxno=1745913",
+  "title": "[오피셜]KT, ML 올스타 로렌젠 영입…그런데 시즌 중 빅리그 복귀 허용 조건이라고? 실제 가능성은 얼마나 될까",
+  "published_at": "2026-12-22T06:17:40.000Z",
+  "collected_at": "2026-12-22T07:37:56.732Z",
+  "summary_ko": "로렌젠 계약에는 시즌 중 빅리그 복귀를 허용하는 조건이 붙었다. 실제 가능성을 따져 본 기사다.",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "시즌 중 ML 복귀 허용 조건"
+}

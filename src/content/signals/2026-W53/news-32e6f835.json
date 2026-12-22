@@ -1,0 +1,30 @@
+{
+  "id": "news-32e6f835",
+  "issue": "2026-W53",
+  "module": "rivalry",
+  "team": "lg",
+  "teams": [
+    "lg",
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/22/2026122207531640412",
+  "title": "LG 오스틴→'FA 두산행' 박동원 향해 직접 한글로 '작별 인사' 건넸다",
+  "published_at": "2026-12-22T00:38:15.000Z",
+  "collected_at": "2026-12-22T07:37:56.732Z",
+  "summary_ko": "LG 오스틴이 두산으로 간 박동원에게 한글로 직접 작별 인사를 건넸다.",
+  "metrics": {},
+  "scores": {
+    "hot": 90,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80UnRJeHltbWVqNEx6MnVFTmp3Q2ROUWQ3T19Pb3JYS3VBSXBfLVJ4SFFReDVxdnBSX3lHNFl0c1M3Y3JpR00wWGtabU9TMTlDd096OVZTcVplblBtTExXVWc0a1djWl9IQTROQzZiR21wRFdXOFE?oc=5"
+    }
+  ],
+  "brief_ko": "오스틴, 한글로 작별 인사"
+}
