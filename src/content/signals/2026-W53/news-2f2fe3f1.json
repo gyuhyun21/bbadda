@@ -1,0 +1,34 @@
+{
+  "id": "news-2f2fe3f1",
+  "issue": "2026-W53",
+  "module": "rivalry",
+  "team": "lg",
+  "teams": [
+    "lg",
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/23/202612220948778309O",
+  "title": "'2년 아닌 3년' 연 평균 금액은 LG가 더 많았다...왜 박동원은 '잠실 라이벌' 두산과 계약했을까",
+  "published_at": "2026-12-22T16:10:00.000Z",
+  "collected_at": "2026-12-22T21:37:49.536Z",
+  "summary_ko": "연평균 금액은 LG 제안이 더 많았지만 박동원은 2년이 아닌 3년을 보장한 두산을 택했다는 분석이 나왔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 82,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWTFlPbzNfN2lUdjFBR0kxTmRIZGJJdlNvd0VYU3ZLRi1LVWlGSmwyMXpSNXQ0WXRRbGpyZTUwSG9jdE84NVYyak5DZmhqQWxaZVVnc3k1MF9peS1hdTN4bUFR?oc=5"
+    },
+    {
+      "source_name": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSGl1RURSNGxCUVM0U1F6NGhFVWVCVC1tbU10WTdjYXpnaG9XMDVINXF3RVhwNlpqNDJmM2E3QTdUT1NPZFRxaDBiaFRHVS1PcU92WmRJVXd6RTY5bHZGcnVSTklaRnFKVTh5NkVsWmVSbDlELWQ2bHBMOFRnaVRYd0Y5b9IBlwFBVV95cUxPTkNfVlVqbzU3c0JQT09QYnJRSWl6MjZadFRqOEdMa0c5eHExZjhkMVNOR0JENjNMQTZ3U3g2a2FQckVmVUFYM3pZdUk1YV8zNDFIb3RYMGd4aW9hMThyX29vZ050c0hjWHE1WGFfdFRxVUh5d1A1bjdXMk85Q2RjSmM2RVBobmN0VmJ1X2FEeWM5Z1VfOW5N?oc=5"
+    }
+  ],
+  "brief_ko": "박동원이 두산 택한 이유"
+}
