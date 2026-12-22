@@ -1,0 +1,49 @@
+{
+  "music": "bgm-morning",
+  "segments": [
+    {
+      "src": "clip1.mp4", "from": 0, "to": 8, "credit": "혼커", "yt": "ABug_k1PfDU",
+      "kick": "전설의 맞대결",
+      "head": "류현진<br>vs <b>이대호</b>",
+      "sub": "2011 미디어데이 \"이대호다\"",
+      "note": "출처: OSEN(2011-03-30) · 영상: 혼커(2010 경기 중계 화면)",
+      "say": "a1.mp3",
+      "text": "류현진 대 이대호. 류현진이 개막 전에 딱 한 명을 찍었어. 이대호, 절대 안 내보낸다고."
+    },
+    {
+      "src": "clip2.mp4", "from": 0, "to": 6, "credit": "이대호 [RE:DAEHO]", "yt": "1VdhsNeLD9w",
+      "kick": "2011.4.2 개막전",
+      "head": "찍자마자<br><b>홈런</b> 맞았다",
+      "sub": "그 시즌 개막전부터 홈런",
+      "note": "출처: 스포츠경향(2011-06-10) · 영상: 이대호 [RE:DAEHO]",
+      "say": "a2.mp3",
+      "text": "근데 바로 그 시즌 개막전에서 이대호한테 홈런을 맞았어."
+    },
+    {
+      "src": "motion1.mp4", "kind": "motion", "template": "stat",
+      "props": {"value":"7","unit":"개","label":"류현진에게 친 최다 홈런","prefix":"67타수 24안타"},
+      "kick": "류현진 상대 통산",
+      "head": "류현진 상대<br>홈런 <b>1위</b>",
+      "sub": "67타수 24안타, 타율 0.358",
+      "note": "출처: OSEN(2012-12-28)",
+      "say": "a3.mp3",
+      "text": "통산 육십칠 타수 이십사 안타, 홈런 일곱 개. 류현진한테 홈런을 제일 많이 친 타자야."
+    },
+    {
+      "src": "motion2.mp4", "kind": "motion", "template": "compare",
+      "props": {"items":[{"name":"이대호","value":"7","unit":"개","note":"타율 0.358"},{"name":"최정","value":"4","unit":"개","note":"타율 0.362"}],"highlight":"이대호"},
+      "kick": "류현진 상대 홈런",
+      "head": "천적이라던<br>최정은 <b>4개</b>",
+      "sub": "류현진 \"대호형은 빡빡했다\"",
+      "note": "출처: OSEN(2012-12-28)",
+      "say": "a4.mp3",
+      "text": "천적으로 유명한 최정은 홈런 네 개. 류현진도 대호 형은 너무 잘 쳐서 빡빡했다고 했지."
+    }
+  ],
+  "end": {
+    "kick": "류현진 vs 이대호",
+    "head": "진짜 천적은<br>이대호? 최정?",
+    "cta": "너라면? 댓글로",
+    "say": "a5.mp3"
+  }
+}
