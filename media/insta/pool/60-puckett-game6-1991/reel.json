@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 60,
+    "series": "그날의 야구",
+    "ep": 41,
+    "facts": "센세 확인 2026-12-23(MLB.com·ESPN·Baseball Hall of Fame, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "BQksDqxG36s",
+      "say": "a1.mp3",
+      "text": "천구백구십일년 십월 이십육일, 월드시리즈 육 차전. 미네소타 트윈스가 애틀랜타 브레이브스에 지면 시리즈가 끝나는 경기였어.",
+      "kick": "그날의 야구 #41",
+      "head": "지면 끝,<br><b>월드시리즈 6차전</b>",
+      "sub": "1991.10.26 메트로돔, 트윈스 vs 브레이브스",
+      "note": "출처: MLB.com·ESPN·Baseball Hall of Fame · 영상: MLB",
+      "fx": [
+        {
+          "at": 5.0,
+          "text": "벼랑 끝",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "MLB",
+      "yt": "BQksDqxG36s",
+      "say": "a2.mp3",
+      "text": "이날 커비 퍼켓은 왼쪽 담장을 기어올라 홈런성 타구를 잡아냈어.",
+      "kick": "퍼켓의 수비",
+      "head": "담장을 기어올라<br><b>잡았다</b>",
+      "sub": "왼쪽 담장을 기어올라 홈런성 타구를 잡은 퍼켓",
+      "note": "출처: MLB.com·ESPN·Baseball Hall of Fame · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.5,
+          "text": "점프",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "l_-6SnUBiKs",
+      "say": "a3.mp3",
+      "text": "삼 대 삼으로 맞선 십일 회 말, 첫 타자로 나온 퍼켓이 찰리 라이브랜트의 공을 왼쪽 담장 너머로 넘겼어.",
+      "kick": "3:3, 11회 말",
+      "head": "첫 타자<br><b>퍼켓</b>",
+      "sub": "11회 말 선두타자 퍼켓, 라이브랜트의 공을 좌측 담장 너머로",
+      "note": "출처: MLB.com·ESPN·Baseball Hall of Fame · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.8,
+          "text": "딱!",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "rRD2IbYFf7o",
+      "say": "a4.mp3",
+      "text": "트윈스가 사 대 삼으로 이겨 시리즈를 칠 차전까지 끌고 갔어.",
+      "kick": "트윈스 4:3 승",
+      "head": "7차전<br><b>간다</b>",
+      "sub": "트윈스 4:3 승, 시리즈는 7차전으로",
+      "note": "출처: MLB.com·ESPN·Baseball Hall of Fame · 영상: MLB",
+      "fx": [
+        {
+          "at": 2.0,
+          "text": "7차전",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "벼랑 끝에서<br><b>7차전으로</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}

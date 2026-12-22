@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 61,
+    "series": "그날의 야구",
+    "ep": 42,
+    "facts": "센세 확인 2026-12-23(MLB.com·Baseball Hall of Fame·SI, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "Daniel Warren",
+      "yt": "Is9owhrazIo",
+      "say": "a1.mp3",
+      "text": "천구백구십일년 오월 일일, 텍사스 알링턴 스타디움. 레인저스의 놀런 라이언이 토론토 블루제이스를 상대로 마운드에 올랐어.",
+      "kick": "그날의 야구 #42",
+      "head": "라이언 vs<br><b>블루제이스</b>",
+      "sub": "1991.5.1 알링턴 스타디움, 레인저스 vs 블루제이스",
+      "note": "출처: MLB.com·Baseball Hall of Fame·SI · 영상: Daniel Warren",
+      "fx": [
+        {
+          "at": 5.0,
+          "text": "44살",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "SportsGeyser",
+      "yt": "s5sKjkWDUt8",
+      "say": "a2.mp3",
+      "text": "레인저스가 삼 대 영으로 이겼고, 라이언은 안타를 하나도 내주지 않았어. 삼진은 열여섯 개를 잡았어.",
+      "kick": "3:0 승",
+      "head": "안타 0개,<br><b>삼진 16개</b>",
+      "sub": "레인저스 3:0 승, 라이언 무안타·삼진 16개",
+      "note": "출처: MLB.com·Baseball Hall of Fame·SI · 영상: SportsGeyser",
+      "fx": [
+        {
+          "at": 4.5,
+          "text": "K 16",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "L9m_Kk4kzAY",
+      "say": "a3.mp3",
+      "text": "마지막 타자는 로베르토 알로마였어. 열여섯 번째 삼진으로 경기를 끝냈어.",
+      "kick": "마지막 타자",
+      "head": "알로마<br><b>삼진</b>",
+      "sub": "마지막 타자 알로마를 삼진으로 마무리",
+      "note": "출처: MLB.com·Baseball Hall of Fame·SI · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.5,
+          "text": "삼진!",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "L9m_Kk4kzAY",
+      "say": "a4.mp3",
+      "text": "라이언의 일곱 번째 노히트 노런이야. 마흔네 살로, 가장 나이 많은 투수의 노히트 기록이기도 해.",
+      "kick": "통산 7번째",
+      "head": "노히트 노런<br><b>일곱 번째</b>",
+      "sub": "라이언 통산 7번째 노히트 노런, 44세 최고령 기록",
+      "note": "출처: MLB.com·Baseball Hall of Fame·SI · 영상: MLB",
+      "fx": [
+        {
+          "at": 2.5,
+          "text": "7번째",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "마흔네 살의<br><b>일곱 번째 노히트</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
