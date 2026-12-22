@@ -1,0 +1,23 @@
+{
+  "id": "news-051b195b",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "MHN스포츠",
+  "url": "https://mhnse.com/news/articleView.html?idxno=1746188",
+  "title": "'첫 4안타 4홈런' 아데를린, 그의 '개인 사정'은 다름 아닌 의리…친구 카스트로 자리 빼앗기 싫어 KIA 떠났다",
+  "published_at": "2026-12-22T09:00:00.000Z",
+  "collected_at": "2026-12-22T13:38:09.172Z",
+  "summary_ko": "아데를린이 친구 카스트로의 자리를 빼앗기 싫어 KIA를 떠난 것으로 전해졌다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "아데를린, 의리로 떠났다"
+}

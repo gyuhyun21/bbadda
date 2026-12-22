@@ -1,0 +1,24 @@
+{
+  "id": "news-0d41dc32",
+  "issue": "2026-W53",
+  "module": "rivalry",
+  "team": "kia",
+  "teams": [
+    "kia",
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠서울",
+  "url": "https://www.sportsseoul.com/news/read/1658204",
+  "title": "“분한 마음 들었다” 임기영, KIA에서의 우승보다 삼성 우승 선택…창문 닫고 아내와 울었다",
+  "published_at": "2026-12-22T09:31:17.000Z",
+  "collected_at": "2026-12-22T13:38:09.172Z",
+  "summary_ko": "임기영이 KIA에서의 우승보다 삼성 우승을 택한 순간을 돌아보며 분한 마음이 들었다고 말했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 80
+  },
+  "sentiment": "positive",
+  "brief_ko": "임기영, 분한 마음 들었다"
+}
