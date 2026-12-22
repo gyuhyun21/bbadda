@@ -1,0 +1,23 @@
+{
+  "id": "news-25325a49",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "경향신문",
+  "url": "https://www.khan.co.kr/article/202612222004035/amp",
+  "title": "한화 부임 첫 미팅이 ‘데이터팀’…류지현 감독 “선수 파악에 필수”",
+  "published_at": "2026-12-22T11:04:00.000Z",
+  "collected_at": "2026-12-22T13:38:09.172Z",
+  "summary_ko": "류지현 감독이 한화 부임 뒤 첫 미팅을 데이터팀과 했다. 선수 파악에 꼭 필요하다는 이유다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "류지현, 첫 미팅은 데이터팀"
+}
