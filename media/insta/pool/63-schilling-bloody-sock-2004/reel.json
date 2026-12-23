@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 63,
+    "series": "그날의 야구",
+    "ep": 44,
+    "facts": "센세 확인 2026-12-24(MLB.com·SABR·CBS Sports, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "lwjJg3vmM_Y",
+      "say": "a1.mp3",
+      "text": "이천사년 시월 십구일, 뉴욕 양키스타디움. 보스턴 레드삭스는 챔피언십시리즈에서 삼 연패로 벼랑 끝에 몰렸다가 사 차전과 오 차전을 이겨 육 차전에 나섰어.",
+      "kick": "그날의 야구 #44",
+      "head": "3연패 뒤<br><b>6차전</b>",
+      "sub": "2004.10.19 뉴욕 양키스타디움, 챔피언십시리즈 6차전",
+      "note": "출처: MLB.com·SABR·CBS Sports · 영상: MLB",
+      "fx": [
+        {
+          "at": 5.0,
+          "text": "벼랑 끝",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "lwjJg3vmM_Y",
+      "say": "a2.mp3",
+      "text": "선발 커트 실링은 발목 힘줄을 다친 채 올라왔어. 수술 부위를 꿰맨 자리에서 피가 배어 나와 양말이 붉게 물들었어.",
+      "kick": "실링의 발목",
+      "head": "붉게 물든<br><b>양말</b>",
+      "sub": "발목 힘줄 수술 부위에서 피가 배어 나온 실링의 양말",
+      "note": "출처: MLB.com·SABR·CBS Sports · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "피",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "lwjJg3vmM_Y",
+      "say": "a3.mp3",
+      "text": "실링은 칠 이닝을 일 실점으로 막았어.",
+      "kick": "7이닝 1실점",
+      "head": "7이닝<br><b>1실점</b>",
+      "sub": "실링 7이닝 1실점",
+      "note": "출처: MLB.com·SABR·CBS Sports · 영상: MLB",
+      "fx": [
+        {
+          "at": 1.5,
+          "text": "7이닝",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "TrueRGM",
+      "yt": "GjrXL14dMKU",
+      "say": "a4.mp3",
+      "text": "레드삭스가 사 대 이로 이겨 시리즈를 삼 승 삼 패 동률로 만들었어.",
+      "kick": "레드삭스 4:2 승",
+      "head": "3승 3패<br><b>동률</b>",
+      "sub": "레드삭스 4:2 승, 시리즈 3승 3패",
+      "note": "출처: MLB.com·SABR·CBS Sports · 영상: TrueRGM",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "3:3",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "붉은 양말이<br><b>살려 낸 시리즈</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
