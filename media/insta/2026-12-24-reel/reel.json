@@ -1,0 +1,49 @@
+{
+  "music": "bgm-morning",
+  "segments": [
+    {
+      "src": "clip1.mp4", "from": 0, "to": 7, "credit": "TVING SPORTS", "yt": "Iq5HIvRRqlA",
+      "kick": "전설의 맞대결",
+      "head": "류현진<br>vs <b>김광현</b>",
+      "sub": "첫 정규시즌 맞대결까지 18년",
+      "note": "출처: 뉴시스(2025-07-25) · 영상: TVING SPORTS(2025-07-26)",
+      "say": "a1.mp3",
+      "text": "류현진 대 김광현. 정규시즌에서 처음 맞붙기까지 십팔 년이 걸렸어."
+    },
+    {
+      "src": "motion1.mp4", "kind": "motion", "template": "stat",
+      "props": {"value":"1","unit":"분 전","label":"2010.5.23 우천취소","prefix":"경기 시작"},
+      "kick": "2010년 5월 23일 대전",
+      "head": "첫 맞대결 날<br>경기 <b>1분 전</b> 취소",
+      "sub": "4시 59분, 비로 취소",
+      "note": "출처: 스포츠경향(2010-05-23)",
+      "say": "a2.mp3",
+      "text": "이천십 년 오월 이십삼 일, 처음 만나기로 한 날엔 경기 일 분 전에 비로 취소됐어."
+    },
+    {
+      "src": "clip2.mp4", "from": 0, "to": 10, "credit": "KBS News", "yt": "5lfx5BLSZkE",
+      "kick": "2025년 7월 26일 대전",
+      "head": "드디어 만난 날<br>류현진 <b>1이닝</b> 강판",
+      "sub": "1이닝 5실점, 커리어 첫 1이닝 강판",
+      "note": "출처: OSEN·경인일보(2025-07-26) · 영상: KBS News",
+      "say": "a3.mp3",
+      "text": "그리고 이천이십오 년 칠월 이십육 일, 드디어 만났는데 류현진이 일 회만 던지고 내려갔어."
+    },
+    {
+      "src": "motion2.mp4", "kind": "motion", "template": "compare",
+      "props": {"items":[{"name":"류현진","value":"1","unit":"이닝","note":"5실점"},{"name":"김광현","value":"6","unit":"이닝","note":"2실점 승"}],"highlight":"김광현"},
+      "kick": "SSG 9-3 승",
+      "head": "이긴 김광현<br>\"<b>기분 좋진 않다</b>\"",
+      "sub": "김광현 6이닝 2실점 승리",
+      "note": "출처: OSEN(2025-07-26)",
+      "say": "a4.mp3",
+      "text": "김광현은 육 이닝 이 실점으로 이겼는데, 기분이 엄청 좋진 않았대."
+    }
+  ],
+  "end": {
+    "kick": "류현진 vs 김광현",
+    "head": "다시 붙으면<br>누가 웃을까?",
+    "cta": "너라면? 댓글로",
+    "say": "a5.mp3"
+  }
+}
