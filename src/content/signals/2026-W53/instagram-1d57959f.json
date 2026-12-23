@@ -1,0 +1,37 @@
+{
+  "id": "instagram-1d57959f",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @ncdinos2011",
+  "url": "https://www.instagram.com/p/DhRy98RzsAW/",
+  "title": "NC 다이노스 공식 인스타그램: NC 다이노스가 김주원 선수와 비FA 다년계약을 체결했습니다. 구단 역대 최대 규모의 비FA…",
+  "published_at": "2026-12-23T04:43:17+0000",
+  "collected_at": "2026-12-23T07:37:41.558Z",
+  "summary_ko": "NC가 김주원과 구단 역대 최대 규모의 비FA 다년계약을 맺었다고 공식 인스타그램에 알렸다.",
+  "metrics": {
+    "likes": 29804,
+    "comments": 876
+  },
+  "scores": {
+    "hot": 83,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "데일리스포츠한국",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VR01ZY0g1YW1aT0tjMXdUMXlnZ3J1eEM2anNBbEpYTTZPSF8weVlDd3lMWldCQlZ3amQwQy01RXc5N1VnRndLUXpzLWVuMjhiTElvYlFVQzQ5MWxVTVBKQlVZVlBldFFBU2FWNFdHdzJ1d2c0azY3eFFUSdIBf0FVX3lxTFBTQVlZc3N1cWZ1TDJtdWttWXcyYll6ZGtfQ0w0cFg4RVVzVG5SZTVILWJHb0pONEFXVXFnaF94SVdLNVJBOUxSYUpSMlgydFVvZTFHTnBUWUZWUjgtUWFhT1pBYnhiRzRhcTRhYXpTamNVdHpuNVdDWWNkbFU4dVU?oc=5"
+    },
+    {
+      "source_name": "국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02SFJXSjQ2N2UtSU9tc0FXWjVDZm9VaEJNY04wd0p0Y01OdDJRMkdFOUxmU0tqY1Qwa3NEc2tzZ0gzUFNCS1JIaFFmRTBNMDZZdnJjekl1WVJEdXFvVDhJZ0lvODM4WWpqQWRPNUtB?oc=5"
+    }
+  ],
+  "brief_ko": "김주원 비FA 다년계약"
+}

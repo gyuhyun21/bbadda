@@ -1,0 +1,23 @@
+{
+  "id": "news-e9fa3965",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠동아",
+  "url": "https://sports.donga.com/sports/article/all/20261223/135254798/1",
+  "title": "‘2년간 총 349억’ FA시장 큰손 거듭난 두산의 화끈한 투자, 센터라인 장기 유지가 핵심포인트",
+  "published_at": "2026-12-23T06:57:07.000Z",
+  "collected_at": "2026-12-23T07:37:41.558Z",
+  "summary_ko": "두산이 2년간 FA 시장에 총 349억 원을 쓰며 큰손이 됐다. 핵심은 센터라인을 오래 유지하는 것이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "2년간 FA에 349억"
+}

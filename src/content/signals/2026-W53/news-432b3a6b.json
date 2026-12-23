@@ -1,0 +1,23 @@
+{
+  "id": "news-432b3a6b",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "m.maniareport.com",
+  "url": "https://www.maniareport.com/view.php?ud=2026122313015815946cf2d78c68_19",
+  "title": "'WBC서 한국 울린 투런포' 대만 대표 페어차일드, 한화 새 외국인 타자로...페라자와 결별",
+  "published_at": "2026-12-23T04:12:23.000Z",
+  "collected_at": "2026-12-23T07:37:41.558Z",
+  "summary_ko": "WBC 한국전에서 투런포를 친 대만 대표 페어차일드가 한화 새 외국인 타자가 됐다. 한화는 페라자와 결별했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "페어차일드 오고 페라자 간다"
+}
