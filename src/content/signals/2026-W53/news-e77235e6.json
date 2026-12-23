@@ -1,0 +1,23 @@
+{
+  "id": "news-e77235e6",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠조선",
+  "url": "https://www.sportschosun.com/baseball/2026-12-23/202612230100138950010362",
+  "title": "홍창기 눈물 펑펑, LG 팬들 또 한번 울렸다 \"응원가 두고 가겠습니다\"",
+  "published_at": "2026-12-23T13:07:51.000Z",
+  "collected_at": "2026-12-23T13:37:47.595Z",
+  "summary_ko": "KIA로 떠나는 홍창기가 잠실야구장에서 LG 팬들에게 마지막 인사를 하며 눈물을 쏟았다. 그는 응원가를 두고 가겠다고 말했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "홍창기, 응원가 두고 간다"
+}
