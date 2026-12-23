@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 62,
+    "series": "그날의 야구",
+    "ep": 43,
+    "facts": "센세 확인 2026-12-24(MLB.com·SABR·ESPN, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "Seattle Mariners",
+      "yt": "AFfOdc7WndQ",
+      "say": "a1.mp3",
+      "text": "천구백구십오년 시월 팔일, 시애틀 킹돔. 디비전시리즈 오 차전, 매리너스와 양키스가 사 대 사로 연장에 들어갔어.",
+      "kick": "그날의 야구 #43",
+      "head": "4:4,<br><b>연장 승부</b>",
+      "sub": "1995.10.8 시애틀 킹돔, 매리너스 vs 양키스 디비전시리즈 5차전",
+      "note": "출처: MLB.com·SABR·ESPN · 영상: Seattle Mariners",
+      "fx": [
+        {
+          "at": 6.0,
+          "text": "4:4",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "nUK6opejgA8",
+      "say": "a2.mp3",
+      "text": "앞서 팔 회에 켄 그리피 주니어가 홈런을 쳐 추격의 불씨를 댕겼어. 그 시리즈 다섯 번째 홈런으로, 포스트시즌 기록이었어.",
+      "kick": "그리피의 홈런",
+      "head": "포스트시즌<br><b>5번째 홈런</b>",
+      "sub": "8회 그리피 홈런, 시리즈 5호로 포스트시즌 기록",
+      "note": "출처: MLB.com·SABR·ESPN · 영상: MLB",
+      "fx": [
+        {
+          "at": 5.0,
+          "text": "5호",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "F8SBJzOEcyU",
+      "say": "a3.mp3",
+      "text": "십일 회 말, 에드가 마르티네스가 좌측 구석으로 큰 이 루타를 쳤어. 삼루 주자 코라에 이어 일루에 있던 그리피가 홈까지 달렸어.",
+      "kick": "11회 말",
+      "head": "1루에서<br><b>홈까지</b>",
+      "sub": "마르티네스의 2루타, 1루 주자 그리피가 홈으로",
+      "note": "출처: MLB.com·SABR·ESPN · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "질주",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "nUK6opejgA8",
+      "say": "a4.mp3",
+      "text": "매리너스가 육 대 오로 이겼어. 시애틀에선 지금도 그 안타를 「더 더블」이라고 불러.",
+      "kick": "6:5 승",
+      "head": "시애틀의<br><b>「더 더블」</b>",
+      "sub": "매리너스 6:5 승, 시애틀에서 「더 더블」로 불리는 안타",
+      "note": "출처: MLB.com·SABR·ESPN · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "6:5",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "1루에서 홈까지<br><b>더 더블</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
