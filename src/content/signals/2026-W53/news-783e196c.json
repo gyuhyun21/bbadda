@@ -1,0 +1,23 @@
+{
+  "id": "news-783e196c",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "뉴스프리존",
+  "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725706",
+  "title": "해 지면 멈추던 그 야구장, SSG 김건우가 조명 달았다",
+  "published_at": "2026-12-22T23:10:02.000Z",
+  "collected_at": "2026-12-23T07:37:41.558Z",
+  "summary_ko": "SSG 김건우가 해가 지면 멈추던 서구 리틀야구장에 조명 시설을 지원했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "김건우, 리틀야구장에 조명"
+}

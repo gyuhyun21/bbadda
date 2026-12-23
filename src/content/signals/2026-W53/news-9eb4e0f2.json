@@ -1,0 +1,24 @@
+{
+  "id": "news-9eb4e0f2",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "team_inferred": false,
+  "source_type": "news",
+  "source_name": "부산일보",
+  "url": "https://www.busan.com/view/busan/view.php?code=2026122314170297744",
+  "title": "프로야구 몸값 역사 새로 쓴 ‘310억의 사나이’ 김주원",
+  "published_at": "2026-12-23T06:26:20.000Z",
+  "collected_at": "2026-12-23T07:37:41.558Z",
+  "summary_ko": "NC 김주원이 10년 총액 310억 원 비FA 다년계약으로 프로야구 몸값 역사를 새로 썼다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "김주원, 10년 310억"
+}

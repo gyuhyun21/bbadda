@@ -1,0 +1,23 @@
+{
+  "id": "news-dd14e2b3",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "데일리안",
+  "url": "https://www.dailian.co.kr/news/view/1730563/%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC-%ED%8F%89%EA%B7%A0%EA%B4%80%EC%A4%91-1%EC%9C%84-%EC%82%BC%EC%84%B1%EB%9D%BC%EC%9D%B4%EC%98%A8%EC%A6%88%ED%8C%8C-2026",
+  "title": "프로야구 평균관중 1위, 삼성라이온즈파크엔 특별한 게 있다",
+  "published_at": "2026-12-23T05:05:00.000Z",
+  "collected_at": "2026-12-23T07:37:41.558Z",
+  "summary_ko": "올해 프로야구 평균 관중 1위인 삼성라이온즈파크의 비결을 짚은 기사다.",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "평균 관중 1위, 라팍의 힘"
+}
