@@ -1,0 +1,34 @@
+{
+  "id": "news-f1419eba",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "team_inferred": false,
+  "source_type": "news",
+  "source_name": "OSEN",
+  "url": "https://www.osen.co.kr/article/G1112926538",
+  "title": "‘310억’ 김주원 제치고 GG 받았는데…‘예비 FA 최대어’ 박성한, 4번째 300억 사나이 될까",
+  "published_at": "2026-12-23T10:41:00.000Z",
+  "collected_at": "2026-12-23T13:37:47.595Z",
+  "summary_ko": "김주원을 제치고 골든글러브를 받은 SSG 박성한이 예비 FA 최대어로 4번째 300억 원 선수가 될지 관심이 모인다.",
+  "metrics": {},
+  "scores": {
+    "hot": 91,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00VlRXdVprX29INHdRS25WUHpXZ3RNRkFBRnQyVWVjdmdmM1lwNnNaeUY1TnM1WS12T0duV2w5a2Z4ZGVFSDhvLUpxTnpuNk5aZ3Jzb0dYTEc3MkV3MDBRa2gweVZBZDdFZGfSAW9BVV95cUxPY010anRhcFhXWkVpSklncWFZUDltcnVMQmZGYXhPUzBab3I5OEREYlhDZy1vX1Z6MWhsM1BHTk9hTHgzV1p2a2lQYTE0TEhTSkNXMkVfWXNGOXFfekdrbVpwenF4Y1BmYy16UUU3V0U?oc=5"
+    },
+    {
+      "source_name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmNxMXhidzBGRGg4Um5MOFd3ckJUNXJWOFk4LTJVZkJYZ2g5aTJCQ1Vaclc0c3Z1RGNVUlNnTGdqbTFLRks1ZGwtdlg1Y0pabXVzU0hrTElHM0Q4ejRsZlRHLTBacTlOeVpGTWo4elU3anppcjQzUUNvTjBfalVjcE1Hdw?oc=5"
+    }
+  ],
+  "brief_ko": "박성한, 다음 300억?"
+}

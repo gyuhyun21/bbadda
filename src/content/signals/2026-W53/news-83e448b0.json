@@ -1,0 +1,23 @@
+{
+  "id": "news-83e448b0",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "조선일보",
+  "url": "https://www.chosun.com/sports/baseball/2026/12/23/MM3DCMBRMZQTAOBZMY4GIOJSGI/",
+  "title": "박진만 vs 마쓰이 맞대결이라니…‘KBO 챔피언’ 삼성, 日 명문 요미우리와 격돌",
+  "published_at": "2026-12-23T08:09:42.000Z",
+  "collected_at": "2026-12-23T13:37:47.595Z",
+  "summary_ko": "KBO 챔피언 삼성이 일본 명문 요미우리와 맞대결을 펼친다. 박진만 감독과 마쓰이 감독의 대결이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 82,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "요미우리와 맞대결"
+}
