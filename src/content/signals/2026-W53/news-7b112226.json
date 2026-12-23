@@ -1,0 +1,24 @@
+{
+  "id": "news-7b112226",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "team_inferred": false,
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026445",
+  "title": "원태인 영입 실패→김주원 다년계약? 순서가 달랐다 \"10월부터 협의, 오해 없게 해주셨다\"",
+  "published_at": "2026-12-23T15:05:00.000Z",
+  "collected_at": "2026-12-23T21:38:11.633Z",
+  "summary_ko": "NC는 원태인 영입 실패 뒤 김주원과 계약한 것이 아니라 10월부터 협의해 왔다고 밝혔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "김주원 계약, 10월부터 협의"
+}
