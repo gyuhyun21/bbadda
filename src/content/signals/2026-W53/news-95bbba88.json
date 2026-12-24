@@ -1,0 +1,29 @@
+{
+  "id": "news-95bbba88",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/24/202612231920772716O",
+  "title": "“이재현-김영웅이 2할8푼 20홈런씩 해주면 진짜 끝장” 왕조를 경험한 최형우가 그리는 삼성의 미래",
+  "published_at": "2026-12-23T23:10:00.000Z",
+  "collected_at": "2026-12-24T07:38:04.838Z",
+  "summary_ko": "최형우가 이재현·김영웅이 2할8푼 20홈런씩 해 주면 삼성이 정말 강해진다고 미래를 그렸다.",
+  "metrics": {},
+  "scores": {
+    "hot": 73,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNi1iblJNMVd4VFRMVzVDZTM4cnNLaDBSbVM5ZHFMUkk2SWlFZGtKdlNZME5adnF4aDFyMlRGSV8xRWNlY3B6TnplNFFMTWZaT2dZT3VzSmZJM2Rwc2NnZEFqTGtJRGh3MzhYb1psRl8za0pxYzBhZFVEbDJYSjZhbTQybw?oc=5"
+    }
+  ],
+  "brief_ko": "최형우가 그린 삼성 미래"
+}

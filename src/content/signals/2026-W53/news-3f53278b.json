@@ -1,0 +1,24 @@
+{
+  "id": "news-3f53278b",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "team_inferred": false,
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026581",
+  "title": "'ML 78승' 역시 韓 레전드! 류현진, 메이저리그 '평생 입장권' 선물 받았다 \"야구에 헌신한 결과, 재능과 투지 상징\"",
+  "published_at": "2026-12-24T05:00:58.000Z",
+  "collected_at": "2026-12-24T07:38:04.838Z",
+  "summary_ko": "MLB 78승 류현진이 메이저리그 평생 입장권을 받았다.",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "류현진, ML 평생 입장권"
+}
