@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 65,
+    "series": "그날의 야구",
+    "ep": 46,
+    "facts": "센세 확인 2026-12-25(MLB.com·CBS News, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 9.5,
+      "credit": "MLB",
+      "yt": "w-35ghwAw90",
+      "say": "a1.mp3",
+      "text": "이천삼년 시월 십육일, 양키스타디움 챔피언십시리즈 칠 차전. 레드삭스가 오 대 이로 앞선 팔 회 말, 양키스가 세 점을 따라붙어 오 대 오 동점을 만들었어.",
+      "kick": "그날의 야구 #46",
+      "head": "5:2 뒤진<br><b>8회 말</b>",
+      "sub": "2003.10.16 챔피언십시리즈 7차전 8회 말, 양키스 5:5 동점",
+      "note": "출처: MLB.com·CBS News · 영상: MLB",
+      "fx": [
+        {
+          "at": 6.5,
+          "text": "5:5",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 7.2,
+      "credit": "4K Archivist",
+      "yt": "U_qWztsL5ss",
+      "say": "a2.mp3",
+      "text": "연장 십일 회 말, 선두 타자는 아론 분. 마운드엔 너클볼 투수 티모시 웨이크필드가 서 있었어.",
+      "kick": "연장 11회 말",
+      "head": "선두 타자<br><b>아론 분</b>",
+      "sub": "연장 11회 말 선두 타자 분 vs 웨이크필드",
+      "note": "출처: MLB.com·CBS News · 영상: 4K Archivist",
+      "fx": [
+        {
+          "at": 4.2,
+          "text": "너클볼",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 6,
+      "credit": "MLB",
+      "yt": "CVlHEkh4Jeg",
+      "say": "a3.mp3",
+      "text": "분이 친 공은 왼쪽 담장을 넘어갔어. 육 대 오, 양키스의 끝내기 홈런이야.",
+      "kick": "끝내기 홈런",
+      "head": "왼쪽 담장<br><b>넘어갔다</b>",
+      "sub": "분의 끝내기 홈런, 양키스 6:5 승",
+      "note": "출처: MLB.com·CBS News · 영상: MLB",
+      "fx": [
+        {
+          "at": 2.8,
+          "text": "6:5",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 5.5,
+      "credit": "YES Network",
+      "yt": "ORM-5cIIL-s",
+      "say": "a4.mp3",
+      "text": "양키스가 시리즈를 사 승 삼 패로 끝내고 월드시리즈에 올라갔어.",
+      "kick": "4승 3패",
+      "head": "월드시리즈<br><b>진출</b>",
+      "sub": "양키스 시리즈 4승 3패, 월드시리즈 진출",
+      "note": "출처: MLB.com·CBS News · 영상: YES Network",
+      "fx": [
+        {
+          "at": 2.5,
+          "text": "4승 3패",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "한 번의 스윙이<br><b>시리즈를 끝냈다</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}

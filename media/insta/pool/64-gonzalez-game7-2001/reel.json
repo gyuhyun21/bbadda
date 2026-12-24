@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 64,
+    "series": "그날의 야구",
+    "ep": 45,
+    "facts": "센세 확인 2026-12-25(SABR·MLB.com, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 9.5,
+      "credit": "Arizona Diamondbacks Fans",
+      "yt": "KMwsE7QcVLw",
+      "say": "a1.mp3",
+      "text": "이천일년 십일월 사일, 월드시리즈 칠 차전 구 회 말. 양키스가 이 대 일로 앞서고, 마운드엔 마무리 마리아노 리베라가 서 있었어.",
+      "kick": "그날의 야구 #45",
+      "head": "9회 말<br><b>2:1 리드</b>",
+      "sub": "2001.11.4 월드시리즈 7차전 9회 말, 양키스 2:1 리드",
+      "note": "출처: SABR·MLB.com · 영상: Arizona Diamondbacks Fans",
+      "fx": [
+        {
+          "at": 5.0,
+          "text": "마리아노 리베라",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 9.5,
+      "credit": "Arizona Diamondbacks Fans",
+      "yt": "KMwsE7QcVLw",
+      "say": "a2.mp3",
+      "text": "리베라는 포스트시즌 이십삼 연속 세이브를 올린 투수였어. 그런데 토니 워맥이 동점 이 루타를 쳐 이 대 이가 됐어.",
+      "kick": "23연속 세이브",
+      "head": "동점<br><b>2루타</b>",
+      "sub": "워맥의 동점 2루타, 2:2",
+      "note": "출처: SABR·MLB.com · 영상: Arizona Diamondbacks Fans",
+      "fx": [
+        {
+          "at": 5.5,
+          "text": "2:2",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 8.5,
+      "credit": "4K Archivist",
+      "yt": "gNt3UuDTBz8",
+      "say": "a3.mp3",
+      "text": "리베라가 크레이그 카운셀을 맞혀 만루. 타석엔 그해 홈런 오십칠 개를 친 루이스 곤살레스, 이날은 아직 무안타였어.",
+      "kick": "만루, 곤살레스",
+      "head": "57홈런 타자<br><b>이날은 무안타</b>",
+      "sub": "카운셀 몸에 맞는 공으로 만루, 곤살레스 4타수 무안타",
+      "note": "출처: SABR·MLB.com · 영상: 4K Archivist",
+      "fx": [
+        {
+          "at": 4.5,
+          "text": "만루",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 7.5,
+      "credit": "MLB",
+      "yt": "H9eE7fZSUt8",
+      "say": "a4.mp3",
+      "text": "곤살레스가 두 번째 공을 쳤어. 공은 내야를 넘어 떨어졌고, 제이 벨이 홈을 밟았어. 삼 대 이, 애리조나 우승이야.",
+      "kick": "3:2 우승",
+      "head": "내야 넘긴<br><b>끝내기 안타</b>",
+      "sub": "곤살레스 끝내기 안타, 애리조나 3:2 우승",
+      "note": "출처: SABR·MLB.com · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "3:2",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "홈런왕이 만든<br><b>가장 짧은 우승</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
