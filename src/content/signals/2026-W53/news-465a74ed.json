@@ -1,0 +1,30 @@
+{
+  "id": "news-465a74ed",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "OSEN",
+  "url": "https://www.osen.co.kr/article/G1112927922",
+  "title": "“한국인이 되고 싶다” 삼성 50홈런 괴물 외인, 진짜 귀화할까…현실 되면 외인 선수 1명 더?",
+  "published_at": "2026-12-25T16:00:00.000Z",
+  "collected_at": "2026-12-25T21:38:08.222Z",
+  "summary_ko": "삼성 50홈런 외국인 타자 디아즈가 한국인이 되고 싶다고 말해 귀화 가능성이 거론된다. 귀화하면 외국인 선수를 1명 더 쓸 수 있다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zNW8tRVNHSnc1ZWNzY1RLbi1rMnlfQWRfcHhpQlcwRkE4NmM3SU9ublhIbm1veWo2YmZVYTdYVHM4azMyYWRjVkdMSThzWFMzR0ZmOGJLMWRlOWxodVVDZWo0NmhXV1N5a2fSAW9BVV95cUxPNkRhMHJsWU5hNkVmUGxoYmFhWlFGQ21UMWU0YVFiZ3pOc0hwLUdpVV9PbjF0RC15Z0pVTEdHSWFwN285aG9WZGxUeW1xdmdaTWs4eDQ1empXQXRWUUdrcVdZTHJwVEdrd05hVlZyU28?oc=5"
+    }
+  ],
+  "brief_ko": "디아즈, 귀화 가능성",
+  "hook_ko": "50홈런 디아즈,\n한국인이 되고 싶다"
+}
