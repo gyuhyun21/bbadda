@@ -1,0 +1,23 @@
+{
+  "id": "news-02512e75",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "source_type": "news",
+  "source_name": "위키트리",
+  "url": "https://www.wikitree.co.kr/articles/1186366",
+  "title": "키움 떠난 로젠버그, 두 시즌 연속 부상에도 에인절스와 마이너 계약…빅리그 재진입 노린다",
+  "published_at": "2026-12-25T02:34:00.000Z",
+  "collected_at": "2026-12-25T07:37:51.913Z",
+  "summary_ko": "키움을 떠난 로젠버그가 두 시즌 연속 부상에도 에인절스와 마이너 계약을 맺고 빅리그 재진입을 노린다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "negative",
+  "brief_ko": "로젠버그, 에인절스행"
+}

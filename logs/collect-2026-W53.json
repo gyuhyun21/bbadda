@@ -917,6 +917,83 @@
           "instagram": 10
         }
       }
+    },
+    {
+      "week": "2026-W53",
+      "collected_at": "2026-12-25T07:37:51.913Z",
+      "sources": {
+        "news_rss": {
+          "total": 277,
+          "feeds": 18
+        },
+        "youtube": {
+          "total": 108,
+          "units": 1020,
+          "searches": 10,
+          "filtered_by_title": 4
+        },
+        "kakao": {
+          "total": 429,
+          "requests": 20,
+          "filtered_ads": 22
+        },
+        "instagram": {
+          "total": 72
+        },
+        "vertex": {
+          "total": 332,
+          "requests": 50,
+          "dropped_undated": 2,
+          "dropped_suspect_date": 65
+        }
+      },
+      "failures": [
+        {
+          "source": "news_rss",
+          "error": {
+            "feed": "gnews-league-프로야구 관중",
+            "error": "HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+          }
+        }
+      ],
+      "skipped": [],
+      "excluded_spam": 2,
+      "out_of_window": 231,
+      "dropped_no_team": 296,
+      "team_inferred": 138,
+      "dedupe": {
+        "dropped_existing": 12,
+        "merged_in_batch": 96
+      },
+      "dropped_cap": 218,
+      "new_signals": {
+        "total": 363,
+        "by_module": {
+          "fans": 228,
+          "rivalry": 13,
+          "team": 107,
+          "league": 15
+        },
+        "by_team": {
+          "samsung": 32,
+          "lg": 35,
+          "kiwoom": 33,
+          "nc": 28,
+          "hanwha": 41,
+          "kia": 42,
+          "doosan": 38,
+          "ssg": 34,
+          "lotte": 32,
+          "kt": 33,
+          "-": 15
+        },
+        "by_source": {
+          "community": 160,
+          "news": 104,
+          "youtube": 81,
+          "instagram": 18
+        }
+      }
     }
   ]
 }
