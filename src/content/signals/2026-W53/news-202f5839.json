@@ -1,0 +1,31 @@
+{
+  "id": "news-202f5839",
+  "issue": "2026-W53",
+  "module": "rivalry",
+  "team": "samsung",
+  "teams": [
+    "samsung",
+    "lotte",
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "스타뉴스",
+  "url": "https://www.starnewskorea.com/sports/2026/12/25/2026122509154936091",
+  "title": "삼성·롯데·한화 선수와 '공짜' 치맥을? 연고지 팬 위해 릴레이 팬미팅→류지혁·이호성도 출격",
+  "published_at": "2026-12-25T02:11:00.000Z",
+  "collected_at": "2026-12-25T07:37:51.913Z",
+  "summary_ko": "삼성·롯데·한화 선수들이 연고지 팬들과 치맥을 함께하는 릴레이 팬미팅에 나선다. 류지혁·이호성도 참여한다.",
+  "metrics": {},
+  "scores": {
+    "hot": 98,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fR0Qtckd4bExjcE40Q0hqT3ExSlZkeURMS3JqUkx1ZVNLTTBSLXliNnZHWlV5VlFqbTE4ZXNhNEZFR0V0ckRUbERCTXAxd0xFdm1ZNG9zNXZXYUN3SUQxWXh1LXNTUG9lV3fSAW9BVV95cUxNSzFHR3BCNDRaRjRCMTJjbGtfdEVVT1BzMHR1bkFJMkVtLU9UZXp5NVlZMUwyUkwzS0Q0YXd2QUl6QnZJM25MaWdLMHdxZ3dNNFhMOHBZZTVwQkRtbjZTMk1NOWk0YldCQi1vRjZtS0U?oc=5"
+    }
+  ],
+  "brief_ko": "선수들과 치맥 팬미팅"
+}

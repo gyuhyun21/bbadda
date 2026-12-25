@@ -1,0 +1,23 @@
+{
+  "id": "news-3e79193a",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "m.maniareport.com",
+  "url": "https://www.maniareport.com/view.php?ud=20261223084342966591b55a0d56_19",
+  "title": "'차명석 기다려라'…재계약한 우승 단장 이종열, 삼성 '장기 집권 체제' 본격 돌입",
+  "published_at": "2026-12-24T22:09:31.000Z",
+  "collected_at": "2026-12-25T07:37:51.913Z",
+  "summary_ko": "재계약한 우승 단장 이종열이 삼성 장기 집권 체제에 들어갔다는 분석이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 80
+  },
+  "sentiment": "positive",
+  "brief_ko": "이종열 단장, 장기 체제로"
+}
