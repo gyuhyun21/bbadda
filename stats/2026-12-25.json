@@ -1,0 +1,800 @@
+{
+  "date": "2026-12-25",
+  "account": {
+    "username": "bbadda_officials",
+    "followers": 37,
+    "media": 271
+  },
+  "posts": [
+    {
+      "id": "17922363918520183",
+      "ts": "2026-12-24T22:30:52+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhWR5WkBIfW/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 이승엽 vs 이상훈",
+      "m": {
+        "views": 129,
+        "reach": 120,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 7141,
+        "ig_reels_video_view_total_time": 864072
+      },
+      "err": null
+    },
+    {
+      "id": "18149615869717096",
+      "ts": "2026-12-24T14:00:29+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhVXfoeA7x_/",
+      "likes": 0,
+      "comments": 0,
+      "first": "35홈런 타자, KIA는 잡았어야 했다 ⚾",
+      "m": {
+        "views": 149,
+        "reach": 130,
+        "saved": 1,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 9828,
+        "ig_reels_video_view_total_time": 1277704
+      },
+      "err": null
+    },
+    {
+      "id": "18152664304584026",
+      "ts": "2026-12-24T13:51:45+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DhVWhp6Ca4N/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🌙 귀국 다음 날, 배찬승은 훈련장에",
+      "m": {
+        "views": 14,
+        "reach": 4,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      },
+      "err": null
+    },
+    {
+      "id": "17919267855593320",
+      "ts": "2026-12-24T10:52:03+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhVB65DhOj_/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 1루 주자가 홈까지 달려 시애틀을 구한 「더 더블」",
+      "m": {
+        "views": 121,
+        "reach": 109,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 4473,
+        "ig_reels_video_view_total_time": 483173
+      },
+      "err": null
+    },
+    {
+      "id": "17973901569209070",
+      "ts": "2026-12-24T08:23:16+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhUw5-xzt6E/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 마흔네 살 투수가 일곱 번째 노히트 노런을 해냈어요",
+      "m": {
+        "views": 118,
+        "reach": 109,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 1963,
+        "ig_reels_video_view_total_time": 214064
+      },
+      "err": null
+    },
+    {
+      "id": "18126940427517243",
+      "ts": "2026-12-23T22:29:17+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhTs7UDBWGS/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 류현진 vs 김광현",
+      "m": {
+        "views": 144,
+        "reach": 126,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 7546,
+        "ig_reels_video_view_total_time": 943356
+      },
+      "err": null
+    },
+    {
+      "id": "18158024611546733",
+      "ts": "2026-12-23T13:58:38+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhSyehbxviv/",
+      "likes": 0,
+      "comments": 0,
+      "first": "더닝 vs 페어차일드, 한국 울린 그 타자가 한화로 ⚾",
+      "m": {
+        "views": 123,
+        "reach": 115,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 5928,
+        "ig_reels_video_view_total_time": 681762
+      },
+      "err": null
+    },
+    {
+      "id": "18130113295705810",
+      "ts": "2026-12-23T10:42:50+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhScFJEqDAp/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 지면 끝나는 경기에서 커비 퍼켓이 시리즈를 7차전까지 끌고 갔어요",
+      "m": {
+        "views": 121,
+        "reach": 113,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 5728,
+        "ig_reels_video_view_total_time": 653060
+      },
+      "err": null
+    },
+    {
+      "id": "18421969045084216",
+      "ts": "2026-12-23T08:22:44+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhSMC5TIh3m/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 풀카운트 직구 하나가 통산 홈런 기록을 바꿨어요",
+      "m": {
+        "views": 115,
+        "reach": 114,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 4506,
+        "ig_reels_video_view_total_time": 500193
+      },
+      "err": null
+    },
+    {
+      "id": "18128229832936354",
+      "ts": "2026-12-22T22:28:01+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhRH-jROJV8/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 류현진 vs 이대호",
+      "m": {
+        "views": 170,
+        "reach": 154,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 6596,
+        "ig_reels_video_view_total_time": 1002676
+      },
+      "err": null
+    },
+    {
+      "id": "18146986621715795",
+      "ts": "2026-12-22T13:56:47+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhQNeBMuRGk/",
+      "likes": 0,
+      "comments": 0,
+      "first": "사인 앤 트레이드, 배정대한텐 윈윈이었다 🤝",
+      "m": {
+        "views": 153,
+        "reach": 133,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 6894,
+        "ig_reels_video_view_total_time": 916997
+      },
+      "err": null
+    },
+    {
+      "id": "18142470580629787",
+      "ts": "2026-12-22T13:52:07+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DhQM_RkEY4o/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🌙 우승 코어 둘이 떠났다, LG 실제 손실은?",
+      "m": {
+        "views": 17,
+        "reach": 7,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      },
+      "err": null
+    },
+    {
+      "id": "17885239602549017",
+      "ts": "2026-12-22T10:44:17+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhP3cYMNa2L/",
+      "likes": 3,
+      "comments": 0,
+      "first": "⚾ 57년 동안 깨지지 않던 통산 최다 안타 기록이 깨졌어요",
+      "m": {
+        "views": 132,
+        "reach": 115,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 5324,
+        "ig_reels_video_view_total_time": 628298
+      },
+      "err": null
+    },
+    {
+      "id": "18123726394786548",
+      "ts": "2026-12-22T08:23:08+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhPnTIah8gs/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 84년 동안 깨지지 않던 한 시즌 최다 안타 기록이 깨졌어요",
+      "m": {
+        "views": 122,
+        "reach": 118,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 5347,
+        "ig_reels_video_view_total_time": 625697
+      },
+      "err": null
+    },
+    {
+      "id": "18116602001580619",
+      "ts": "2026-12-21T22:31:46+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhOjnnGgtZJ/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 최동원 vs 선동열",
+      "m": {
+        "views": 129,
+        "reach": 123,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 7203,
+        "ig_reels_video_view_total_time": 878885
+      },
+      "err": null
+    },
+    {
+      "id": "18135606058865813",
+      "ts": "2026-12-21T13:57:44+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhNoyRjggxa/",
+      "likes": 4,
+      "comments": 0,
+      "first": "만나기로 한 날 아침, 이별 소식부터 들은 LG 🧤",
+      "m": {
+        "views": 164,
+        "reach": 141,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 7611,
+        "ig_reels_video_view_total_time": 1073184
+      },
+      "err": null
+    },
+    {
+      "id": "18005234496019591",
+      "ts": "2026-12-21T13:51:07+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DhNoEVQmuwo/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🌙 5년 연속 꼴찌는 없다, 키움의 겨울",
+      "m": {
+        "views": 16,
+        "reach": 9,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0
+      },
+      "err": null
+    },
+    {
+      "id": "18022661315985823",
+      "ts": "2026-12-21T11:04:50+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhNU_6Myh8B/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 담장을 간신히 넘은 한 방이 역사를 바꿨어요",
+      "m": {
+        "views": 145,
+        "reach": 141,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 4654,
+        "ig_reels_video_view_total_time": 656290
+      },
+      "err": null
+    },
+    {
+      "id": "17973626883238912",
+      "ts": "2026-12-21T08:26:10+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhNC11PB5H2/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 0승 2패로 몰린 양키스를 살린 건 유격수의 토스 한 번이었어요",
+      "m": {
+        "views": 119,
+        "reach": 115,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 3781,
+        "ig_reels_video_view_total_time": 431127
+      },
+      "err": null
+    },
+    {
+      "id": "17896367718454312",
+      "ts": "2026-12-20T22:33:01+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhL-9w9Cccz/",
+      "likes": 3,
+      "comments": 0,
+      "first": "⚾ 이대호 vs 오승환",
+      "m": {
+        "views": 186,
+        "reach": 147,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 10482,
+        "ig_reels_video_view_total_time": 1572322
+      },
+      "err": null
+    },
+    {
+      "id": "18659870812033179",
+      "ts": "2026-12-20T13:56:12+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhLD0Nvh9qT/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 102순위가 55억, 키움은 싸게 샀다",
+      "m": {
+        "views": 143,
+        "reach": 128,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 10187,
+        "ig_reels_video_view_total_time": 1314130
+      },
+      "err": null
+    },
+    {
+      "id": "18166060216501224",
+      "ts": "2026-12-20T09:50:12+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DhKntntJfT2/",
+      "likes": 2,
+      "comments": 0,
+      "first": "🌙 키움이 움직였다, 김호령 직접 만났다",
+      "m": {
+        "views": 22,
+        "reach": 7,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2
+      },
+      "err": null
+    },
+    {
+      "id": "17935864968432388",
+      "ts": "2026-12-20T09:43:00+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhKm1zIBOo6/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 데뷔전 3타수 무안타. 그래도 이 경기는 야구의 역사를 바꿨어요",
+      "m": {
+        "views": 135,
+        "reach": 123,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 5700,
+        "ig_reels_video_view_total_time": 712529
+      },
+      "err": null
+    },
+    {
+      "id": "18011768228791152",
+      "ts": "2026-12-20T04:23:50+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhKCUKTBYev/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 세 타석, 세 번의 초구, 세 개의 홈런. 이날 그는 미스터 옥토버가",
+      "m": {
+        "views": 137,
+        "reach": 120,
+        "saved": 1,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 5607,
+        "ig_reels_video_view_total_time": 684142
+      },
+      "err": null
+    },
+    {
+      "id": "18037076288879934",
+      "ts": "2026-12-19T22:28:37+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhJZqciBVQH/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 박찬호 vs 이승엽",
+      "m": {
+        "views": 139,
+        "reach": 130,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 6826,
+        "ig_reels_video_view_total_time": 894243
+      },
+      "err": null
+    },
+    {
+      "id": "17881225719636493",
+      "ts": "2026-12-19T13:58:27+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhIfRZTtRWi/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 류현진 vs 최정",
+      "m": {
+        "views": 151,
+        "reach": 142,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 7480,
+        "ig_reels_video_view_total_time": 1062161
+      },
+      "err": null
+    },
+    {
+      "id": "18143709106628369",
+      "ts": "2026-12-19T10:19:16+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhIGMNsBG6Q/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 담장을 넘긴 끝내기 만루홈런이 단타로 기록된 적이 있어요",
+      "m": {
+        "views": 144,
+        "reach": 133,
+        "saved": 1,
+        "shares": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 8399,
+        "ig_reels_video_view_total_time": 1117099
+      },
+      "err": null
+    },
+    {
+      "id": "18145540357623163",
+      "ts": "2026-12-19T09:55:27+0000",
+      "type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "url": "https://www.instagram.com/p/DhIDhISoQSk/",
+      "likes": 1,
+      "comments": 0,
+      "first": "🌙 역대 가장 빠른 개막, 3월 20일",
+      "m": {
+        "views": 24,
+        "reach": 8,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1
+      },
+      "err": null
+    },
+    {
+      "id": "17995979916115990",
+      "ts": "2026-12-19T09:34:41+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhIBHC7Pg02/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ 병살 하나로 올림픽 금메달이 정해진 날이에요",
+      "m": {
+        "views": 177,
+        "reach": 166,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 26549,
+        "ig_reels_video_view_total_time": 4327639
+      },
+      "err": null
+    },
+    {
+      "id": "17948713314385282",
+      "ts": "2026-12-18T22:29:19+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhG08tJqP-X/",
+      "likes": 2,
+      "comments": 0,
+      "first": "🧢 LG가 이번엔 투수 대신 내야수 박민을 골랐어요",
+      "m": {
+        "views": 158,
+        "reach": 125,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 9109,
+        "ig_reels_video_view_total_time": 1165997
+      },
+      "err": null
+    },
+    {
+      "id": "17891381571625286",
+      "ts": "2026-12-18T08:23:02+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhFUGUEBNxU/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ 스무 살 투수가 안타 하나만 내주고 삼진 20개를 잡았어요",
+      "m": {
+        "views": 143,
+        "reach": 129,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 5823,
+        "ig_reels_video_view_total_time": 745351
+      },
+      "err": null
+    },
+    {
+      "id": "18126367361009581",
+      "ts": "2026-12-17T22:33:27+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhEQoQjBykE/",
+      "likes": 3,
+      "comments": 0,
+      "first": "💸 구자욱 1년 몸값 = 최저연봉 선수 116명이에요",
+      "m": {
+        "views": 138,
+        "reach": 121,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 7775,
+        "ig_reels_video_view_total_time": 925282
+      },
+      "err": null
+    },
+    {
+      "id": "18185456239444434",
+      "ts": "2026-12-17T15:22:14+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhDfSIBhL7l/",
+      "likes": 0,
+      "comments": 0,
+      "first": "💸 우승했는데 디아즈 몸값은 20만 달러 깎였어요",
+      "m": {
+        "views": 151,
+        "reach": 126,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 8619,
+        "ig_reels_video_view_total_time": 1077468
+      },
+      "err": null
+    },
+    {
+      "id": "18610603546066572",
+      "ts": "2026-12-17T13:57:32+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhDVlRUA4gb/",
+      "likes": 0,
+      "comments": 0,
+      "first": "🧪 한화 투수 6명이 다녀온 일본 훈련소, 부산에 생겨요",
+      "m": {
+        "views": 135,
+        "reach": 124,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 6431,
+        "ig_reels_video_view_total_time": 797540
+      },
+      "err": null
+    },
+    {
+      "id": "18171741394422362",
+      "ts": "2026-12-17T08:31:46+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhCwUq2hVql/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ KBO 최다 39경기 연속 안타, 중간에 팀이 바뀌었어요",
+      "m": {
+        "views": 126,
+        "reach": 118,
+        "saved": 1,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 5652,
+        "ig_reels_video_view_total_time": 666976
+      },
+      "err": null
+    },
+    {
+      "id": "18186426268441164",
+      "ts": "2026-12-16T22:27:43+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhBrLa3AfLg/",
+      "likes": 0,
+      "comments": 0,
+      "first": "💰 키움 연봉 48억, 내년엔 11억 넘게 모자라요",
+      "m": {
+        "views": 146,
+        "reach": 125,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 7848,
+        "ig_reels_video_view_total_time": 981050
+      },
+      "err": null
+    },
+    {
+      "id": "18114814445462124",
+      "ts": "2026-12-16T13:55:52+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhAwk46tgw5/",
+      "likes": 1,
+      "comments": 0,
+      "first": "💸 연봉 20만 달러를 스스로 깎은 에이스, KIA 네일이에요",
+      "m": {
+        "views": 124,
+        "reach": 116,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 8155,
+        "ig_reels_video_view_total_time": 946073
+      },
+      "err": null
+    },
+    {
+      "id": "18154829203565126",
+      "ts": "2026-12-16T08:27:48+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/DhALDHDREvJ/",
+      "likes": 2,
+      "comments": 0,
+      "first": "⚾ KBO 4할 타자는 지금까지 딱 1명이에요",
+      "m": {
+        "views": 137,
+        "reach": 119,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 8418,
+        "ig_reels_video_view_total_time": 993356
+      },
+      "err": null
+    },
+    {
+      "id": "17943302712402877",
+      "ts": "2026-12-16T03:02:23+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg_lz_BzSaw/",
+      "likes": 1,
+      "comments": 0,
+      "first": "⚾ LG가 최근 데려온 보상선수 3명, 모두 투수였어요",
+      "m": {
+        "views": 143,
+        "reach": 126,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 6892,
+        "ig_reels_video_view_total_time": 861564
+      },
+      "err": null
+    },
+    {
+      "id": "18136439836834378",
+      "ts": "2026-12-15T23:41:05+0000",
+      "type": "VIDEO",
+      "product": "REELS",
+      "url": "https://www.instagram.com/reel/Dg_OvLESurc/",
+      "likes": 0,
+      "comments": 0,
+      "first": "⚾ 8월에 13경기 차로 뒤지던 팀이, 마지막 경기 9회 말 한 방으로 ",
+      "m": {
+        "views": 129,
+        "reach": 116,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 2898,
+        "ig_reels_video_view_total_time": 333350
+      },
+      "err": null
+    }
+  ]
+}
