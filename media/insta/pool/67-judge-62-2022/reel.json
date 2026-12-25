@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 67,
+    "series": "그날의 야구",
+    "ep": 48,
+    "facts": "센세 확인 2026-12-26(MLB.com·CBS News, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 10.5,
+      "credit": "MLB",
+      "yt": "s5QAzRC2kW8",
+      "say": "a1.mp3",
+      "text": "이천이십이년 시월 사일, 텍사스 글로브라이프 필드. 양키스 애런 저지는 시즌 육십일 호로 로저 매리스의 아메리칸리그 기록과 같은 채 육십이 호에 도전했어.",
+      "kick": "그날의 야구 #48",
+      "head": "61호 타이<br><b>62호 도전</b>",
+      "sub": "2022.10.4 텍사스 원정, 저지 61호로 매리스 기록과 타이",
+      "note": "출처: MLB.com·CBS News · 영상: MLB",
+      "fx": [
+        {
+          "at": 6.0,
+          "text": "61호",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 9.5,
+      "credit": "MLB",
+      "yt": "jblL-wh4YmY",
+      "say": "a2.mp3",
+      "text": "일 회 초, 저지는 텍사스 투수 헤수스 티노코의 슬라이더를 때렸어. 타구 속도는 시속 백 마일이 넘었고, 공은 왼쪽 담장을 넘어갔어.",
+      "kick": "1회 초",
+      "head": "슬라이더를<br><b>넘겼다</b>",
+      "sub": "1회 초 티노코의 슬라이더, 왼쪽 담장 넘는 홈런",
+      "note": "출처: MLB.com·CBS News · 영상: MLB",
+      "fx": [
+        {
+          "at": 6.0,
+          "text": "쾅!",
+          "style": "sfx",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 7,
+      "credit": "Jamie Alan",
+      "yt": "t9_TOitbeFY",
+      "say": "a3.mp3",
+      "text": "이 홈런이 시즌 육십이 호. 로저 매리스가 천구백육십일년에 세운 기록을 육십일 년 만에 넘어섰어.",
+      "kick": "시즌 62호",
+      "head": "61년 만의<br><b>신기록</b>",
+      "sub": "62호 홈런, 매리스의 1961년 기록을 61년 만에 경신",
+      "note": "출처: MLB.com·CBS News · 영상: Jamie Alan",
+      "fx": [
+        {
+          "at": 1.5,
+          "text": "62호",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 5.5,
+      "credit": "MLB",
+      "yt": "s5QAzRC2kW8",
+      "say": "a4.mp3",
+      "text": "저지는 아메리칸리그 역사상 한 시즌에 홈런을 가장 많이 친 타자가 됐어.",
+      "kick": "AL 최다 홈런",
+      "head": "아메리칸리그<br><b>새 기록</b>",
+      "sub": "저지, 아메리칸리그 한 시즌 최다 홈런 타자",
+      "note": "출처: MLB.com·CBS News · 영상: MLB",
+      "fx": [
+        {
+          "at": 2.5,
+          "text": "62개",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "61년 만에 바뀐<br><b>한 시즌 기록</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 66,
+    "series": "그날의 야구",
+    "ep": 47,
+    "facts": "센세 확인 2026-12-26(MLB.com·CBS News, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 9.5,
+      "credit": "MLB",
+      "yt": "L25-Iw6kJ7w",
+      "say": "a1.mp3",
+      "text": "이천이십삼년 삼월 이십일일, 월드 베이스볼 클래식 결승. 일본이 삼 대 이로 앞선 구 회 초, 타자로 뛰던 오타니 쇼헤이가 마무리로 올라왔어.",
+      "kick": "그날의 야구 #47",
+      "head": "3:2 리드<br><b>9회 초</b>",
+      "sub": "2023.3.21 WBC 결승 9회 초, 일본 3:2 리드 오타니 등판",
+      "note": "출처: MLB.com·CBS News · 영상: MLB",
+      "fx": [
+        {
+          "at": 5.5,
+          "text": "마무리 등판",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 8.5,
+      "credit": "FOX Sports",
+      "yt": "NMfBdEV03j8",
+      "say": "a2.mp3",
+      "text": "오타니는 볼넷을 내줬지만 병살로 투 아웃을 잡았어. 이제 타석엔 에인절스 동료이자 미국 주장 마이크 트라웃.",
+      "kick": "투 아웃",
+      "head": "타석엔<br><b>트라웃</b>",
+      "sub": "병살로 2아웃, 타석엔 에인절스 동료 트라웃",
+      "note": "출처: MLB.com·CBS News · 영상: FOX Sports",
+      "fx": [
+        {
+          "at": 5.0,
+          "text": "동료 대결",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 8.5,
+      "credit": "MLB",
+      "yt": "rlshprVLaLw",
+      "say": "a3.mp3",
+      "text": "트라웃은 백 마일 직구 두 개에 헛스윙했고 풀카운트까지 갔어. 마지막 공은 슬라이더였고, 방망이가 헛돌았어.",
+      "kick": "풀카운트",
+      "head": "마지막 공은<br><b>슬라이더</b>",
+      "sub": "100마일 직구 헛스윙 2개 뒤 풀카운트, 슬라이더 헛스윙",
+      "note": "출처: MLB.com·CBS News · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.2,
+          "text": "헛스윙",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 6.5,
+      "credit": "Josh Friedman",
+      "yt": "OuCZUSc3cCY",
+      "say": "a4.mp3",
+      "text": "삼 대 이, 일본이 이천구년 이후 처음으로 우승했어. 오타니는 대회 최우수선수에 뽑혔어.",
+      "kick": "3:2 우승",
+      "head": "2009년 이후<br><b>첫 우승</b>",
+      "sub": "일본 3:2 우승, 2009년 이후 첫 WBC 우승",
+      "note": "출처: MLB.com·CBS News · 영상: Josh Friedman",
+      "fx": [
+        {
+          "at": 2.5,
+          "text": "3:2",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "동료와의 맞대결<br><b>마지막 한 구</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
