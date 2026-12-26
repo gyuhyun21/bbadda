@@ -1,0 +1,26 @@
+{
+  "id": "news-92bb115a",
+  "issue": "2026-W53",
+  "module": "rivalry",
+  "team": "hanwha",
+  "teams": [
+    "hanwha",
+    "ssg",
+    "kt"
+  ],
+  "team_inferred": false,
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://mydaily.co.kr/page/view/2026122607115540481",
+  "title": "박동원처럼 20홈런은 어렵고 김태군처럼 원만한 합의도 안 된다…37세 국대포수 충격의 FA 미아 위기",
+  "published_at": "2026-12-26T01:40:00.000Z",
+  "collected_at": "2026-12-26T03:38:05.474Z",
+  "summary_ko": "37세 국가대표 출신 FA 포수가 계약을 맺지 못해 FA 미아 위기에 놓였다는 분석이 나왔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 83,
+    "relevance": 70
+  },
+  "sentiment": "mixed",
+  "brief_ko": "37세 국대 포수, 미아 위기"
+}
