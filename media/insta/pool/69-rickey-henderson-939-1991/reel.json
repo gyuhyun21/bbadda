@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 69,
+    "series": "그날의 야구",
+    "ep": 50,
+    "facts": "센세 확인 2026-12-27(SABR·MLB.com·ESPN·CBS Sports, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 9.3,
+      "credit": "Matt Nokes",
+      "yt": "zJKCjBTzSSQ",
+      "say": "a1.mp3",
+      "text": "천구백구십일년 오월 일일, 오클랜드. 릭키 헨더슨은 통산 도루 구백삼십팔 개로 루 브록의 역대 기록과 같은 채 경기에 나섰어.",
+      "kick": "그날의 야구 #50",
+      "head": "938도루<br><b>기록 타이</b>",
+      "sub": "1991.5.1 오클랜드, 헨더슨 938도루로 브록과 타이",
+      "note": "출처: SABR·MLB.com·ESPN · 영상: Matt Nokes",
+      "fx": [
+        {
+          "at": 5.5,
+          "text": "938개",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 7.5,
+      "credit": "Andy A",
+      "yt": "IJAPPGumsiQ",
+      "say": "a2.mp3",
+      "text": "양키스전에서 헨더슨은 삼 루를 훔쳐 구백삼십구 번째 도루를 기록했어. 브록의 기록을 넘어선 순간이야.",
+      "kick": "939번째 도루",
+      "head": "3루를<br><b>훔쳤다</b>",
+      "sub": "양키스전 3루 도루, 통산 939번째로 브록 기록 경신",
+      "note": "출처: SABR·MLB.com·ESPN · 영상: Andy A",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "도루!",
+          "style": "sfx",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 6.8,
+      "credit": "MLB",
+      "yt": "lssLGZH9fQM",
+      "say": "a3.mp3",
+      "text": "경기 뒤 기념 행사에서 헨더슨은 브록이 도루의 상징이었지만, 이제는 자신이 역대 최고라고 말했어.",
+      "kick": "기념 행사",
+      "head": "이제는<br><b>내가 최고</b>",
+      "sub": "경기 뒤 기념 행사, 헨더슨의 연설",
+      "note": "출처: SABR·MLB.com·ESPN · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "역대 최고",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 5,
+      "credit": "MLB",
+      "yt": "bwQzsMXQ1HE",
+      "say": "a4.mp3",
+      "text": "헨더슨은 그 뒤로도 달려서 통산 천사백육 도루로 선수 생활을 마쳤어.",
+      "kick": "통산 1406도루",
+      "head": "1406도루<br><b>통산 1위</b>",
+      "sub": "헨더슨 통산 1406도루로 은퇴",
+      "note": "출처: SABR·MLB.com·ESPN · 영상: MLB",
+      "fx": [
+        {
+          "at": 2.0,
+          "text": "1406",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "3루를 훔쳐<br><b>역대 1위가 된 날</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
