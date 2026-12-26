@@ -1,0 +1,20 @@
+{
+  "id": "news-230c5360",
+  "issue": "2026-W53",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "source_name": "https://www.diarypoint.com/",
+  "url": "https://www.diarypoint.com/news/articleView.html?idxno=8685",
+  "title": "매진율 47.9% 찍은 프로야구…구 광주 기준 인구 대비 1위는 KIA, 총량은 삼성",
+  "published_at": "2026-12-26T02:06:00.000Z",
+  "collected_at": "2026-12-26T03:38:05.474Z",
+  "summary_ko": "올해 프로야구 매진율이 47.9%를 기록했다. 인구 대비로는 KIA, 총량으로는 삼성이 1위였다.",
+  "metrics": {},
+  "scores": {
+    "hot": 67,
+    "relevance": 80
+  },
+  "sentiment": "positive",
+  "brief_ko": "매진율 47.9%, KIA·삼성 1위"
+}
