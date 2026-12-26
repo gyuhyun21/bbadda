@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 68,
+    "series": "그날의 야구",
+    "ep": 49,
+    "facts": "센세 확인 2026-12-27(MLB.com·Baseball Hall of Fame, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 10.5,
+      "credit": "MLB",
+      "yt": "0athNQ_xSSo",
+      "say": "a1.mp3",
+      "text": "천구백구십일년 시월 이십칠일, 월드시리즈 칠 차전. 미네소타 잭 모리스와 애틀랜타 존 스몰츠가 메트로돔에서 끝없이 영 대 영으로 맞섰어.",
+      "kick": "그날의 야구 #49",
+      "head": "0:0 투수전<br><b>7차전</b>",
+      "sub": "1991.10.27 월드시리즈 7차전, 모리스 vs 스몰츠",
+      "note": "출처: MLB.com·Baseball Hall of Fame · 영상: MLB",
+      "fx": [
+        {
+          "at": 6.5,
+          "text": "0:0",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 6.5,
+      "credit": "MLB",
+      "yt": "_DGoVVHhVZ4",
+      "say": "a2.mp3",
+      "text": "팔 회 초 애틀랜타가 만루를 만들었지만, 시드 브림의 땅볼을 힉벡이 삼 이 삼 병살로 막았어.",
+      "kick": "8회 초 만루",
+      "head": "3-2-3<br><b>병살</b>",
+      "sub": "8회 초 만루, 브림의 땅볼을 힉벡이 3-2-3 병살로 처리",
+      "note": "출처: MLB.com·Baseball Hall of Fame · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "병살!",
+          "style": "sfx",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 7,
+      "credit": "MLB",
+      "yt": "prou_wx4DWQ",
+      "say": "a3.mp3",
+      "text": "구 회가 끝나고 감독이 교체를 말했지만 모리스는 마운드에 남았고, 십 회까지 점수를 주지 않았어.",
+      "kick": "10회 완봉",
+      "head": "교체 대신<br><b>마운드에 남았다</b>",
+      "sub": "구 회 뒤 교체 논의, 모리스는 10회까지 무실점",
+      "note": "출처: MLB.com·Baseball Hall of Fame · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.5,
+          "text": "10이닝",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 9,
+      "credit": "MLB",
+      "yt": "QYuWVArJbBM",
+      "say": "a4.mp3",
+      "text": "십 회 말 대타 진 라킨이 첫 공을 쳐 안타를 만들었고, 글래든이 홈을 밟았어. 일 대 영, 미네소타 우승이야.",
+      "kick": "1:0 우승",
+      "head": "대타 첫 공<br><b>끝내기</b>",
+      "sub": "10회 말 대타 라킨 첫 공 안타, 글래든 득점 1:0 우승",
+      "note": "출처: MLB.com·Baseball Hall of Fame · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.5,
+          "text": "1:0",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "10이닝을 던진<br><b>7차전의 완봉</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
