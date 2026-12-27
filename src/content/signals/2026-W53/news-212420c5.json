@@ -1,0 +1,23 @@
+{
+  "id": "news-212420c5",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "재경일보",
+  "url": "https://news.jkn.co.kr/post/1199741",
+  "title": "‘13홈런 활약’ 박승규…삼성 우승 주역 연봉 협상",
+  "published_at": "2026-12-27T01:31:39.000Z",
+  "collected_at": "2026-12-27T14:50:31.522Z",
+  "summary_ko": "13홈런을 친 삼성 우승 주역 박승규가 연봉 협상에 들어갔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 80
+  },
+  "sentiment": "positive",
+  "brief_ko": "13홈런 박승규, 연봉 협상"
+}

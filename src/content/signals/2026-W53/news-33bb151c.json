@@ -1,0 +1,23 @@
+{
+  "id": "news-33bb151c",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "kt",
+  "teams": [
+    "kt"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠서울",
+  "url": "https://www.sportsseoul.com/news/read/1658867",
+  "title": "FA 동기부여? KT 안현민 “부럽긴 한데…난 전역까지 500일 남았다” [SS시선집중]",
+  "published_at": "2026-12-26T21:37:13.000Z",
+  "collected_at": "2026-12-27T14:50:31.522Z",
+  "summary_ko": "KT 안현민은 FA 계약이 부럽지만 전역까지 500일이 남았다고 말했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 62,
+    "relevance": 80
+  },
+  "sentiment": "neutral",
+  "brief_ko": "안현민, 전역까지 500일"
+}

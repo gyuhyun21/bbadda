@@ -1,0 +1,26 @@
+{
+  "id": "news-41a3a236",
+  "issue": "2026-W53",
+  "module": "rivalry",
+  "team": "lg",
+  "teams": [
+    "lg",
+    "doosan"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "마이데일리",
+  "url": "https://mydaily.co.kr/page/view/2026122713513025705",
+  "title": "[오피셜] LG 구단 공식 발표! '50억 두산행' 박동원 보상선수로 27세 타자 택했다…\"내야 전 포지션+외야 수비 가능한 전천후 유틸리티\"",
+  "published_at": "2026-12-27T05:21:00.000Z",
+  "collected_at": "2026-12-27T14:50:31.522Z",
+  "summary_ko": "LG가 FA 박동원의 두산 이적 보상선수로 27세 박지훈을 지명했다고 공식 발표했다. 내야 전 포지션과 외야 수비가 가능한 유틸리티 자원이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 81,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "박동원 보상선수는 박지훈",
+  "hook_ko": "보상선수 둘 다 내야수,\nLG 속내는?"
+}
