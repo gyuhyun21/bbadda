@@ -1,0 +1,23 @@
+{
+  "id": "news-db0667fc",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "MHN스포츠",
+  "url": "https://mhnse.com/news/articleView.html?idxno=1754599",
+  "title": "‘7이닝 퍼펙트’ 화려했던 KBO 데뷔…LG와 결별한 MLB 110승 투수 카라스코, 대만행 임박",
+  "published_at": "2026-12-27T09:56:15.000Z",
+  "collected_at": "2026-12-27T14:50:31.522Z",
+  "summary_ko": "보도에 따르면 LG와 결별한 MLB 110승 투수 카라스코의 대만행이 임박했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "카라스코, 대만행 임박"
+}

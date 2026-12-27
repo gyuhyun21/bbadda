@@ -1,0 +1,20 @@
+{
+  "id": "news-d4884bdf",
+  "issue": "2026-W53",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "source_name": "세계일보",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhM0kwYzNjN2tlb183dVFlbUN5cjhXYU1BZVh5Mk9sN0hTNUxQSXkyXzd3NzJTRXE4cV9PTXUzNXVKVEVLbnVnbFJ1VjIxRkN6?oc=5",
+  "title": "KBO 외인시장 ‘구관이 명관’… 재계약률 55%",
+  "published_at": "2026-12-27T10:33:39.000Z",
+  "collected_at": "2026-12-27T14:50:31.522Z",
+  "summary_ko": "KBO 외국인 선수 시장에서 재계약률이 55%로 나타나 기존 선수를 다시 택한 구단이 많았다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 30
+  },
+  "sentiment": "neutral",
+  "brief_ko": "외인 재계약률 55%"
+}

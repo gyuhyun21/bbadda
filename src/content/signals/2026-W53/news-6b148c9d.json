@@ -1,0 +1,23 @@
+{
+  "id": "news-6b148c9d",
+  "issue": "2026-W53",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/27/202612270928773819O",
+  "title": "\"보여드리겠다\" 199일 첫 1군 완주, 백업청산 공언...호령존 없는 KIA 새 희망, 11년차 박정우의 시간이 오나요",
+  "published_at": "2026-12-27T01:40:00.000Z",
+  "collected_at": "2026-12-27T14:50:31.522Z",
+  "summary_ko": "11년 차 박정우가 199일 첫 1군 완주를 발판으로 백업에서 벗어나겠다고 다짐했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "11년차 박정우, 주전 도전"
+}
