@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 71,
+    "series": "그날의 야구",
+    "ep": 52,
+    "facts": "센세 확인 2026-12-28(SABR·MLB.com, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 9.5,
+      "credit": "MLB",
+      "yt": "fMBsI_Uow_Q",
+      "say": "a1.mp3",
+      "text": "천구백팔십팔년 구월 이십팔일, 샌디에이고. 다저스의 오렐 허샤이저는 사십구 이닝 연속 무실점으로 마운드에 올랐어.",
+      "kick": "그날의 야구 #52",
+      "head": "49이닝<br><b>연속 무실점</b>",
+      "sub": "1988.9.28 샌디에이고 원정, 허샤이저 49이닝 연속 무실점 등판",
+      "note": "출처: SABR·MLB.com · 영상: MLB",
+      "fx": [
+        {
+          "at": 5.5,
+          "text": "49이닝",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "Sports Odyssey",
+      "yt": "2HNusKVnBYE",
+      "say": "a2.mp3",
+      "text": "구 회까지 던져 드라이스데일의 기록 오십팔 이닝 삼분의 이와 같아졌고, 감독의 설득으로 십 회에도 올라갔어.",
+      "kick": "드라이스데일 타이",
+      "head": "9회까지<br><b>58⅔이닝</b>",
+      "sub": "9이닝 무실점으로 드라이스데일의 58⅔이닝과 같아져 10회 등판",
+      "note": "출처: SABR·MLB.com · 영상: Sports Odyssey",
+      "fx": [
+        {
+          "at": 4.5,
+          "text": "타이",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "B T Ventura",
+      "yt": "b34U_8WTeIg",
+      "say": "a3.mp3",
+      "text": "십 회 말 삼 루까지 주자를 보냈지만 우익수 뜬공으로 이닝을 끝내, 오십구 이닝째 무실점으로 기록을 넘어섰어.",
+      "kick": "10회 말",
+      "head": "59이닝째<br><b>신기록</b>",
+      "sub": "10회 말 우익수 뜬공으로 이닝 종료, 59이닝 연속 무실점",
+      "note": "출처: SABR·MLB.com · 영상: B T Ventura",
+      "fx": [
+        {
+          "at": 3.5,
+          "text": "59이닝",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 7.5,
+      "credit": "Sports Odyssey",
+      "yt": "2HNusKVnBYE",
+      "say": "a4.mp3",
+      "text": "다저스는 이 경기를 십육 회 끝에 일 대 이로 졌지만, 허샤이저의 기록은 지금도 깨지지 않았어.",
+      "kick": "16회 1:2 패",
+      "head": "졌어도<br><b>안 깨진 기록</b>",
+      "sub": "경기는 16회 1:2 패, 59이닝 기록은 현재까지 유지",
+      "note": "출처: SABR·MLB.com · 영상: Sports Odyssey",
+      "fx": [
+        {
+          "at": 3.5,
+          "text": "59",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "59이닝 동안<br><b>점수를 안 줬다</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}

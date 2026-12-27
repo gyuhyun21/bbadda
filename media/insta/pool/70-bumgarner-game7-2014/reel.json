@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 70,
+    "series": "그날의 야구",
+    "ep": 51,
+    "facts": "센세 확인 2026-12-28(MLB.com·SABR, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 10.5,
+      "credit": "Drake Lee",
+      "yt": "BaGdFdltIRI",
+      "say": "a1.mp3",
+      "text": "이천십사년 시월 이십구일, 월드시리즈 칠 차전. 샌프란시스코가 삼 대 이로 앞선 오 회 말, 이틀 전 완봉승을 거둔 선발 매디슨 범가너가 구원으로 올라왔어.",
+      "kick": "그날의 야구 #51",
+      "head": "이틀 전 완봉<br><b>구원 등판</b>",
+      "sub": "2014.10.29 WS 7차전, 3:2로 앞선 5회 말 범가너 구원 등판",
+      "note": "출처: MLB.com·SABR · 영상: Drake Lee",
+      "fx": [
+        {
+          "at": 6.5,
+          "text": "이틀 휴식",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 7,
+      "credit": "MLB",
+      "yt": "vPw-Om2Xf5I",
+      "say": "a2.mp3",
+      "text": "범가너는 다섯 이닝을 무실점으로 막았고, 마지막 열여섯 타자 중 열다섯 명을 잡아냈어.",
+      "kick": "5이닝 무실점",
+      "head": "16타자 중<br><b>15명 잡았다</b>",
+      "sub": "범가너 5이닝 무실점, 마지막 16타자 중 15명 아웃",
+      "note": "출처: MLB.com·SABR · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "무실점",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 6.5,
+      "credit": "MLB",
+      "yt": "wGPf-1MCua8",
+      "say": "a3.mp3",
+      "text": "구 회 투 아웃, 마지막 타자 살바도르 페레스의 파울 플라이를 샌도발이 잡아 경기가 끝났어.",
+      "kick": "9회 2아웃",
+      "head": "마지막 타자<br><b>파울 플라이</b>",
+      "sub": "9회 2아웃, 페레스의 파울 플라이를 샌도발이 잡아 경기 종료",
+      "note": "출처: MLB.com·SABR · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "끝!",
+          "style": "sfx",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "MLB",
+      "yt": "vPw-Om2Xf5I",
+      "say": "a4.mp3",
+      "text": "삼 대 이, 샌프란시스코가 오 년 사이 세 번째 우승을 했고 범가너는 월드시리즈 최우수선수가 됐어.",
+      "kick": "3:2 우승",
+      "head": "5년 새<br><b>세 번째 우승</b>",
+      "sub": "샌프란시스코 3:2 우승, 범가너 월드시리즈 MVP",
+      "note": "출처: MLB.com·SABR · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.5,
+          "text": "MVP",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "선발이 구원으로<br><b>잡은 우승</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
