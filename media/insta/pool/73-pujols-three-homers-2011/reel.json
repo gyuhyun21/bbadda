@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 73,
+    "series": "그날의 야구",
+    "ep": 54,
+    "facts": "센세 확인 2026-12-29(CBS News·ESPN, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 9,
+      "credit": "MLB",
+      "yt": "GKe3Nysygsk",
+      "say": "a1.mp3",
+      "text": "이천십일년 시월 이십이일, 텍사스에서 열린 월드시리즈 삼 차전. 세인트루이스의 앨버트 푸홀스는 첫 타석을 땅볼로 시작했어.",
+      "kick": "그날의 야구 #54",
+      "head": "첫 타석<br><b>땅볼</b>",
+      "sub": "2011.10.22 WS 3차전, 푸홀스 첫 타석은 땅볼",
+      "note": "출처: CBS News·ESPN · 영상: MLB",
+      "fx": [
+        {
+          "at": 5.5,
+          "text": "3차전",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 7,
+      "credit": "MLB",
+      "yt": "x4ptxMSM8Pc",
+      "say": "a2.mp3",
+      "text": "육 회에는 알렉시 오건도의 공을 쳐 쓰리런, 칠 회에는 마이클 곤살레스에게서 투런 홈런을 쳤어.",
+      "kick": "6회·7회",
+      "head": "쓰리런에<br><b>투런</b>",
+      "sub": "6회 오건도 상대 3점 홈런, 7회 곤살레스 상대 2점 홈런",
+      "note": "출처: CBS News·ESPN · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "쾅!",
+          "style": "sfx",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 7,
+      "credit": "MLB",
+      "yt": "GKe3Nysygsk",
+      "say": "a3.mp3",
+      "text": "구 회 투 아웃에는 대런 올리버에게서 솔로 홈런까지 쳐 이 경기 세 번째 홈런을 만들었어.",
+      "kick": "9회 2아웃",
+      "head": "세 번째<br><b>홈런</b>",
+      "sub": "9회 2아웃 올리버 상대 솔로 홈런, 한 경기 3홈런",
+      "note": "출처: CBS News·ESPN · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "3홈런",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 11,
+      "credit": "MLB",
+      "yt": "x4ptxMSM8Pc",
+      "say": "a4.mp3",
+      "text": "월드시리즈 한 경기 홈런 세 개는 베이브 루스와 레지 잭슨 이후 처음이야. 푸홀스는 오 안타 육 타점 십사 루타로 세인트루이스가 십육 대 칠로 이겼어.",
+      "kick": "16:7 승리",
+      "head": "5안타 6타점<br><b>14루타</b>",
+      "sub": "푸홀스 5안타 6타점 14루타, 세인트루이스 16:7 승",
+      "note": "출처: CBS News·ESPN · 영상: MLB",
+      "fx": [
+        {
+          "at": 5.0,
+          "text": "14루타",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "루스·잭슨 다음<br><b>세 번째 3홈런</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
