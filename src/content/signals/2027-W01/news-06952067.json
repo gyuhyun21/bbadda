@@ -1,0 +1,23 @@
+{
+  "id": "news-06952067",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/28/202612280831772998O",
+  "title": "박민 보상선수 이적, KIA 3위 밑거름 내야수비 백업층 균열인가...김규성 정현창 비중 커졌다",
+  "published_at": "2026-12-28T01:10:00.000Z",
+  "collected_at": "2026-12-28T14:49:53.511Z",
+  "summary_ko": "박민이 보상선수로 LG에 가면서 KIA 내야 수비 백업에서 김규성·정현창의 비중이 커졌다.",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "박민 떠난 내야, 김규성·정현창"
+}

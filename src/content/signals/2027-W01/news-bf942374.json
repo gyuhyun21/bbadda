@@ -1,0 +1,23 @@
+{
+  "id": "news-bf942374",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠월드",
+  "url": "https://www.sportsworldi.com/newsView/20261228510596",
+  "title": "[SW포커스] 내·외야 겸업 가능… 한화 시너지의 열쇠 ‘수비수 강백호’",
+  "published_at": "2026-12-28T06:09:30.000Z",
+  "collected_at": "2026-12-28T14:49:53.511Z",
+  "summary_ko": "내·외야를 모두 볼 수 있는 강백호의 수비 활용이 한화 시너지의 열쇠로 꼽혔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "강백호, 내·외야 겸업이 열쇠"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "news-45b8cdd8",
+  "issue": "2027-W01",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "source_name": "세계일보",
+  "url": "https://www.segye.com/newsView/20261228513754?OutUrl=google",
+  "title": "야구, 관중 1200만·몸값 300억 대세… K리그는 ‘찬바람’ [2026 한국 스포츠 결산]",
+  "published_at": "2026-12-28T11:17:26.000Z",
+  "collected_at": "2026-12-28T14:49:53.511Z",
+  "summary_ko": "2026 한국 스포츠 결산에서 프로야구는 관중 1200만 명, 몸값 300억 원 시대를 열었다는 평가를 받았다.",
+  "metrics": {},
+  "scores": {
+    "hot": 75,
+    "relevance": 30
+  },
+  "sentiment": "neutral",
+  "brief_ko": "관중 1200만, 야구가 웃은 한 해"
+}

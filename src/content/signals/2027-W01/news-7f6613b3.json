@@ -1,0 +1,23 @@
+{
+  "id": "news-7f6613b3",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "톱스타뉴스",
+  "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311787",
+  "title": "NC, 김강민 외야 코디네이터 전면 배치…27인 코치진 완성",
+  "published_at": "2026-12-28T03:29:31.000Z",
+  "collected_at": "2026-12-28T14:49:53.511Z",
+  "summary_ko": "NC가 2027시즌 코치진 27명 구성을 마쳤다. 김강민이 외야 코디네이터를 맡는다.",
+  "metrics": {},
+  "scores": {
+    "hot": 64,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "김강민, 외야 코디네이터로"
+}

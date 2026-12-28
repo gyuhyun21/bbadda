@@ -1,0 +1,23 @@
+{
+  "id": "news-114078d6",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "위키트리",
+  "url": "https://www.wikitree.co.kr/articles/1186838",
+  "title": "두산 출신 콜 어빈, 송성문 뛰는 샌디에이고와 마이너리그 계약…한솥밥 먹는다",
+  "published_at": "2026-12-27T23:30:00.000Z",
+  "collected_at": "2026-12-28T14:49:53.511Z",
+  "summary_ko": "두산에서 뛰었던 콜 어빈이 샌디에이고와 마이너리그 계약을 맺어 송성문과 한 팀이 됐다.",
+  "metrics": {},
+  "scores": {
+    "hot": 63,
+    "relevance": 80
+  },
+  "sentiment": "neutral",
+  "brief_ko": "콜 어빈, 송성문과 한솥밥"
+}

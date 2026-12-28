@@ -1,0 +1,23 @@
+{
+  "id": "news-aa752ed3",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "매일신문",
+  "url": "https://www.imaeil.com/page/view/2026122814203193028",
+  "title": "삼성 라이온즈의 숨은 과제 두 가지, 포수와 외야수",
+  "published_at": "2026-12-28T05:20:40.000Z",
+  "collected_at": "2026-12-28T14:49:53.511Z",
+  "summary_ko": "매일신문이 삼성의 숨은 과제로 포수와 외야수 자리를 꼽았다.",
+  "metrics": {},
+  "scores": {
+    "hot": 73,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "숨은 과제는 포수·외야수"
+}
