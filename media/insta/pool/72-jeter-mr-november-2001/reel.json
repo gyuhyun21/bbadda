@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 72,
+    "series": "그날의 야구",
+    "ep": 53,
+    "facts": "센세 확인 2026-12-29(SABR·MLB.com, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 9.5,
+      "credit": "MLB",
+      "yt": "86jDXpGtUoo",
+      "say": "a1.mp3",
+      "text": "이천일년 시월 삼십일일 밤, 양키스타디움. 월드시리즈 사 차전이 삼 대 삼으로 연장 십 회까지 가면서 시계가 열두 시를 넘겼어.",
+      "kick": "그날의 야구 #53",
+      "head": "자정을 넘긴<br><b>4차전</b>",
+      "sub": "2001.10.31 WS 4차전, 3:3 연장 10회 시계가 자정을 넘김",
+      "note": "출처: SABR·MLB.com·Retrosheet · 영상: MLB",
+      "fx": [
+        {
+          "at": 5.5,
+          "text": "12:00",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 7.5,
+      "credit": "4K Archivist",
+      "yt": "VMNNFiSCEPQ",
+      "say": "a2.mp3",
+      "text": "마운드엔 한국인 마무리 김병현. 구 회 투 아웃에 티노 마르티네스에게 동점 투런을 맞았지만 십 회에도 올라왔어.",
+      "kick": "한국인 마무리",
+      "head": "김병현<br><b>10회에도 등판</b>",
+      "sub": "9회 2아웃 마르티네스 동점 투런, 김병현은 10회에도 등판",
+      "note": "출처: SABR·MLB.com·Retrosheet · 영상: 4K Archivist",
+      "fx": [
+        {
+          "at": 3.5,
+          "text": "김병현",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 9,
+      "credit": "MLB",
+      "yt": "V6jWXg6orGQ",
+      "say": "a3.mp3",
+      "text": "십 회 말 타석에 선 데릭 지터는 이 시리즈 앞 세 경기에서 열한 타수 일 안타였어. 그런데 김병현의 공을 받아쳐 오른쪽 담장을 넘겼어.",
+      "kick": "10회 말",
+      "head": "11타수 1안타<br><b>지터의 한 방</b>",
+      "sub": "4차전 앞 세 경기 11타수 1안타였던 지터, 10회 말 우측 담장 넘기는 홈런",
+      "note": "출처: SABR·MLB.com·Retrosheet · 영상: MLB",
+      "fx": [
+        {
+          "at": 6.0,
+          "text": "쾅!",
+          "style": "sfx",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 9,
+      "credit": "MLB",
+      "yt": "V6jWXg6orGQ",
+      "say": "a4.mp3",
+      "text": "솔로 홈런으로 양키스가 사 대 삼으로 이겨 시리즈를 이 승 이 패로 맞췄고, 지터에겐 미스터 노벰버라는 별명이 붙었어.",
+      "kick": "4:3 승리",
+      "head": "미스터<br><b>노벰버</b>",
+      "sub": "양키스 4:3 승, 시리즈 2승 2패, 지터 「미스터 노벰버」",
+      "note": "출처: SABR·MLB.com·Retrosheet · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "2:2",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "자정이 지난 뒤<br><b>생긴 별명</b>",
+    "cta": "야구 팬 친구한테 보내 줘",
+    "say": "a5.mp3",
+    "text": "야구 팬 친구한테 보내 줘."
+  }
+}
