@@ -1,0 +1,23 @@
+{
+  "id": "news-cea62981",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://isplus.com/article/view/isp202612280091",
+  "title": "세 번 연속 투수 뽑았던 LG, 이번엔 연이어 멀티플레이어를 택한 이유",
+  "published_at": "2026-12-28T07:52:00.000Z",
+  "collected_at": "2026-12-28T14:49:53.511Z",
+  "summary_ko": "LG가 FA 보상선수로 박민에 이어 박지훈까지 멀티플레이어를 연이어 골랐다. 앞선 세 번은 모두 투수를 뽑았다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "보상선수 연속 멀티 내야수"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-b6aeb5c0",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "노컷뉴스",
+  "url": "https://m.nocutnews.co.kr/news/amp/6627913",
+  "title": "'ML 7시즌+최고 153km' NC, 우완 우드포드와 12억 원 계약",
+  "published_at": "2026-12-28T05:28:00.000Z",
+  "collected_at": "2026-12-28T14:49:53.511Z",
+  "summary_ko": "NC가 메이저리그 7시즌 130경기를 뛴 최고 153km 오른손 투수 우드포드와 총액 12억 원에 계약했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "ML 7시즌 우드포드, 12억에 NC행"
+}

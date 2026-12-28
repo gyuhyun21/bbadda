@@ -1,0 +1,94 @@
+{
+  "runs": [
+    {
+      "week": "2027-W01",
+      "collected_at": "2026-12-28T14:49:53.511Z",
+      "sources": {
+        "news_rss": {
+          "total": 352,
+          "feeds": 18
+        },
+        "youtube": {
+          "total": 92,
+          "units": 1020,
+          "searches": 10,
+          "filtered_by_title": 11
+        },
+        "kakao": {
+          "total": 407,
+          "requests": 20,
+          "filtered_ads": 13
+        },
+        "instagram": {
+          "total": 72
+        },
+        "vertex": {
+          "total": 339,
+          "requests": 50,
+          "dropped_undated": 3,
+          "dropped_suspect_date": 69
+        }
+      },
+      "failures": [
+        {
+          "source": "news_rss",
+          "error": {
+            "feed": "gnews-team-doosan",
+            "error": "HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+          }
+        },
+        {
+          "source": "news_rss",
+          "error": {
+            "feed": "gnews-team-kiwoom",
+            "error": "HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+          }
+        },
+        {
+          "source": "news_rss",
+          "error": {
+            "feed": "gnews-league-프로야구 관중",
+            "error": "HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+          }
+        }
+      ],
+      "skipped": [],
+      "out_of_window": 351,
+      "dropped_no_team": 246,
+      "team_inferred": 132,
+      "dedupe": {
+        "dropped_existing": 6,
+        "merged_in_batch": 144
+      },
+      "dropped_cap": 182,
+      "new_signals": {
+        "total": 333,
+        "by_module": {
+          "fans": 225,
+          "rivalry": 13,
+          "team": 80,
+          "league": 15
+        },
+        "by_team": {
+          "nc": 36,
+          "lg": 47,
+          "ssg": 26,
+          "samsung": 37,
+          "hanwha": 32,
+          "doosan": 29,
+          "lotte": 25,
+          "kia": 35,
+          "kiwoom": 25,
+          "kt": 26,
+          "-": 15
+        },
+        "by_source": {
+          "community": 158,
+          "news": 104,
+          "youtube": 69,
+          "instagram": 2
+        }
+      }
+    }
+  ]
+}

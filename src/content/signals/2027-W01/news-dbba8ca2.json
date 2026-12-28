@@ -1,0 +1,33 @@
+{
+  "id": "news-dbba8ca2",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/28/202612280852777713O",
+  "title": "한화 스프링캠프 명단 이미 나왔다…선발 로테이션 네 자리는 굳건, 5선발 주인공 누가 되나",
+  "published_at": "2026-12-28T01:40:00.000Z",
+  "collected_at": "2026-12-28T14:49:53.511Z",
+  "summary_ko": "한화 스프링캠프 명단이 이미 나왔다. 선발 네 자리는 굳건하고 5선발 주인공에 관심이 쏠린다.",
+  "metrics": {},
+  "scores": {
+    "hot": 79,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oOWtEVS1aQTFYX3hlZE9SUHNLQlk5UWlXcldMQjllVzJKTWVPV05seS1sejZjMFd3UjVhTmpjSFV2LUw4NEVoS2hlckpnRk4xWFdNSA?oc=5"
+    },
+    {
+      "source_name": "미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SdzkzaEFBVUNLOHIwdm9NTWtnS1F3Q2dLekxUQmtDX3FGaTlXWlViVmdkYUVqY3o1YUVVU0tWOGRONUJCOHhTa2gydWNUMk5NY1hPcXdZM1M0Ul9zSVlnOVNB?oc=5"
+    }
+  ],
+  "brief_ko": "캠프 명단 확정, 5선발은 누구"
+}

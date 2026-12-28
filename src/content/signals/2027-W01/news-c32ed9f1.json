@@ -1,0 +1,29 @@
+{
+  "id": "news-c32ed9f1",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "조선일보",
+  "url": "https://www.chosun.com/sports/baseball/2026/12/28/GI3WIMBUGU2DEMLEMMYWKNTBMQ/",
+  "title": "ERA 4.96 용병, 재계약도 모자라 연봉 인상까지? → 롯데, 외국인도 키워보자! 과감한 '육성 도박' 승부수",
+  "published_at": "2026-12-27T16:14:00.000Z",
+  "collected_at": "2026-12-28T14:49:53.511Z",
+  "summary_ko": "롯데가 평균자책점 4.96의 외국인 투수와 재계약하며 연봉까지 올렸다. 외국인도 키워 보겠다는 승부수다.",
+  "metrics": {},
+  "scores": {
+    "hot": 76,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1neXRvNVVvUDBPdUh0X0RVcG9wc0lXQnN1R1dCb1VUWVdYeE1DcGhsNEdudm9sUWZBX0Z5Q2VmclBYN2RZODB1NmprbUFGb1hjNkZRZHhhZDFfUW56YTZmWENUejNDU3dTX0lpRA?oc=5"
+    }
+  ],
+  "brief_ko": "ERA 4.96 외인, 연봉 올려 재계약"
+}

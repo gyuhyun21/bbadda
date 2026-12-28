@@ -1,0 +1,23 @@
+{
+  "id": "news-3cc1cdb7",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "마이데일리",
+  "url": "https://mydaily.co.kr/page/view/2026122812122729309",
+  "title": "'이상 없을까' 박지훈 떠난 두산 내야진 백업 신인 김지우 포함 오명진·이우찬·신인 김지우 등 대기 중",
+  "published_at": "2026-12-28T03:13:12.000Z",
+  "collected_at": "2026-12-28T14:49:53.511Z",
+  "summary_ko": "박지훈이 떠난 두산 내야 백업 자리를 오명진·이우찬과 신인 김지우 등이 노린다.",
+  "metrics": {},
+  "scores": {
+    "hot": 80,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "박지훈 빈자리, 백업 경쟁"
+}

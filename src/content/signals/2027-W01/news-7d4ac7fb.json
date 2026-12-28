@@ -1,0 +1,25 @@
+{
+  "id": "news-7d4ac7fb",
+  "issue": "2027-W01",
+  "module": "rivalry",
+  "team": "kia",
+  "teams": [
+    "kia",
+    "lg"
+  ],
+  "source_type": "news",
+  "announcement": true,
+  "source_name": "스포탈코리아",
+  "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553817225",
+  "title": "[오피셜] 'KBO 통산 77승' KIA·LG 출신 소사, 아직도 현역이다! 41세에 폰세 전격 입단…\"투수진에 확실한 힘 보태줄 것\"",
+  "published_at": "2026-12-27T16:25:00.000Z",
+  "collected_at": "2026-12-28T14:49:53.511Z",
+  "summary_ko": "KIA·LG에서 KBO 통산 77승을 거둔 소사가 41세에 폰세 구단에 입단해 현역을 이어 간다.",
+  "metrics": {},
+  "scores": {
+    "hot": 60,
+    "relevance": 80
+  },
+  "sentiment": "neutral",
+  "brief_ko": "41세 소사, 아직 현역"
+}

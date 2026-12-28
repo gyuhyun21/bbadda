@@ -1,0 +1,23 @@
+{
+  "id": "news-9d44d01c",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "전남일보|진일보",
+  "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000099417",
+  "title": "네일·올러·시라카와에 양현종까지…KIA 국내 5선발 경쟁 본격화",
+  "published_at": "2026-12-28T01:42:07.000Z",
+  "collected_at": "2026-12-28T14:49:53.511Z",
+  "summary_ko": "네일·올러·시라카와에 양현종까지 거론되는 가운데 KIA 국내 5선발 경쟁이 본격화됐다.",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "국내 5선발 경쟁 시작"
+}
