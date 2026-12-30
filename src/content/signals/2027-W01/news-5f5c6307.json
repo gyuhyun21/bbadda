@@ -1,0 +1,24 @@
+{
+  "id": "news-5f5c6307",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "세계일보",
+  "url": "https://www.segye.com/newsView/20261230517127",
+  "title": "부산 북항에 1조6000억원 초대형 돔구장 짓겠다더니…사직야구장 299억 ‘딜레마’",
+  "published_at": "2026-12-30T09:59:45.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "부산 북항 돔구장 구상이 나온 가운데 사직야구장에 들일 299억 원을 두고 고민이 커졌다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "북항 돔 구상 속 사직 299억 고민"
+}

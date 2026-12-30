@@ -1,0 +1,24 @@
+{
+  "id": "news-2d23c222",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "kiwoom",
+  "teams": [
+    "kiwoom"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "노컷뉴스",
+  "url": "https://www.nocutnews.co.kr/news/6629156",
+  "title": "'정철원 투수상' 만든 정철원, 모교 안산공고에 매년 이어갈 따뜻한 선행",
+  "published_at": "2026-12-30T06:16:08.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "키움 정철원이 모교 안산공고 야구부에 용품을 기증하고 '정철원 투수상'을 만들었다. 선행은 매년 이어 간다.",
+  "metrics": {},
+  "scores": {
+    "hot": 65,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "정철원, 모교에 투수상 만들어"
+}

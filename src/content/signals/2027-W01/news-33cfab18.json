@@ -1,0 +1,20 @@
+{
+  "id": "news-33cfab18",
+  "issue": "2027-W01",
+  "module": "league",
+  "teams": [],
+  "source_type": "news",
+  "source_name": "서울신문",
+  "url": "https://www.seoul.co.kr/news/sport/baseball/2026/12/30/20261230035002",
+  "title": "KBO 위상 이 정도였나… 외국인 역대급 판이 열린다",
+  "published_at": "2026-12-29T15:36:59.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "이번 겨울 수준급 외국인 선수가 대거 KBO로 오면서 역대급 외인 판이 열린다는 평가가 나왔다.",
+  "metrics": {},
+  "scores": {
+    "hot": 60,
+    "relevance": 30
+  },
+  "sentiment": "neutral",
+  "brief_ko": "역대급 외국인 선수 판 열린다"
+}

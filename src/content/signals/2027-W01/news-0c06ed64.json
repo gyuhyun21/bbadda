@@ -1,0 +1,29 @@
+{
+  "id": "news-0c06ed64",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "lg",
+  "teams": [
+    "lg"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/30/202612300139777542O",
+  "title": "트레이드 카드 수집이냐고…차명석 단장이 답하다. LG의 선택, 왜 ‘유틸리티 또 유틸리티’일까",
+  "published_at": "2026-12-29T20:41:00.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "차명석 LG 단장이 보상선수로 유틸리티 내야수를 연이어 고른 이유를 직접 설명했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 69,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2JhZkoxYUhhQzBLWEc1S1FTZHR3d3F4dVRULVJ1V1cxRkJERkpUWVJ0TnVKSUtPMXZuZXg3VWtrYXFmNnBFeVZoOEczdjlVY0hPdG9mQ0JXOW42VnUzTFRiSnhkb3RXUExjMEtXeW9fM29HRllSMlF5VmRHMTdQUHhSaw?oc=5"
+    }
+  ],
+  "brief_ko": "차명석 단장, 유틸리티 고른 이유"
+}

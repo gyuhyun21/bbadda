@@ -1,0 +1,23 @@
+{
+  "id": "news-a42d7ae9",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027503",
+  "title": "박진만 감독 애타게 기다렸다, 이 선수 세 명을…\"필승조 역할 가능\" 삼성 불펜 더 세지나",
+  "published_at": "2026-12-29T16:11:00.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "박진만 감독이 기다려 온 투수 세 명이 필승조 역할을 맡을 수 있다는 평가가 나왔다. 삼성 불펜이 더 두꺼워질 전망이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 68,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "돌아올 투수 셋, 불펜 더 세진다"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "news-df1e0187",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "news",
+  "source_name": "경남신문",
+  "url": "https://m.knnews.co.kr/mView.php?idxno=1558763",
+  "title": "NC, 외부 FA ‘빈손’… 집토끼 단속 집중",
+  "published_at": "2026-12-30T09:27:27.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "NC는 이번 겨울 외부 FA를 데려오지 않고 내부 선수 붙잡기에 집중했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "외부 FA 없이 집토끼 단속"
+}

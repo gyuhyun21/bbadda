@@ -1,0 +1,23 @@
+{
+  "id": "news-e9905c5a",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "kia",
+  "teams": [
+    "kia"
+  ],
+  "source_type": "news",
+  "source_name": "아주경제",
+  "url": "https://www.ajunews.com/view/20261230073101600",
+  "title": "KIA 타이거즈 김대유, 은퇴 선언…\"팬 여러분 덕분에 여기까지 왔다\"",
+  "published_at": "2026-12-29T22:36:14.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "KIA 투수 김대유가 은퇴를 선언했다. \"팬 여러분 덕분에 여기까지 왔다\"며 17년 선수 생활을 마무리했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 62,
+    "relevance": 50
+  },
+  "sentiment": "neutral",
+  "brief_ko": "김대유, 17년 선수 생활 마침표"
+}

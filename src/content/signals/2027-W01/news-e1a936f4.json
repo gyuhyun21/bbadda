@@ -1,0 +1,33 @@
+{
+  "id": "news-e1a936f4",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "samsung",
+  "teams": [
+    "samsung"
+  ],
+  "source_type": "news",
+  "source_name": "뉴스1",
+  "url": "https://www.news1.kr/sports/baseball/6403126",
+  "title": "삼성 김영웅, 모교 물금고에 4천만원 상당 야구용품 기부",
+  "published_at": "2026-12-30T05:09:17.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "삼성 김영웅이 모교 물금고에 4천만 원 상당의 야구용품을 기부했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 96,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMZ3Y0RmozODZjaURyeWFUYjNmSVBMOW8ydGVORlc0WW5COThoXzd3cHVzUjI3dVoySE84V2RYazdhZm9GczYtX3Zvaks2X1UzNWh1ODh6RFNuNVAzaUJzWnZvUWhiSlhNVm8wcnlyZXAyN2FySkE?oc=5"
+    },
+    {
+      "source_name": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fcHpIbVZ2ckYxVzJXc2FYUlRqWmozMTdIZy1QM2RuZERncHFXWkpZZFE0SGNaX3BuSFQtQXVISmFFZ0FURUllM2dFOGFkbUpTbnphcEtIT3E1VmZKdnNncC1RUG1kT2tNd0HSAW9BVV95cUxOQkNQRGl3bWZWaUJzQ2xOU0VYZHJEUnExVFlTd2ZpZzk5Qk10cWtyM3JibFFDUXFSQVlNLWotOEtiZ20zR2NwdFVhOWNrTzJ2OWJ0X0hBa3h5UU9nVUZ0NkJ6MWpIYkdZSk4tcHVpREk?oc=5"
+    }
+  ],
+  "brief_ko": "김영웅, 모교에 4천만원 기부"
+}

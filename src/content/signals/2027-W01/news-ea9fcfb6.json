@@ -1,0 +1,29 @@
+{
+  "id": "news-ea9fcfb6",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "ssg",
+  "teams": [
+    "ssg"
+  ],
+  "source_type": "news",
+  "source_name": "SPOTV NEWS",
+  "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027555",
+  "title": "'누적 기부액 30억' 추신수 SSG 구단주 보좌역 부부, 한부모 가정 위해 소매 걷었다 '5000만원 기부'",
+  "published_at": "2026-12-30T02:00:00.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "추신수 SSG 구단주 보좌역 부부가 한부모 가정을 위해 5천만 원을 기부했다. 누적 기부액은 30억 원이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "인천투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wbVdrdGtQUUFHVzhDOHF1dU8xTGI1TU5GUW5JazN1S2l1cFFSZjNaOV9xVzdnSE0zeVNWal9udXJQeS0wVU9JbXIyT0dETWw5Y1NNNkFPcHVNcHhJa2NSdWRTd3RfY29UWUxPOWk3WnI?oc=5"
+    }
+  ],
+  "brief_ko": "추신수 부부, 한부모가정에 5천만원"
+}
