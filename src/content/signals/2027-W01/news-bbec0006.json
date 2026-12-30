@@ -1,0 +1,23 @@
+{
+  "id": "news-bbec0006",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "lotte",
+  "teams": [
+    "lotte"
+  ],
+  "source_type": "news",
+  "source_name": "스포츠경향",
+  "url": "https://sports.khan.co.kr/article/202612300730003",
+  "title": "[스경X인터뷰]20홈런 성공-APBC 경험 더한 롯데 한동희 “내년에는 건강한 한 시즌…홈런보다는 타점”",
+  "published_at": "2026-12-29T22:30:00.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "롯데 한동희가 내년 목표로 건강한 한 시즌을 꼽았다. 홈런보다 타점에 무게를 두겠다고 했다.",
+  "metrics": {},
+  "scores": {
+    "hot": 62,
+    "relevance": 70
+  },
+  "sentiment": "positive",
+  "brief_ko": "한동희, 내년엔 홈런보다 타점"
+}

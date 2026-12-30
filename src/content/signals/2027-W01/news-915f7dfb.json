@@ -1,0 +1,23 @@
+{
+  "id": "news-915f7dfb",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "source_type": "news",
+  "source_name": "네이트",
+  "url": "https://m.news.nate.com/view/20261230n08026",
+  "title": "'FA 폭풍 영입' 두산, 외인 소식만 한 달째 감감무소식?…연말 연휴에 밀린 마지막 도장",
+  "published_at": "2026-12-30T00:52:00.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "FA를 잇달아 영입한 두산이 외국인 선수 계약 소식은 한 달째 내지 않고 있다.",
+  "metrics": {},
+  "scores": {
+    "hot": 79,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "외인 소식만 한 달째 감감"
+}

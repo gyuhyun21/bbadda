@@ -1,0 +1,23 @@
+{
+  "id": "news-2d7f9a76",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "충청투데이",
+  "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2243068",
+  "title": "한화, 2027시즌 마운드 재건 과제…정우주·김서현 부활 절실",
+  "published_at": "2026-12-30T09:30:00.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "한화의 2027시즌 과제로 마운드 재건이 꼽혔다. 정우주·김서현의 반등이 필요하다는 분석이다.",
+  "metrics": {},
+  "scores": {
+    "hot": 66,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "마운드 재건, 정우주·김서현 열쇠"
+}

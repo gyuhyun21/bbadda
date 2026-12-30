@@ -1,0 +1,30 @@
+{
+  "id": "news-cbe12b75",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "doosan",
+  "teams": [
+    "doosan"
+  ],
+  "team_inferred": true,
+  "source_type": "news",
+  "source_name": "일간스포츠",
+  "url": "https://isplus.com/article/view/isp202612300029",
+  "title": "군인들 밥값 몰래 냈다…‘국민타자’ 이승엽 미담 뒤늦게 화제",
+  "published_at": "2026-12-30T00:32:00.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "이승엽 전 두산 감독이 식당에서 군인 3명의 밥값을 몰래 내고 떠난 일이 뒤늦게 알려졌다.",
+  "metrics": {},
+  "scores": {
+    "hot": 71,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtNHlCT3dBZEZ5MGxERllDNUtNdGtIWlhpWTJOZkVHLXJxTG9CR2VhNmNmVWhXT1NaT09uU1h1bkJ3YkhlU0pFMlgwZ2p0QV85bWpvdThvbXE2UQ?oc=5"
+    }
+  ],
+  "brief_ko": "이승엽, 군인 밥값 몰래 계산"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "instagram-a10af53f",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "nc",
+  "teams": [
+    "nc"
+  ],
+  "source_type": "instagram",
+  "official": true,
+  "source_name": "Instagram @ncdinos2011",
+  "url": "https://www.instagram.com/p/DhjznhnzQSB/",
+  "title": "NC 다이노스 공식 인스타그램: NC 다이노스가 29일(화) 박건우 선수와 4년 총액 60억 원에 비FA 다년계약을 체결했습니다.",
+  "published_at": "2026-12-30T04:35:12+0000",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "NC가 29일 박건우와 4년 총액 60억 원에 비FA 다년계약을 맺었다고 공식 발표했다.",
+  "metrics": {
+    "likes": 28306,
+    "comments": 764
+  },
+  "scores": {
+    "hot": 96,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "also_in": [
+    {
+      "source_name": "news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTVWczBWX2RwUnZVTG9jemFFeGVQVzFGR0xXcTJyOEhURkkwMXdpempTRW5CcU94T0loMWQzbUU1c3NjaU1Nb1k5RE9Rc0RkQ2dKUG5UVVdZdFV3ZHl0QlNkcVBRd0RQMWV0aU9iNW4zNlV1ZGlWNDF0MmRMV2h3NVZDZUVQelFTWUlFZ24zYw?oc=5"
+    },
+    {
+      "source_name": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LeFM0SEpHRFB6UlpWSHJUbDlZcDRjYndkajVpRXB2NjZTSjlZM0J5RWVlbHF1ak1JU0VfMjM3eXFTaEU1aFIwSVpWMWZ3X2YtRWI3ZDMxQ3FBa050MHE0Ti0zS0FlOWp5TkVDU2dGb1lLbHVa0gFmQVVfeXFMTmNnNjNwUFJlaGdhUkFvcFNIRDlMekFkQUZVMXNOXzRrZHowVHU2dVgySkRhVl9xdHp1dmRDXzcxblJXZGgyRFJTZzlwbWZYQXN4UjZSVjJTR2F1cm4zZ29acEQ2ZU93?oc=5"
+    },
+    {
+      "source_name": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JdFpYTkJPOHdBOVd1Xzd3RW41VExSUFlvQng2RFJ3enNmcy1LSGpqXzBlWjl5dzVEamtNbXRac2Y5eUFkeHJGamFDbnNoTkhTX3hSRzU0NWFvQlNreXZrVVlZQmpVLW8?oc=5"
+    },
+    {
+      "source_name": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OOGNGOGhQOHFmWEh0ZzFDUG9rYTBiRlpSNE5YRURWNm5LYllxeHBFSFIwbkhxSVAyb1M0dGJoQjhRQVJjWER1OGV6VURRVDNuTnRjM0xzRlZBa0ZrREFxZjVFbGdyZG8?oc=5"
+    }
+  ],
+  "brief_ko": "박건우, 4년 60억 비FA 계약",
+  "hook_ko": "60억 더, 박건우는\n2031년까지 NC"
+}

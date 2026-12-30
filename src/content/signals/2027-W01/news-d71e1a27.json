@@ -1,0 +1,23 @@
+{
+  "id": "news-d71e1a27",
+  "issue": "2027-W01",
+  "module": "team",
+  "team": "hanwha",
+  "teams": [
+    "hanwha"
+  ],
+  "source_type": "news",
+  "source_name": "머니투데이",
+  "url": "https://www.mt.co.kr/sports/2026/12/29/202612281313775863O",
+  "title": "\"돈 문제 아니다! KBO 수준이 더 높아서…CPBL 환상적인 거품\" 페어차일드 한화행에 대만 언론 '한탄'",
+  "published_at": "2026-12-30T08:23:30.000Z",
+  "collected_at": "2026-12-30T15:00:20.315Z",
+  "summary_ko": "대만 언론이 페어차일드의 한화행을 두고 KBO 수준이 더 높다며 아쉬움을 나타냈다.",
+  "metrics": {},
+  "scores": {
+    "hot": 74,
+    "relevance": 70
+  },
+  "sentiment": "neutral",
+  "brief_ko": "페어차일드 떠나자 대만 한탄"
+}
