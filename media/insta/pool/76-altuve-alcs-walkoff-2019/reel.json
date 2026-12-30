@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 76,
+    "series": "그날의 야구",
+    "ep": 57,
+    "facts": "센세 확인 2026-12-31(MLB.com·Sports Illustrated, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 8,
+      "credit": "John W",
+      "yt": "FIhjQA_FNng",
+      "say": "a1.mp3",
+      "text": "이천십구년 아메리칸리그 챔피언십 육 차전. 휴스턴은 시리즈 삼 승 이 패로 앞서 있었고, 구 회 초까지 사 대 이로 이기고 있었어.",
+      "kick": "그날의 야구 #57",
+      "head": "9회 초까지<br><b>4:2</b>",
+      "sub": "2019 ALCS 6차전, 휴스턴 시리즈 3승 2패·4:2 리드",
+      "note": "출처: MLB.com·Sports Illustrated · 영상: John W",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "6차전",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 9,
+      "credit": "MLB",
+      "yt": "77jKOQVIH3Y",
+      "say": "a2.mp3",
+      "text": "구 회 초, 뉴욕의 디제이 르메이휴가 로베르토 오수나에게서 투런 홈런을 쳐 사 대 사 동점을 만들었어.",
+      "kick": "9회 초",
+      "head": "르메이휴<br><b>동점 투런</b>",
+      "sub": "르메이휴가 오수나 상대 투런 홈런, 4:4",
+      "note": "출처: MLB.com·Sports Illustrated · 영상: MLB",
+      "fx": [
+        {
+          "at": 2.0,
+          "text": "쾅!",
+          "style": "sfx",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "John W",
+      "yt": "EIYBUGGbkVE",
+      "say": "a3.mp3",
+      "text": "구 회 말 투 아웃, 조지 스프링어가 볼넷으로 나갔어. 타석엔 호세 알투베, 마운드엔 아롤디스 채프먼.",
+      "kick": "9회 말 2아웃",
+      "head": "알투베 vs<br><b>채프먼</b>",
+      "sub": "2아웃 스프링어 볼넷, 알투베 타석·채프먼 등판",
+      "note": "출처: MLB.com·Sports Illustrated · 영상: John W",
+      "fx": [
+        {
+          "at": 3.5,
+          "text": "2아웃",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "Dodgers Highlights",
+      "yt": "NbDmAPife-s",
+      "say": "a4.mp3",
+      "text": "알투베가 채프먼의 슬라이더를 받아쳐 끝내기 투런 홈런. 육 대 사, 휴스턴이 월드시리즈에 갔고 알투베는 시리즈 최우수 선수가 됐어.",
+      "kick": "6:4 끝내기",
+      "head": "끝내기<br><b>투런 홈런</b>",
+      "sub": "알투베 끝내기 투런, 휴스턴 6:4 승·월드시리즈 진출",
+      "note": "출처: MLB.com·Sports Illustrated · 영상: Dodgers Highlights",
+      "fx": [
+        {
+          "at": 2.5,
+          "text": "끝내기",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "2아웃 볼넷 다음<br><b>끝내기 투런</b>",
+    "cta": "이 장면 기억나면 저장해 둬",
+    "say": "a5.mp3",
+    "text": "이 장면 기억나면 저장해 둬."
+  }
+}

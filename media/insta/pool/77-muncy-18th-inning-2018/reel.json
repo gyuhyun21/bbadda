@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 77,
+    "series": "그날의 야구",
+    "ep": 58,
+    "facts": "센세 확인 2026-12-31(MLB.com·CBS News, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 9,
+      "credit": "MLB",
+      "yt": "Y1dFT_Ll2lw",
+      "say": "a1.mp3",
+      "text": "이천십팔년 월드시리즈 삼 차전, 다저스타디움. 삼 회 작 피더슨의 솔로 홈런으로 다저스가 일 대 영으로 앞섰어.",
+      "kick": "그날의 야구 #58",
+      "head": "3회<br><b>피더슨 솔로</b>",
+      "sub": "2018 WS 3차전, 3회 피더슨 솔로 홈런·다저스 1:0",
+      "note": "출처: MLB.com·CBS News · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "3차전",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 9,
+      "credit": "Highlight Heaven",
+      "yt": "ILKn8gutsN0",
+      "say": "a2.mp3",
+      "text": "팔 회 투 아웃, 보스턴의 재키 브래들리 주니어가 켄리 잰슨에게서 동점 솔로 홈런을 쳤어. 경기는 연장으로 넘어갔어.",
+      "kick": "8회 2아웃",
+      "head": "브래들리<br><b>동점 솔로</b>",
+      "sub": "8회 2아웃 브래들리가 잰슨 상대 동점 솔로, 1:1",
+      "note": "출처: MLB.com·CBS News · 영상: Highlight Heaven",
+      "fx": [
+        {
+          "at": 2.5,
+          "text": "쾅!",
+          "style": "sfx",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "MLB",
+      "yt": "uF_SJUX_TMU",
+      "say": "a3.mp3",
+      "text": "보스턴은 십이 회부터 네이선 이발디를 올렸어. 이발디는 십팔 회까지 혼자 여섯 이닝 넘게 던졌어.",
+      "kick": "12회부터",
+      "head": "이발디<br><b>6이닝 넘게</b>",
+      "sub": "보스턴 이발디가 12회부터 18회까지 구원 등판",
+      "note": "출처: MLB.com·CBS News · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "연장",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "Dodgers Highlights",
+      "yt": "ArVxE4WkU7Y",
+      "say": "a4.mp3",
+      "text": "십팔 회 말 선두 타자 맥스 먼시가 이발디의 아흔일곱 번째 공을 쳐 끝내기 홈런. 삼 대 이, 일곱 시간 이십 분, 월드시리즈 역사상 가장 긴 경기였어.",
+      "kick": "18회 말",
+      "head": "먼시<br><b>끝내기 홈런</b>",
+      "sub": "먼시가 이발디의 97번째 공을 끝내기 홈런, 3:2·7시간 20분",
+      "note": "출처: MLB.com·CBS News · 영상: Dodgers Highlights",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "7시간 20분",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "18회 7시간 20분<br><b>가장 긴 월드시리즈</b>",
+    "cta": "끝까지 봤으면 좋아요 눌러 줘",
+    "say": "a5.mp3",
+    "text": "끝까지 봤으면 좋아요 눌러 줘."
+  }
+}
