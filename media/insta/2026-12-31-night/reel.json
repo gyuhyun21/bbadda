@@ -1,0 +1,49 @@
+{
+  "music": "bgm-breaking",
+  "segments": [
+    {
+      "src": "clip1.mp4", "from": 0, "to": 7, "credit": "kt wiz 위즈TV", "yt": "go6FWIEBgzk",
+      "kick": "KT 김민혁 · 4년 20억",
+      "head": "김민혁 20억,<br>KT가 <b>싸게 샀다</b>",
+      "sub": "4년 최대 20억 FA 잔류",
+      "note": "출처: 미디어펜·위키트리(2026-12-31) · 영상: kt wiz 위즈TV(2026-12-31)",
+      "say": "a1.mp3",
+      "text": "김민혁 사 년 이십억, 난 케이티가 싸게 샀다고 봐."
+    },
+    {
+      "src": "motion2.mp4", "kind": "motion", "template": "compare",
+      "props": {"items":[{"name":"구자욱","value":"38.5","unit":"억","note":"8년 308억"},{"name":"홍창기","value":"25","unit":"억","note":"4년 100억"},{"name":"김민혁","value":"5","unit":"억","note":"4년 20억"}],"highlight":"김민혁"},
+      "kick": "FA 1000억 연 계약",
+      "head": "1년으로 나누면<br><b>5억</b>",
+      "sub": "FA 시장 첫 1000억 돌파 · 연평균 5억",
+      "note": "출처: 미디어펜·위키트리(2026-12-31) 연평균 계산",
+      "say": "a2.mp3",
+      "text": "이 계약으로 에프에이 시장이 처음 천억을 넘었는데, 일 년으로 나누면 오억이야."
+    },
+    {
+      "src": "motion3.mp4", "kind": "motion", "template": "stat",
+      "props": {"value":"1001","unit":"경기","label":"통산 타율 0.291","prefix":"창단 멤버"},
+      "kick": "2014년 창단 멤버",
+      "head": "10시즌<br><b>1001경기</b>",
+      "sub": "5시즌 연속 100안타 · 통산 타율 0.291",
+      "note": "출처: 미디어펜·위키트리(2026-12-31)",
+      "say": "a3.mp3",
+      "text": "이천십사 년 창단 멤버로 천일 경기, 오 시즌 연속 백 안타를 쳤어."
+    },
+    {
+      "src": "clip4.mp4", "from": 0, "to": 9, "credit": "TVING SPORTS", "yt": "IT67rwYSXvA",
+      "kick": "2026 한국시리즈 4차전",
+      "head": "가을에도<br><b>솔로포</b>",
+      "sub": "KS 4차전 8회초 솔로 홈런",
+      "note": "출처: 위키트리(2026-12-31) · 영상: TVING SPORTS(2026-11-07)",
+      "say": "a4.mp3",
+      "text": "올해 한국시리즈 사차전에서도 팔 회에 솔로 홈런. 이 계약, 너는 어떻게 봐?"
+    }
+  ],
+  "end": {
+    "kick": "KT 김민혁 4년 20억",
+    "head": "김민혁 20억,<br>싸게 산 거야?",
+    "cta": "KT팬 친구한테 보내 줘",
+    "say": "a5.mp3"
+  }
+}
