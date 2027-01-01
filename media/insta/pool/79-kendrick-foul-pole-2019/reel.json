@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 79,
+    "series": "그날의 야구",
+    "ep": 60,
+    "facts": "센세 확인 2027-01-02(MLB.com·NBC Sports, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "MLB",
+      "yt": "LbNPDlCLPPo",
+      "say": "a1.mp3",
+      "text": "이천십구년 월드시리즈 칠 차전, 휴스턴. 애스트로스가 이 대 영으로 앞선 칠 회, 앤서니 렌던이 솔로 홈런으로 한 점을 따라붙었어.",
+      "kick": "그날의 야구 #60",
+      "head": "7회<br><b>렌던 솔로</b>",
+      "sub": "2019 WS 7차전, 0:2에서 7회 렌던 솔로 홈런 1:2",
+      "note": "출처: MLB.com·NBC Sports · 영상: MLB",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "7차전",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 11,
+      "credit": "MLB Network",
+      "yt": "ZWEFTg8Ye5Q",
+      "say": "a2.mp3",
+      "text": "그레인키가 후안 소토에게 볼넷을 주자, 휴스턴은 가장 믿는 불펜 윌 해리스를 올렸어. 타석엔 하위 켄드릭.",
+      "kick": "소토 볼넷",
+      "head": "해리스 등판<br><b>켄드릭 타석</b>",
+      "sub": "그레인키가 소토에게 볼넷, 휴스턴은 윌 해리스로 교체",
+      "note": "출처: MLB.com·NBC Sports · 영상: MLB Network",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "교체",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "Dodgers Highlights",
+      "yt": "xrrtaC3TxbQ",
+      "say": "a3.mp3",
+      "text": "켄드릭이 밀어 친 공이 오른쪽 파울 폴을 맞았어. 투런 홈런, 삼 대 이 역전이었어.",
+      "kick": "폴을 맞고",
+      "head": "켄드릭<br><b>역전 투런</b>",
+      "sub": "켄드릭의 타구가 오른쪽 파울 폴을 맞고 홈런, 3:2",
+      "note": "출처: MLB.com·NBC Sports · 영상: Dodgers Highlights",
+      "fx": [
+        {
+          "at": 2.5,
+          "text": "땡!",
+          "style": "sfx",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 11,
+      "credit": "MLB",
+      "yt": "oIF0DuVsc2g",
+      "say": "a4.mp3",
+      "text": "워싱턴은 육 대 이로 이겨 구단 첫 월드시리즈 우승. 원정에서만 네 번 이겨 우승한 첫 팀이었어.",
+      "kick": "6:2",
+      "head": "워싱턴<br><b>첫 우승</b>",
+      "sub": "워싱턴 6:2 승리, 구단 첫 월드시리즈 우승",
+      "note": "출처: MLB.com·NBC Sports · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.0,
+          "text": "첫 우승",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "파울 폴이 바꾼<br><b>월드시리즈 7차전</b>",
+    "cta": "폴 맞는 소리 들렸으면 좋아요",
+    "say": "a5.mp3",
+    "text": "폴 맞는 소리 들렸으면 좋아요 눌러 줘."
+  }
+}

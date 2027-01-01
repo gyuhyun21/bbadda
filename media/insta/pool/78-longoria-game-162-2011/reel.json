@@ -1,0 +1,107 @@
+{
+  "music": "bgm-morning",
+  "subStyle": "yt",
+  "outro": {
+    "hold": 1.5,
+    "fade": 0.5
+  },
+  "pool": {
+    "no": 78,
+    "series": "그날의 야구",
+    "ep": 59,
+    "facts": "센세 확인 2027-01-02(SABR·Fox News, PR 본문 표)"
+  },
+  "segments": [
+    {
+      "src": "clip1.mp4",
+      "from": 0,
+      "to": 10,
+      "credit": "MLBGlobal11",
+      "yt": "EU_Pc3bmMXg",
+      "say": "a1.mp3",
+      "text": "이천십일년 정규시즌 마지막 날. 탬파베이는 양키스에 칠 대 영으로 지고 있었어. 팔 회 말 여섯 점을 따라붙었고, 마지막은 롱고리아의 쓰리런이었어.",
+      "kick": "그날의 야구 #59",
+      "head": "0:7에서<br><b>8회 6점</b>",
+      "sub": "2011 정규시즌 마지막 날, 8회 롱고리아 3점 홈런으로 7:6",
+      "note": "출처: SABR·Fox News · 영상: MLBGlobal11",
+      "fx": [
+        {
+          "at": 5.0,
+          "text": "7:6",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip2.mp4",
+      "from": 0,
+      "to": 11,
+      "credit": "MLB",
+      "yt": "jx7JfX-c07U",
+      "say": "a2.mp3",
+      "text": "구 회 말 투 아웃, 투 스트라이크. 대타 댄 존슨이 동점 솔로 홈런을 쳤어. 그해 그의 두 번째 홈런이었어.",
+      "kick": "9회 말 2아웃",
+      "head": "대타 댄 존슨<br><b>동점 솔로</b>",
+      "sub": "9회 말 2아웃 2스트라이크, 대타 댄 존슨 동점 솔로 7:7",
+      "note": "출처: SABR·Fox News · 영상: MLB",
+      "fx": [
+        {
+          "at": 2.5,
+          "text": "쾅!",
+          "style": "sfx",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip3.mp4",
+      "from": 0,
+      "to": 12,
+      "credit": "MLBGlobal11",
+      "yt": "vTjPQtNsG04",
+      "say": "a3.mp3",
+      "text": "같은 밤 볼티모어. 와일드카드를 다투던 보스턴이 구 회 말 투 아웃에 동점을 내주고, 안디노의 끝내기 안타에 삼 대 사로 졌어.",
+      "kick": "같은 밤 볼티모어",
+      "head": "보스턴<br><b>끝내기 패</b>",
+      "sub": "보스턴이 9회 말 안디노 끝내기 안타에 3:4 패",
+      "note": "출처: SABR·Fox News · 영상: MLBGlobal11",
+      "fx": [
+        {
+          "at": 4.0,
+          "text": "3:4",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    },
+    {
+      "src": "clip4.mp4",
+      "from": 0,
+      "to": 11,
+      "credit": "MLB",
+      "yt": "2GebYKAlUIQ",
+      "say": "a4.mp3",
+      "text": "그리고 몇 분 뒤, 십이 회 말 롱고리아가 왼쪽 담장을 넘기는 끝내기 홈런. 팔 대 칠, 와일드카드는 탬파베이 차지였어.",
+      "kick": "12회 말",
+      "head": "롱고리아<br><b>끝내기 홈런</b>",
+      "sub": "12회 말 롱고리아 끝내기 솔로, 8:7·와일드카드 확정",
+      "note": "출처: SABR·Fox News · 영상: MLB",
+      "fx": [
+        {
+          "at": 3.5,
+          "text": "8:7",
+          "style": "pop",
+          "pos": "low"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "look": "profile",
+    "head": "162번째 경기<br><b>0:7을 뒤집은 밤</b>",
+    "cta": "이런 밤 또 보고 싶으면 좋아요",
+    "say": "a5.mp3",
+    "text": "이런 밤 또 보고 싶으면 좋아요 눌러 줘."
+  }
+}
